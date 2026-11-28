@@ -89,5 +89,24 @@ export const DRAFTS = {
       { key: "A", text: "Rıza otobüsü durdurup arka koltuğa bakmaya gider." },
       { key: "B", text: "Rıza gaza basıp yolu sonuna kadar sürer." }
     ]
+  },
+  "4B": {
+    number: 4, stop: "4. DURAK", title: "Sis", intro: "",
+    body: [
+      "Rıza'nın sesi otobüsün içinde yankılandı: \"Herkes arka kapıya! Otobüs durmuyorsa biz ineriz!\"",
+      "Arka kapı tıslayarak açıldı. Otobüs hâlâ gidiyordu ama dışarıda yol yoktu. Sadece sis vardı. Kalın, beyaz, kıpırtısız bir sis.",
+      "Baran öne atıldı: \"Ben önden gidiyorum. Murat, arkamda dur.\" Murat bağırdı: \"Baran, dur! Basamağın altında yer yok!\" Baran ayağını sise uzattı. Ne toprak vardı ne asfalt. Mert onu kolundan yakalayıp geri çekti: \"Burası yol değil. Burası… hiçbir yer.\"",
+      "Gölge fısıldadı: \"Sisin içinde biri var. Bize el sallıyor.\" Kapının hemen dışında, bileti uzatan o genç adam duruyordu. Gülümsedi: \"Biletsiz inilmez. Kurallar böyle, Rıza.\"",
+      "Saliha isyan etti: \"Biz bilet almadık ki! Yol kenarında el salladık, otobüs kendisi durdu!\" Öznur'un sesi titriyordu: \"O zaman biz neden bindik? Bizi kim çağırdı?\"",
+      "Arkadan bir hışırtı geldi. Yüzsüz yolcuların hepsi aynı anda ayağa kalkmış, koridorun ortasında sessizce dikiliyordu.",
+      "Talha kıpırdamadan konuştu: \"Rıza abi… ben en öne oturmuştum. Arkamda kimse olmasın demiştim. Şu an tam arkamda biri nefes alıyor.\" Nur fısıldadı: \"Talha, sakın dönme. Sakın arkana bakma.\"",
+      "Talha dönmedi. Ama dikiz aynasında Rıza her şeyi gördü. Talha'nın arkasındaki yolcunun yüzü yoktu, ama aynada bir yansıması vardı. O yansıma Rıza'nın kendisiydi. 1987'deki genç hâli.",
+      "Telsiz cızırdadı: \"Yolcu Rıza. Yolcular inemez. Önce sen inmelisin. Ya da onlara kim olduklarını sorabilirsin. Süren doluyor.\"",
+      "Murat bağırdı: \"Rıza abi, ne olacaksa olsun. Ama bir karar ver!\" Saliha kapıyı gösterdi: \"Kapı kapanıyor! Çabuk!\""
+    ].join("\n\n"),
+    choices: [
+      { key: "A", text: "Rıza ilk inen olur ve sisin içine adım atar." },
+      { key: "B", text: "Rıza kapıları kilitler ve yüzsüz yolculara kim olduklarını sorar." }
+    ]
   }
 };
