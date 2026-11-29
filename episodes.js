@@ -108,5 +108,25 @@ export const DRAFTS = {
       { key: "A", text: "Rıza ilk inen olur ve sisin içine adım atar." },
       { key: "B", text: "Rıza kapıları kilitler ve yüzsüz yolculara kim olduklarını sorar." }
     ]
+  },
+  "5A": {
+    number: 5, stop: "5. DURAK", title: "Beni bırakmayın", intro: "",
+    body: [
+      "Rıza basamaktan sise adım attı. Ayağının altında hiçbir şey yoktu. Ama düşmedi. Sis onu bir yere taşıyordu.",
+      "Baran arkasından bağırdı: \"Abi, dur! Yalnız gitme!\" Son anda Rıza'nın koluna yapıştı. Arka kapı bir anda kapandı. Ve ikisi birden sisin içinde kayboldu.",
+      "Otobüs durmadı. Şoförsüz, yoluna devam etti. 31 numaralı koltuk boştu. Basamakta sadece Baran'ın tek bir ayakkabısı kalmıştı.",
+      "Murat ayağa fırladı: \"Baran! Baran nerede?\" Gölge fısıldadı: \"Sis onu aldı. Rıza abiyi de.\"",
+      "Talha öne eğildi: \"Direksiyon kendi kendine dönüyor. Birinin bu otobüsü sürmesi lazım. En öndeki benim, ben geçiyorum.\" Nur onu durdurdu: \"Talha, oturma o koltuğa! Orası Rıza abinin yeri.\"",
+      "Sisin içinde Rıza gözlerini açtı. Bir otobüs durağındaydı. Tabela yepyeniydi, boyası hâlâ parlıyordu: \"Konya. 14 Kasım 1987.\"",
+      "Durakta, elinde biletle genç bir adam bekliyordu. Rıza onun yüzüne baktı ve kalbi durdu. Bu kendisiydi. Yirmi yaşındaki Rıza. Genç adam mırıldandı: \"Bu otobüse binme diyorlar. Ama binmezsem eve dönemem.\" Rıza'nın sesi titredi: \"Binme evlat. O otobüs bir daha hiç durmuyor.\"",
+      "Uzaktan farlar göründü. 42 SD 317 yaklaşıyordu. Direksiyonda kimse yoktu. En arka camda ise Baran'ın yüzü vardı. Avuçlarını cama dayamış bağırıyordu, ama hiç ses gelmiyordu.",
+      "Otobüste Saliha telsizi gösterdi: \"Telsizden Rıza abinin sesi geliyor!\" Telsiz cızırdadı: \"Beni duyan var mı? Nerede olduğumu bilmiyorum. Ama Baran yanımda değil.\" Öznur'un yüzü bembeyaz oldu: \"Baran Rıza abiyle değilse… kiminle?\"",
+      "Mert arkayı gösterdi: \"Arka cama bakın! Biri dışarıdan vuruyor!\" Camda, sisin içinden bir el izi belirdi. Sonra buğunun üstüne, parmakla yazılmış gibi üç kelime yazıldı: \"Beni bırakmayın.\"",
+      "Murat herkese döndü: \"Ya kapıyı açıp onu içeri çekeceğiz, ya da Talha bu otobüsü buradan çıkaracak. Karar verin!\""
+    ].join("\n\n"),
+    choices: [
+      { key: "A", text: "Yolcular arka kapıyı açıp Baran'ı içeri çekmeye çalışır." },
+      { key: "B", text: "Talha direksiyona geçer ve otobüsü sisin içinden geri sürer." }
+    ]
   }
 };
