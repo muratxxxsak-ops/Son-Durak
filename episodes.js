@@ -128,5 +128,21 @@ export const DRAFTS = {
       { key: "A", text: "Yolcular arka kapıyı açıp Baran'ı içeri çekmeye çalışır." },
       { key: "B", text: "Talha direksiyona geçer ve otobüsü sisin içinden geri sürer." }
     ]
+  },
+  "6A": {
+    number: 6, stop: "6. DURAK", title: "Zincir", intro: "",
+    body: [
+      "Murat arka kapının koluna asıldı. Kapı tıslayarak açıldı ve otobüsün içine buz gibi bir sis doldu. Sisin içinden bir el uzanıyordu. Murat bağırdı: \"Tuttum! Elini tuttum! Ama bir şey onu geri çekiyor!\"",
+      "Mert herkese seslendi: \"Murat'ı bırakmayın! Herkes birbirine tutunsun!\" Gölge, Murat'ın beline sarıldı. Mert Gölge'ye, Saliha Mert'e, Öznur ve Nur da Saliha'ya. Koridorda kol kola bir zincir oldular. Yüzsüz yolcular ise yerlerinden kıpırdamadan izliyordu.",
+      "Talha şoför koltuğundan bağırdı: \"Otobüs hızlanıyor! Direksiyonu tutmazsam hepimiz savrulacağız!\" Saliha karşılık verdi: \"Talha, sen yolu tut! Biz Baran'ı tutuyoruz!\" Nur saydı: \"Bir… iki… üç… Şimdi çekin!\"",
+      "Zincir bir anda geriye savruldu. Baran, sisin içinden koridora yuvarlandı. Sırılsıklamdı, tir tir titriyordu. Arka kapı arkasından gürültüyle kapandı. Öznur ayakkabısını uzattı: \"Baran! İyi misin? Al, ayakkabın burada.\"",
+      "Baran nefes nefese anlattı: \"Rıza abiyi gördüm. Sisin içinde bir durak vardı. 1987 yazıyordu. Rıza abi genç hâliyle konuşuyordu.\" Gölge sordu: \"Başka ne gördün?\" Baran'ın sesi titredi: \"Sisin içinde bir otobüs daha var. Aynı plaka, 42 SD 317. İçindeki yolcuların yüzü yoktu. Ama koltuk numaraları… bizim numaralarımızdı.\"",
+      "Otobüste kimse nefes almadı. Sonra telsiz cızırdadı. Rıza'nın sesi çok uzaklardan geliyordu: \"Beni duyuyor musunuz? Otobüs durağa yaklaşıyor. Genç hâlim binmek üzere. Elinde biletim var.\"",
+      "Telsizden genç bir ses duyuldu: \"Sen kimsin amca? Neden bana öyle bakıyorsun?\" Rıza'nın cevabı geldi: \"Ben senin… yarınınım evlat. Ve ne yapacağıma yolcularım karar verecek.\""
+    ].join("\n\n"),
+    choices: [
+      { key: "A", text: "Rıza genç hâlinin biletini alıp yırtar ve onu otobüse bindirmez." },
+      { key: "B", text: "Rıza genç hâlinin elinden tutar ve otobüse onunla birlikte biner." }
+    ]
   }
 };
