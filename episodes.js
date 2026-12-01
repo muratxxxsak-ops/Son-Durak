@@ -144,5 +144,21 @@ export const DRAFTS = {
       { key: "A", text: "Rıza genç hâlinin biletini alıp yırtar ve onu otobüse bindirmez." },
       { key: "B", text: "Rıza genç hâlinin elinden tutar ve otobüse onunla birlikte biner." }
     ]
+  },
+  "7A": {
+    number: 7, stop: "7. DURAK", title: "Yüzler", intro: "",
+    body: [
+      "Rıza, genç hâlinin elinden bileti aldı ve ikiye yırttı. Parçalar sisin içinde süzülüp kayboldu. Genç Rıza bağırdı: \"Ne yapıyorsun amca? O benim eve dönüş biletimdi!\" Rıza'nın sesi titriyordu: \"Bu otobüs seni eve götürmüyor evlat. Beni kırk yıldır bu yolda tutuyor.\"",
+      "Farlar durağa vurdu. Otobüsün kapısı açıldı ve bekledi. Kimse binmedi. Sonra kapı kapandı ve otobüs, sisin içine bomboş gitti.",
+      "Aynı anda bizim otobüs sarsıldı. Sis yavaş yavaş çekildi ve farların önünde ilk kez gerçek bir asfalt yol belirdi. Talha haykırdı: \"Yol! Bakın, gerçek bir yol var!\" Gölge arkayı gösterdi: \"Yüzsüz yolculara bakın… Bir şey oluyor.\"",
+      "Yüzsüz yolcuların yüzleri, buğulu bir camın arkasından bakıyormuş gibi belirmeye başladı. 5 numaralı koltuktaki kadının yüzü netleşti. Elinde sararmış bir bilet vardı. \"Benim adım Selma. 14 Kasım 1987'de bu otobüse binen son yolcuydum. Şoförümüz genç bir delikanlıydı. Adı Rıza'ydı.\"",
+      "Murat şaşkınlıkla sordu: \"Yani Rıza abi… sizin şoförünüz müydü?\" Selma başını salladı: \"O gece otobüs yoldan çıktı. Hepimiz o gecede kaldık. Ama şoför binmediyse… belki o gece hiç yaşanmayacak.\"",
+      "Arka kapı açıldı. Sisin içinden Rıza girdi. Sırılsıklamdı ama gülümsüyordu. Direksiyona oturdu, sonra dikiz aynasına baktı. Aynada kendi yansıması yoktu. Nur fısıldadı: \"Rıza abi… aynada yoksun.\" Rıza sakindi: \"Biliyorum kızım. Belki ben de artık o gecede kaldım. Ama siz kurtulabilirsiniz.\"",
+      "Telsiz cızırdadı: \"Son Durak'a 35 durak kaldı. Yolcu listesi güncellendi. Bir yolcu fazla.\" Saliha dondu kaldı: \"Bir yolcu fazla mı? Kim?\""
+    ].join("\n\n"),
+    choices: [
+      { key: "A", text: "Rıza otobüsü durdurur ve herkesi tek tek sayar." },
+      { key: "B", text: "Rıza Selma'ya o gece otobüste kimlerin olduğunu sorar." }
+    ]
   }
 };
