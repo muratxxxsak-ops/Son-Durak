@@ -797,7 +797,8 @@ function viewAdmin() {
         <button class="btn ghost small" data-action="free-seat" data-seat="${n}" data-uid="${esc(s.uid)}">Koltuğu boşalt</button></div>`).join("") : `<p class="muted">Henüz kimse binmedi.</p>`}
       </div>
       <h3 class="section-title">Durakta bekleyenler (${waiting.length})</h3>
-      <div class="admin-list">${waiting.map((w) => `<div class="admin-item"><div>${esc(w.nickname)} ${tags(w.uid)}</div><span class="pill">bekliyor</span></div>`).join("") || `<p class="muted">Bekleyen yok.</p>`}</div>
+      <div class="admin-list">${waiting.map((w) => `<div class="admin-item"><div>${esc(w.nickname)} ${tags(w.uid)}${w.vanishedEp ? ` <span class="pill">${w.vanishedEp}. durakta kayboldu</span>` : ""}</div>
+        <button class="btn ghost small" data-action="reseat" data-uid="${esc(w.uid)}" data-seat="${w.vanishedSeat || ""}">Koltuğa oturt</button></div>`).join("") || `<p class="muted">Bekleyen yok.</p>`}</div>
       <p class="note">"Koltuğu boşalt", hikayede kaybolan bir yolcunun koltuğunu açar. O kişi durakta bekleyenlere geçer.</p>`;
   }
   return `
@@ -1015,7 +1016,7 @@ document.addEventListener("click", async (ev) => {
           const gone = pool.slice(0, n);
           if (gone.length) {
             const b = writeBatch(db);
-            gone.forEach((u) => { b.delete(doc(db, "seats", String(u.seat))); b.update(doc(db, "users", u.uid), { seat: null, waiting: true, vanishedEp: ep.number }); });
+            gone.forEach((u) => { b.delete(doc(db, "seats", String(u.seat))); b.update(doc(db, "users", u.uid), { seat: null, waiting: true, vanishedEp: ep.number, vanishedSeat: u.seat }); });
             await b.commit();
             result.vanished = gone.map((u) => u.seat);
             meta.vanished.push(...gone.map((u) => ({ seat: u.seat, ep: ep.id })));
@@ -1035,6 +1036,23 @@ document.addEventListener("click", async (ev) => {
       try { await updateDoc(doc(db, "episodes", ep.id), { closesAt: Timestamp.now() }); await adminLoad(); await loadEpisodes(); await adminShowResult(ep.id); }
       catch (e) { toast("Kapatılamadı."); }
       return;
+    }
+    case "reseat": {
+      const uid = t.dataset.uid, w = (state.admin.waiting || []).find((x) => x.uid === uid);
+      if (!w) return;
+      const ans = prompt(`${w.nickname} hangi koltuğa otursun? (1-42)`, t.dataset.seat || "");
+      const n = Number(ans);
+      if (!ans || !Number.isInteger(n) || n < 1 || n > 42) return;
+      try {
+        await runTransaction(db, async (tx) => {
+          const sref = doc(db, "seats", String(n));
+          if ((await tx.get(sref)).exists()) throw new Error("dolu");
+          tx.set(sref, { uid, nickname: w.nickname, at: serverTimestamp() });
+          tx.update(doc(db, "users", uid), { seat: n, waiting: false });
+        });
+        await adminLoad(); toast(`${w.nickname} ${n} numaralı koltuğa oturdu.`);
+      } catch (e) { toast(e.message === "dolu" ? `${n} numaralı koltuk dolu.` : "Oturtulamadı."); }
+      return render();
     }
     case "free-seat": {
       const n = t.dataset.seat, uid = t.dataset.uid;
