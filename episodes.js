@@ -160,5 +160,20 @@ export const DRAFTS = {
       { key: "A", text: "Rıza otobüsü durdurur ve herkesi tek tek sayar." },
       { key: "B", text: "Rıza Selma'ya o gece otobüste kimlerin olduğunu sorar." }
     ]
+  },
+  "8A": {
+    number: 8, stop: "8. DURAK", title: "Sayım", intro: "",
+    body: [
+      "Rıza frene bastı. Otobüs, kırk yıldır ilk kez, kendi isteğiyle durdu. Farlar yol kenarındaki paslı bir tabelayı aydınlattı: \"Son Durak 35 km.\"",
+      "Rıza ayağa kalktı: \"Kimse yerinden kalkmasın. Herkesi tek tek sayacağım.\" Koridorda ağır ağır yürüdü. Her koltuğun önünde durdu, her yüze tek tek baktı. Sonunda durdu: \"Kırk iki koltuk. Ama bu otobüste kırk üç kişi nefes alıyor.\"",
+      "Mert şaşkınlıkla sordu: \"Nasıl yani? Biri koltuksuz mu yolculuk ediyor?\" Talha arkayı gösterdi: \"Rıza abi… arka basamakta biri oturuyor.\"",
+      "En arkada, kapının basamağında, dizlerini karnına çekmiş küçük bir çocuk oturuyordu. Üstünde, ona büyük gelen, eski bir okul önlüğü vardı. Nur yanına çömeldi: \"Merhaba… Korkma. Senin adın ne?\" Çocuk fısıldadı: \"Bilet almadım. Ama annem bu otobüse bin dedi. Beni şoför amcaya emanet etti.\"",
+      "Selma'nın sesi titredi: \"Bu çocuk… o gece benim yanımda oturuyordu. Adı Yusuf'tu. Kazadan sonra onu hiç bulamadılar.\"",
+      "Telsiz cızırdadı. Ses her zamankinden soğuktu: \"Fazla yolcu tespit edildi. Bir sonraki durakta bir yolcu inmek zorunda.\" Saliha bağırdı: \"Kim inecek? Rıza abi, kim inecek?\""
+    ].join("\n\n"),
+    choices: [
+      { key: "A", text: "Rıza \"Ben inerim\" der ve şoför koltuğunu Yusuf'a emanet eder." },
+      { key: "B", text: "Rıza telsizden 1987'ye seslenir ve Yusuf'un annesini arar." }
+    ]
   }
 };
