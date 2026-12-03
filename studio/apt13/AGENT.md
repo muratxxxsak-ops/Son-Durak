@@ -1,6 +1,6 @@
 # Apartman 13 · YouTube stüdyosu: günlük çalışma talimatı
 
-Bu dosya, her gün otomatik çalışan oturumun izlediği talimattır. Kanal: kullanıcının Windsor'a bağlı YouTube kanalı. **Bu dizi Instagram'a asla paylaşılmaz.**
+Bu dosya, her gün otomatik çalışan oturumun izlediği talimattır. Kanal: "Tales & Notes" (Windsor youtube hesap id: 148790). **Bu dizi Instagram'a asla paylaşılmaz.**
 
 ## 0. Hazırlık
 1. Repo: `muratxxxsak-ops/Son-Durak` (push erişimiyle ekle, klonla). Repo kökünde: `bash studio/apt13/setup.sh`
