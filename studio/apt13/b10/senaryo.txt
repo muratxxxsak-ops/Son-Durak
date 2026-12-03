@@ -1,0 +1,14 @@
+# APARTMAN 13 · 10. Bölüm "Ses"
+N|N|Kerem o hafta gece vardiyasındaydı. Elif'e asansör olayını anlattığında gülmemişti bu sefer. Sadece uzun uzun susmuştu.
+K|Kerem|Elif, kapıyı kimseye açma. Telefonun yanında olsun. Sabah altıda dönüyorum.
+N|N|Gece saat üçe beş vardı. Ev sessizdi. Elif mutfakta oturmuş, kapıyı izliyordu. Sonra koridordan bir ses geldi.
+KX|KeremX|Elif? Elif, benim. Anahtarımı unuttum. Asansördeyim. Gelip açsana kapıyı.
+E|Elif|Kerem? Sen… sen işte değil miydin?
+KX|KeremX|Erken çıktım. Çok yoruldum. Hadi Elif, asansöre gel. Seni bekliyorum.
+N|N|Elif telefonu aldı. Elleri titriyordu. Kerem'in numarasını aradı. Telefon iki kez çaldı.
+K|Kerem|Alo? Elif? Ne oldu, saat üç! Ben fabrikadayım, makinenin başındayım.
+E|Elif|Kerem… koridorda biri var. Senin sesinle konuşuyor.
+K|Kerem|Ne? Elif, sakın açma! Beni duyuyor musun? Sakın kapıyı açma!
+N|N|Koridordaki ses bir an sustu. Sonra kapının hemen ardından, fısıltıyla, ama Kerem'in sesiyle tekrar konuştu.
+KX|KeremX|Elif. Telefonu kapat. O ben değilim.
+N|N|Elif'in elindeki telefonda, Kerem'in sesi bir anda kesildi. Ekranda tek bir yazı belirdi. Arama süresi: on üç saniye.

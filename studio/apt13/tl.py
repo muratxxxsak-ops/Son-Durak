@@ -3,7 +3,7 @@ import sys, os, json, asyncio, subprocess, wave, numpy as np
 sys.path.insert(0, '/home/claude/apt13'); sys.path.insert(0, '/home/claude/apt13/tts')
 from voices import V
 from tts import say
-D = sys.argv[1]; SR = 48000
+D = sys.argv[1]; SR = 48000; os.makedirs(f'{D}/vo', exist_ok=True)
 L = [l.rstrip('\n').split('|', 2) for l in open(f'{D}/senaryo.txt') if '|' in l and not l.startswith('#')]
 FX = {'Husnu': 'lowpass=f=5200,equalizer=f=220:t=q:w=1:g=3,aecho=0.8:0.3:30:0.1', 'KeremX': 'lowpass=f=2600,aecho=0.8:0.6:60|130:0.4|0.25,tremolo=f=5:d=0.25', 'Kiraci': 'aecho=0.8:0.7:90|180:0.5|0.3,acrusher=bits=10:mix=0.2', 'N': 'aecho=0.8:0.25:40:0.08'}
 async def gen():

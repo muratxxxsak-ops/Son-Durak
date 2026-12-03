@@ -1,0 +1,15 @@
+# APARTMAN 13 · 9. Bölüm "Boş Düğme"
+N|N|Cuma gecesi. Saat iki elli beş. Elif bütün gece uyumamıştı. Ali'nin odasının kapısını kontrol etmeye gitti. Yatak boştu.
+E|Elif|Ali? Ali! Deniz, kalk! Ali yatağında yok!
+D|Deniz|Asansör, anne! Saadet Teyze ne dediyse onu yapıyor! Asansöre gidiyor!
+N|N|İkisi koridora fırladı. Asansörün kapısı açıktı. İçeride, pijamasıyla, Ali duruyordu. Kat düğmelerine bakıyordu.
+A|Ali|Anne, bak. Yeni bir düğme çıkmış. On ikinin üstünde. Üstünde hiçbir şey yazmıyor.
+E|Elif|Ali, oradan çık. Hemen. Düğmeye dokunma.
+A|Ali|Ama arkadaşım bekliyor. Söz verdim. Sadece bir kere gideceğim, sonra dönerim.
+N|N|Saat üçe bir dakika vardı. Etiketsiz düğmenin içinde, solgun kırmızı bir ışık yanıp sönmeye başladı. Sanki birisi, yukarıdan, sabırsızlıkla basıyormuş gibi.
+D|Deniz|Anne, kapılar kapanıyor!
+N|N|Elif koştu. Kapıların arasından elini uzattı ve Ali'yi pijamasının yakasından yakaladı. Çekti. Kapılar, Elif'in parmaklarının ucunu sıyırarak kapandı.
+N|N|Asansör boş olarak yukarı çıktı. Göstergede önce on iki yazdı. Sonra ekran bir an karardı. Ve kırmızı bir on üç yandı.
+A|Ali|Anne, arkadaşım çok üzüldü. Ağlıyor. Duyuyor musun?
+N|N|Elif duyuyordu. Asansör boşluğundan, çok yukarılardan, bir çocuğun hıçkırıkları geliyordu.
+A|Ali|Bir dahaki sefere seni de çağıracakmış anne.
