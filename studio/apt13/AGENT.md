@@ -8,6 +8,7 @@ Bu dosya, her gün otomatik çalışan oturumun izlediği talimattır. Kanal: "T
 3. Windsor YouTube bağlantısını kontrol et (`get_connectors`). Bağlı değilse üretime yine devam et, yükleme adımını atla ve rapora yaz.
 
 ## 1. Kaç bölüm üretilecek
+- **Kilit:** `studio/apt13/LOCK` dosyası varsa başka bir oturum bölüm üretiyor demektir. Bu durumda 2. ve 3. adımları (üretim ve yükleme) tamamen atla, sadece 4. ve 5. adımları yap.
 - Önce bekleyenler: `state.json → youtube[]` içinde `video_id` boş (null) olan kayıtlar henüz yüklenmemiş bölümlerdir. Bunları bölüm sırasıyla 3. adımdaki gibi yükle. Kaydın `publish_at` saati geçmişse veya 1 saatten az kaldıysa, ondan sonraki ilk boş slota kaydır (sonraki kayıtları da sırayla kaydır). Yeni bölüm, her zaman listedeki son slottan sonraki slota gelir.
 - Yayın saatleri her gün 09:00, 15:00, 21:00 (Europe/Istanbul).
 - Hedef: yarının üç saati dolu olacak kadar bölümün zamanlanmış olması. `state.json → youtube[]` içinde en son `publish_at` hangi slotsa, ondan sonraki slotları sırayla doldur, ta ki yarın 21:00 dahil dolana kadar (en fazla 4 bölüm/çalışma).
