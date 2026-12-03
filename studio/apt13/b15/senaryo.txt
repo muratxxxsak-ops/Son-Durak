@@ -1,0 +1,14 @@
+# APARTMAN 13 · 15. Bölüm "Kayıp Kat"
+N|N|Pazartesi Emir, belediyenin arşivinden binanın eski planlarını çıkarttı. Deniz'le birlikte Emir'in odasında, yere serilmiş sararmış kâğıtların başına oturdular.
+EM|Emir|Bak. Sükûn Apartmanı. Yapım yılı bin dokuz yüz yetmiş dokuz. Bodrum, zemin, sonra birden on ikiye kadar katlar.
+D|Deniz|On ikinci katın üstünde bir şey yok mu?
+EM|Emir|Var. Ama silinmiş. Daksille kapatılmış, üstüne çatı çizilmiş. Işığa tutarsak altını görebiliriz.
+N|N|Emir kâğıdı pencereye tuttu. Beyaz boyanın altından, kurşun kalemle çizilmiş bir kat belirdi. Dört daire. On üç sıfır bir. On üç sıfır iki. On üç sıfır üç. On üç sıfır dört.
+D|Deniz|Burası bizim dairenin tam üstü. On üç sıfır bir, bizim yatak odamızın üstünde.
+EM|Emir|Planın köşesinde bir not var. Elle yazılmış. Bin dokuz yüz seksen yedi. Kat iptal edilmiştir. Yönetim.
+N|N|Tam o sırada kapı çalındı. Dört kez. Emir kapıyı açtı. Kapıda, gri tayyörü ve sıkı topuzuyla Nermin Hanım duruyordu.
+NE|Nermin|Emir Bey. Arşivden apartmanımızla ilgili evrak istemişsiniz. Belediyeden aradılar. Merak ettim.
+EM|Emir|Ödevim için Nermin Hanım. Mimarlık ödevi.
+NE|Nermin|Mimarlık. Tabii. O planları bana verin lütfen. Apartmanın evrakları yönetimde durur.
+N|N|Nermin Hanım kâğıtları aldı, katladı ve çantasına koydu. Kapıdan çıkarken Deniz'e döndü, gülümsedi.
+NE|Nermin|Deniz'ciğim. Bazı katlar iptal edilir, çünkü orada kimsenin yaşamaması gerekir. Annene selam söyle.
