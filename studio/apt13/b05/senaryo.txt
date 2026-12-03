@@ -1,0 +1,14 @@
+# APARTMAN 13 · 5. Bölüm "Kapıcı"
+N|N|Sabah Elif bodruma indi. Kapıcı dairesinin kapısı aralıktı. İçerisi, kazan dairesinden gelen sıcaklıkla buğulanmıştı.
+E|Elif|Hüsnü Efendi? Kapıyı çaldım ama…
+H|Husnu|Gel kızım. Çalmana gerek yok. Burada kimse üç kez çalmaz.
+E|Elif|Dün gece kapımız çalındı. Üç kez. Kocamın sesiyle konuştu. Ama kocam işteydi.
+H|Husnu|Açmadınız. Aferin. Açsaydınız, şu an karşımda oturan sen olmazdın.
+E|Elif|Ne demek bu? Kim o?
+H|Husnu|O, on üçüncü kattan iner. Herkesin sesini bilir. Seni, çocukları, kocanı. Yeni gelen her ailenin sesini ilk hafta öğrenir.
+E|Elif|Neden biz? Neden bize geliyor?
+H|Husnu|Siz kim olduğunuzu bilmiyorsunuz kızım. Ama o biliyor.
+N|N|Hüsnü Efendi duvardaki eski anahtarlığa baktı. On üç anahtar asılıydı. On ikisinin etiketinde kat numarası yazıyordu. On üçüncüsünün etiketi yanmış, kararmıştı.
+H|Husnu|Bir daha kapı çalınırsa, dördüncüyü bekleyin. Dördüncü vuruş benimdir. O gelmeden önce, ben hep dördüncüyü vururum.
+E|Elif|Peki dördüncü hiç gelmezse?
+H|Husnu|O zaman, yetişemeyecek kadar geç kalmışım demektir.

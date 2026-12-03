@@ -1,0 +1,16 @@
+# APARTMAN 13 · 1. Bölüm "Ucuz Kira". N=Kalın Erkek K=Genç Adam(Kerem) E=Şefkatli Anne(Elif) D=Sakin Kız(Deniz) A=Işıltılı/çocuk(Ali)
+N|N|Sükûn Apartmanı'nın kirası, şehirdeki her evin yarısıydı. Emlakçı anahtarı verirken gözlerini kaçırdı. Yıldız ailesi bunu fark etmedi. Belki de fark etmek istemedi.
+K|Kerem|On iki kat, manzara, asansör… Bu fiyata başka nerede bulacağız Elif?
+E|Elif|Bilmiyorum Kerem. Ama bu kadar ucuz olması içime hiç sinmiyor.
+N|N|Kamyon gidince ev sessizleşti. Salonun duvarında, yıllarca asılı kalmış bir çerçevenin bıraktığı açık renk bir iz duruyordu.
+D|Deniz|Anne, burada bizden önce kim oturuyormuş?
+E|Elif|Emlakçı ev yıllardır boştu dedi kızım.
+D|Deniz|Peki duvardaki bu iz kimin?
+N|N|Akşam yemekten sonra Ali asansörün önünde durdu. Düğmeleri tek tek saydı. Bir, iki, üç… on iki.
+A|Ali|Baba, on üç nerede?
+K|Kerem|On üç yok oğlum. Bazı binalarda uğursuz sayılır, koymazlar.
+A|Ali|Ama birisi on üçte oturuyorsa, eve nasıl gidiyor?
+N|N|Kerem güldü. Ama asansörün paslı panelinde, on ikinin hemen üstünde, sökülmüş bir düğmenin izi vardı. Etrafı, is tutmuş gibi kapkaraydı.
+N|N|Gece yarısını çok geçe, herkes uyurken, koridorda madeni bir ses yankılandı. Asansör, kimse çağırmadan, kendi kendine yukarı çıkıyordu.
+N|N|Saat tam üçü gösterdiğinde asansör durdu. On ikinci katın da üstünde bir yerde. Ve kapısı yavaşça açıldı.
+A|Ali|Merhaba… Sen de mi on üçte oturuyorsun?
