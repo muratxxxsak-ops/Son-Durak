@@ -1,0 +1,13 @@
+# APARTMAN 13 · 37. Bölüm "Ali'nin Arkadaşı"
+N|N|Asansör on üçüncü katta açıldı. Elif, kucağında Ali, Kerem'in bedenindeki adamla birlikte kül koridoruna adım attı. Ali gözlerini açtı. Korkmadı. Gülümsedi.
+A|Ali|Burası arkadaşımın evi. Beni hep buraya çağırırdı. Ama ben gelmezdim. Çünkü annem izin vermezdi.
+E|Elif|Ali, sımsıkı tut beni. Bırakma.
+N|N|Koridorun ucunda, on üç sıfır ikinin kapısı aralandı. İçeriden küçük bir çocuk çıktı. Pijamalı, isli yüzlü, elinde kırmızı bir itfaiye arabası. Ali'nin yaşında. Ali'nin boyunda.
+A|Ali|Ali! Arkadaşım!
+N|N|İki çocuk, iki Ali, koridorun ortasında birbirine baktı. Hayalet olanı utangaç bir şekilde gülümsedi.
+A|Ali|O gece asansörde ağlayan sendin, değil mi? Ben düğmeye basacaktım. Sen ağladın, annem beni çekti.
+N|N|Hayalet çocuk başını salladı. Sonra eğilip itfaiye arabasını, bizim Ali'nin avucuna bıraktı. Ve dudakları kıpırdadı. Ses çıkmadı. Ama Ali duydu.
+A|Ali|Diyor ki, seni almasınlar diye ağladım. Babam yanlış odaya bakıyordu, ben de yanlış Ali'yi istemediğini biliyordum.
+N|N|Kerem'in bedenindeki adam diz çöktü. Titreyen ellerini hayalet çocuğa uzattı. Kerem'in sesiyle, ama kırk yıllık bir babanın sesiyle fısıldadı.
+KX|KeremX|Ali'm… Oğlum. Seni kırk yıldır arıyorum.
+N|N|Hayalet çocuk geri çekildi. Kerem'in yüzüne baktı ve başını salladı. Hayır. Bu yüz, babasının yüzü değildi. Önce gerçek yüzünü geri almalıydı.

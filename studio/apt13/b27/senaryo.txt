@@ -1,0 +1,14 @@
+# APARTMAN 13 · 27. Bölüm "Kiracı Konuşur"
+N|N|O gece Elif uyuyamadı. Yatak odasında, duvara sırtını yaslamış oturuyordu. Kerem, ya da Kerem'in bedenindeki adam, salonda koltukta uyuyordu.
+N|N|Saat üçte duvar ısındı. Elif sırtında bir sıcaklık hissetti. Sonra duvarın içinden, çok yakından, kulağının dibinden bir ses geldi.
+KI|Kiraci|Elif Hanım. Korkmayın. Konuşmak istiyorum. Sadece konuşmak.
+E|Elif|Sen… Mehmet misin? Kocamın bedenindeki?
+KI|Kiraci|O beden şimdi uyuyor. Ben buradayım. Duvarlarda. Kırk yıldır buradayım. Bir anlaşma öneriyorum size.
+E|Elif|Ne anlaşması?
+KI|Kiraci|Kocanızı geri veririm. Yukarıdan sapasağlam iner. Bedenini bırakırım. Karşılığında bir şey istiyorum.
+E|Elif|Ne istiyorsun?
+KI|Kiraci|Ali'yi. Benim Ali'mi o gece kaybettim. Sizin Ali'niz onun yaşında. Aynı isim, aynı kan. Bana verin. İyi bakarım. Söz.
+E|Elif|Hayır. Asla. Oğlumu kimseye vermem. Kocamı da geri alacağım. Sana rağmen.
+KI|Kiraci|Kırk yıldır her aile aynı şeyi söyledi. Hepsi sonunda birini verdi. Cuma gecesine kadar düşünün Elif Hanım. Saat üçte.
+N|N|Duvar soğudu. Salondan bir ses geldi. Elif koşarak gitti. Koltuk boştu. Ve Ali'nin odasının kapısı, ardına kadar açıktı.
+A|Ali|Anne, korkma. Buradayım. Babam… yani o amca, sadece yorganımı örttü.

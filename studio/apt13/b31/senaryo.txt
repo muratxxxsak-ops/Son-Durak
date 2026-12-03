@@ -1,0 +1,14 @@
+# APARTMAN 13 · 31. Bölüm "Dört Vuruş"
+N|N|Saat üç. Kapı çalındı. Bir. Deniz yatağından fırladı. İki. Elif koridora çıktı, elini Deniz'in omzuna koydu. Üç.
+E|Elif|Üç. Açmıyoruz Deniz. Kural bu. Üç kez çalarsa açma.
+N|N|Sessizlik. Uzun, nefes kesen bir sessizlik. Salonda, koltukta, Kerem'in bedenindeki adam gözlerini açtı. Kapıya baktı. Kıpırdamadı.
+D|Deniz|Bekle anne. Dördüncüyü bekle.
+N|N|Ve dördüncü vuruş geldi. Tok, sakin, kararlı.
+D|Deniz|Dört. Açabiliriz.
+N|N|Deniz kapıyı açtı. Kapıda Hüsnü Efendi duruyordu. Elinde eski bir gaz lambası, boynunda Saadet Teyze'nin zinciri. Arkasında Emir, elinde kırmızı ip.
+H|Husnu|Vakit geldi yavrum. Yukarı çıkıyoruz. Asansörle değil. Merdivenle.
+E|Elif|Ben de geliyorum.
+H|Husnu|Hayır kızım. Sen burada kalacaksın. Abim, yani bu bedendeki adam, Ali'nin yanında olmalı. Ve sen onun yanında. Gerektiğinde onu yukarı getireceksin.
+N|N|Salondaki adam ayağa kalktı. Kerem'in sesiyle, ama başka birinin titremesiyle konuştu.
+KX|KeremX|Hüsnü? Kardeşim? Sen misin? Kırk yıl oldu.
+H|Husnu|Benim abi. Bu sefer kapıyı açık tutacağım. Söz veriyorum.

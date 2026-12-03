@@ -14,6 +14,12 @@ Bu dosya, her gün otomatik çalışan oturumun izlediği talimattır. Kanal: "T
 - Hedef: yarının üç saati dolu olacak kadar bölümün zamanlanmış olması. `state.json → youtube[]` içinde en son `publish_at` hangi slotsa, ondan sonraki slotları sırayla doldur, ta ki yarın 21:00 dahil dolana kadar (en fazla 4 bölüm/çalışma).
 - Bölüm 40'tan sonra yeni bölüm üretme; sadece analiz ve yorum adımlarını yap.
 
+## 1b. Hazır senaryolar (Aralık 2026 güncellemesi)
+- 7–40. bölümlerin senaryo, sahne ve boşluk dosyaları (`bNN/senaryo.txt`, `stage.py`, `gaps.json`) **zaten yazıldı**. Yeniden yazma.
+- `state.json → youtube[]` içinde 40 bölümün hepsinin yayın saati belli. `video_id` boş olanlar henüz YouTube'a yüklenmemiş.
+- Her çalışmada: `video_id` boş olan ilk bölümden başla. `media/apt13/apartman-13-bolum-NN.mp4` yoksa `bash make.sh bNN` ile üret (birkaç kare kontrol et), media'ya kopyala, push et, yükle. YouTube "exceeded the number of videos" hatası verene kadar sırayla devam et; hata gelince yüklemeyi bırak (ertesi gün devam edilir) ama sıradaki 3–4 bölümün videosunu yine de üretip push et.
+- Yayın saati geçmiş ya da 1 saatten az kalmış bir bölümün `publish_at`'ını ilk boş slota kaydır ve sonrakileri de sırayla kaydır.
+
 ## 2. Bölüm üretimi (her bölüm N için, klasör `bNN`)
 1. **Senaryo** `bNN/senaryo.txt`: ilk satır `# APARTMAN 13 · N. Bölüm "Başlık"`. Sonra `ETİKET|Konuşan|metin` satırları. Konuşan değeri voices.py'deki anahtarlardan biri olmalı (N, Kerem, Elif, Deniz, Ali, Husnu, Nermin, Emir, Saadet, KeremX, Kiraci).
    - 12–16 satır, toplam 1:30–2:00 dk. Anlatıcı en fazla satırların yarısı; gerisi diyalog.

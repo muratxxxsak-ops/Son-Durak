@@ -6,7 +6,7 @@
     "21:00"
   ],
   "timezone": "Europe/Istanbul",
-  "rendered_through": 6,
+  "rendered_through": 10,
   "youtube": [
     {
       "ep": 1,
@@ -44,8 +44,213 @@
       "video_id": "KpaCDd3jCyY",
       "publish_at": "2026-12-05T09:00:00+03:00",
       "title": "Ali'nin Arkadaşı"
+    },
+    {
+      "ep": 7,
+      "video_id": "V2vABMtIM6I",
+      "publish_at": "2026-12-05T15:00:00+03:00",
+      "title": "Saadet Teyze"
+    },
+    {
+      "ep": 8,
+      "video_id": "yYybmHm8nS0",
+      "publish_at": "2026-12-05T21:00:00+03:00",
+      "title": "Merdiven"
+    },
+    {
+      "ep": 9,
+      "video_id": "rpg892p0al0",
+      "publish_at": "2026-12-06T09:00:00+03:00",
+      "title": "Boş Düğme"
+    },
+    {
+      "ep": 10,
+      "video_id": "Gwo3X3dBwxU",
+      "publish_at": "2026-12-06T15:00:00+03:00",
+      "title": "Ses"
+    },
+    {
+      "ep": 11,
+      "video_id": null,
+      "publish_at": "2026-12-06T21:00:00+03:00",
+      "title": "Emir"
+    },
+    {
+      "ep": 12,
+      "video_id": null,
+      "publish_at": "2026-12-07T09:00:00+03:00",
+      "title": "Kira Günü"
+    },
+    {
+      "ep": 13,
+      "video_id": null,
+      "publish_at": "2026-12-07T15:00:00+03:00",
+      "title": "Işık"
+    },
+    {
+      "ep": 14,
+      "video_id": null,
+      "publish_at": "2026-12-07T21:00:00+03:00",
+      "title": "Sesli Okuma"
+    },
+    {
+      "ep": 15,
+      "video_id": null,
+      "publish_at": "2026-12-08T09:00:00+03:00",
+      "title": "Kayıp Kat"
+    },
+    {
+      "ep": 16,
+      "video_id": null,
+      "publish_at": "2026-12-08T15:00:00+03:00",
+      "title": "1987"
+    },
+    {
+      "ep": 17,
+      "video_id": null,
+      "publish_at": "2026-12-08T21:00:00+03:00",
+      "title": "İsimler"
+    },
+    {
+      "ep": 18,
+      "video_id": null,
+      "publish_at": "2026-12-09T09:00:00+03:00",
+      "title": "Kazan Dairesi"
+    },
+    {
+      "ep": 19,
+      "video_id": null,
+      "publish_at": "2026-12-09T15:00:00+03:00",
+      "title": "Nermin Hanım"
+    },
+    {
+      "ep": 20,
+      "video_id": null,
+      "publish_at": "2026-12-09T21:00:00+03:00",
+      "title": "Asansör"
+    },
+    {
+      "ep": 21,
+      "video_id": null,
+      "publish_at": "2026-12-10T09:00:00+03:00",
+      "title": "Kül Koridoru"
+    },
+    {
+      "ep": 22,
+      "video_id": null,
+      "publish_at": "2026-12-10T15:00:00+03:00",
+      "title": "Kapı 1301"
+    },
+    {
+      "ep": 23,
+      "video_id": null,
+      "publish_at": "2026-12-10T21:00:00+03:00",
+      "title": "Dönen Kerem"
+    },
+    {
+      "ep": 24,
+      "video_id": null,
+      "publish_at": "2026-12-11T09:00:00+03:00",
+      "title": "Elif Fark Eder"
+    },
+    {
+      "ep": 25,
+      "video_id": null,
+      "publish_at": "2026-12-11T15:00:00+03:00",
+      "title": "Ali Korkmuyor"
+    },
+    {
+      "ep": 26,
+      "video_id": null,
+      "publish_at": "2026-12-11T21:00:00+03:00",
+      "title": "Saadet'in Sırrı"
+    },
+    {
+      "ep": 27,
+      "video_id": null,
+      "publish_at": "2026-12-12T09:00:00+03:00",
+      "title": "Kiracı Konuşur"
+    },
+    {
+      "ep": 28,
+      "video_id": null,
+      "publish_at": "2026-12-12T15:00:00+03:00",
+      "title": "Deniz'in Planı"
+    },
+    {
+      "ep": 29,
+      "video_id": null,
+      "publish_at": "2026-12-12T21:00:00+03:00",
+      "title": "Hüsnü'nün İtirafı"
+    },
+    {
+      "ep": 30,
+      "video_id": null,
+      "publish_at": "2026-12-13T09:00:00+03:00",
+      "title": "Yer Değiştirme"
+    },
+    {
+      "ep": 31,
+      "video_id": null,
+      "publish_at": "2026-12-13T15:00:00+03:00",
+      "title": "Dört Vuruş"
+    },
+    {
+      "ep": 32,
+      "video_id": null,
+      "publish_at": "2026-12-13T21:00:00+03:00",
+      "title": "Merdivenle 13'e"
+    },
+    {
+      "ep": 33,
+      "video_id": null,
+      "publish_at": "2026-12-14T09:00:00+03:00",
+      "title": "1987 Gecesi"
+    },
+    {
+      "ep": 34,
+      "video_id": null,
+      "publish_at": "2026-12-14T15:00:00+03:00",
+      "title": "Kiracı'nın Yüzü"
+    },
+    {
+      "ep": 35,
+      "video_id": null,
+      "publish_at": "2026-12-14T21:00:00+03:00",
+      "title": "Nermin'in Sonu"
+    },
+    {
+      "ep": 36,
+      "video_id": null,
+      "publish_at": "2026-12-15T09:00:00+03:00",
+      "title": "Elif'in Seçimi"
+    },
+    {
+      "ep": 37,
+      "video_id": null,
+      "publish_at": "2026-12-15T15:00:00+03:00",
+      "title": "Ali'nin Arkadaşı"
+    },
+    {
+      "ep": 38,
+      "video_id": null,
+      "publish_at": "2026-12-15T21:00:00+03:00",
+      "title": "Duvar"
+    },
+    {
+      "ep": 39,
+      "video_id": null,
+      "publish_at": "2026-12-16T09:00:00+03:00",
+      "title": "Asansör İner"
+    },
+    {
+      "ep": 40,
+      "video_id": null,
+      "publish_at": "2026-12-16T15:00:00+03:00",
+      "title": "On Dördüncü Aile"
     }
   ],
   "youtube_account": "148790",
-  "channel": "Tales & Notes"
+  "channel": "Tales & Notes",
+  "notes": "YouTube kanalı günde ~10 video yükleme sınırına takılıyor. Her çalışmada bekleyen bölümleri sırayla, sınır hatası gelene kadar yükle."
 }

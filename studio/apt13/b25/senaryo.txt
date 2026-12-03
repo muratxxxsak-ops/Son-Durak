@@ -1,0 +1,14 @@
+# APARTMAN 13 · 25. Bölüm "Ali Korkmuyor"
+N|N|Deniz o gece Ali'nin odasında uyudu. Babasının yanında kalmak istemiyordu. Ama gece yarısı, kapının aralığından bir ışık sızdı.
+N|N|Kerem, Ali'nin yatağının ucuna oturmuştu. Hiç kıpırdamadan, uyuyan çocuğa bakıyordu. Elleri dizlerinin üstünde, gözleri ıslaktı.
+D|Deniz|Baba? Ne yapıyorsun burada?
+KX|KeremX|Bakıyorum. Sadece bakıyorum kızım. Uyurken nasıl nefes aldığına. Çok uzun zaman oldu.
+D|Deniz|Ne çok uzun zaman oldu? Her gece görüyorsun onu.
+N|N|Kerem cevap vermedi. Kalkıp sessizce odadan çıktı. Ali gözlerini açtı. Uyumuyormuş.
+A|Ali|Abla. Korkma. O babam değil. Biliyorum.
+D|Deniz|Ali! Biliyor muydun? Neden söylemedin?
+A|Ali|Çünkü iyi biri. Çok üzgün. Oğlunu kaybetmiş. Arkadaşımın babası o. Arkadaşım söyledi.
+D|Deniz|Peki bizim babamız nerede Ali?
+A|Ali|Yukarıda. Arkadaşımın odasında. Duvarın arkasında. Ama orası çok soğukmuş abla. Babam üşüyormuş.
+N|N|Deniz duvara elini koydu. Duvar buz gibiydi. Ve içinden, çok uzaklardan, tanıdık bir ses fısıldadı. Gerçek babasının sesi.
+K|Kerem|Deniz… Beni buradan çıkarın.

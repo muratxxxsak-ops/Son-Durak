@@ -1,0 +1,14 @@
+# APARTMAN 13 · 34. Bölüm "Kiracı'nın Yüzü"
+N|N|Deniz koştu. Dumanın içinden, hatıra insanların arasından geçerek on üç sıfır bire koştu. İçerideki adam, hâlâ dolapları açıp kapatıyordu.
+D|Deniz|Mehmet amca! Durun! Beni dinleyin!
+N|N|Adam döndü. Deniz onun yüzünü ilk kez gördü. Bir canavarın yüzü değildi. Kirli, yorgun, sakallı bir babanın yüzüydü. Gözleri kıpkırmızıydı. Kırk yıldır ağlamaktan.
+KI|Kiraci|Sen kimsin? Benim Ali'mi gördün mü? Sekiz yaşında. Kırmızı itfaiye arabası var elinde. Her yere onunla gider.
+D|Deniz|Ben Deniz. Kerem'in kızıyım. Sizin yeğeninizin. Ve evet, Ali'yi gördüm. Burada değil. Karşıda. On üç sıfır ikide.
+KI|Kiraci|On üç sıfır iki mi? Orası boş daire. Orada kimse oturmuyordu ki.
+D|Deniz|Saklanmış amca. Dumandan kaçarken. Siz kırk yıldır yanlış odada arıyorsunuz.
+N|N|Adamın elleri titredi. Dizlerinin üstüne çöktü. Ve kırk yıldır ilk kez, bir hıçkırık, duvarları sarstı.
+KI|Kiraci|Kırk yıl. Kırk yıl bu odada aradım. Her yıl bir aile çağırdım. Belki onlar bulur diye. Kimse bulamadı.
+D|Deniz|Çünkü kimse size sormadı. Herkes sizden korktu.
+N|N|Arkalarında Hüsnü Efendi belirdi. Lamba elinde, gözleri yaşlı. Mehmet başını kaldırdı ve kardeşini tanıdı.
+H|Husnu|Abi. Hadi. Oğlunu almaya gidelim. Ama önce Kerem'i bırak. O senin değil.
+KI|Kiraci|Kerem aşağıda. Benim bedenim değil, onun bedeni. Ama onun ruhu… o burada. Bu dairenin duvarında. Ben onu oraya koydum. Ve geri almak için, birinin aşağıdan o bedeni getirmesi lazım.
