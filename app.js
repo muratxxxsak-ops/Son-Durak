@@ -701,7 +701,7 @@ function editorForm(ed) {
     <div class="card" id="editor">
       <h3>${ed.isNew ? "Yeni bölüm" : ed.number + ". bölümü düzenle"}</h3>
       <label>Hazır taslak yükle</label>
-      <select id="ed-draft"><option value="">— seç —</option>${Object.keys(DRAFTS).map((k) => `<option value="${k}">${k === "1" ? "1. bölüm: 03:17" : k[0] + ". bölüm, " + k[1] + " seçildiyse: " + esc(DRAFTS[k].title)}</option>`).join("")}</select>
+      <select id="ed-draft"><option value="">— seç —</option>${Object.keys(DRAFTS).map((k) => `<option value="${k}">${k === "1" ? "1. bölüm: 03:17" : k.slice(0, -1) + ". bölüm (önceki durakta " + k.slice(-1) + " kazandıysa): " + esc(DRAFTS[k].title)}</option>`).join("")}</select>
       <div class="grid2">
         <div><label for="ed-number">Bölüm no</label><input id="ed-number" type="number" min="1" max="${TOTAL_STOPS + 1}" value="${esc(ed.number)}"></div>
         <div><label for="ed-stop">Durak adı</label><input id="ed-stop" value="${esc(ed.stop)}"></div>
@@ -1095,7 +1095,7 @@ document.addEventListener("change", (ev) => {
   if (ev.target.id === "ed-draft" && ev.target.value) {
     const d = DRAFTS[ev.target.value];
     const ed = state.admin.editing;
-    Object.assign(ed, { number: d.number, stop: d.stop, title: d.title, intro: d.intro, body: d.body, choices: d.choices });
+    Object.assign(ed, { number: d.number, stop: d.stop, title: d.title, intro: d.intro, body: d.body, choices: d.choices, tones: d.tones || ed.tones || {} });
     if (ed.isNew && d.number !== 1) { ed.pub = nextEightAm(); ed.close = defaultClose(ed.pub); }
     render();
   }
