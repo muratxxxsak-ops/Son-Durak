@@ -52,3 +52,26 @@ def run(SC, t):
             fx, fy, z0, z1 = sc.get('cam', (540, 1150, 1.0, 1.08))
             return f, fx, fy, z0 + (z1 - z0) * ease(lt / dur)
         s0 = end
+def corridor(f, t, lt, door=None, open_=0.0, fire=0.0):
+    d = ImageDraw.Draw(f); d.rectangle([0, 0, W, H], fill=(18, 14, 12))
+    d.polygon([(0, 0), (400, 700), (400, 1350), (0, H)], fill=(44, 36, 30)); d.polygon([(W, 0), (680, 700), (680, 1350), (W, H)], fill=(38, 30, 26))
+    d.polygon([(0, H), (W, H), (680, 1350), (400, 1350)], fill=(30, 26, 24)); d.rectangle([400, 700, 680, 1350], fill=(10, 8, 8))
+    for i, (x0, x1, y0, y1, side) in enumerate([(60, 220, 330, 1650, 'L'), (250, 350, 560, 1470, 'L'), (860, 1020, 330, 1650, 'R'), (730, 830, 560, 1470, 'R')]):
+        num = ['1301', '1302', '1304', '1303'][i]
+        d.polygon([(x0, y0 + (40 if side == 'L' else 0)), (x1, y0 + (0 if side == 'L' else 40)), (x1, y1 - (0 if side == 'L' else 40)), (x0, y1 - (40 if side == 'L' else 0))], fill=(70, 50, 36))
+        d.text(((x0 + x1) / 2, y0 + 80), num, font=F('bold', 30 if i % 2 else 40), fill=(200, 170, 120), anchor='mm')
+        if door == num and open_ > 0:
+            d.polygon([(x0 + 10, y0 + 60), (x0 + 10 + (x1 - x0 - 20) * (1 - open_), y0 + 60), (x0 + 10 + (x1 - x0 - 20) * (1 - open_), y1 - 60), (x0 + 10, y1 - 60)], fill=(6, 4, 4))
+            glow(f, (x0 + x1) / 2, (y0 + y1) / 2, (255, 190, 110), 200, int(90 * open_)); d = ImageDraw.Draw(f)
+    glow(f, 540, 1020, (255, 120, 60) if fire else (200, 180, 150), 360, int(40 + 100 * fire))
+    particles(f, t, ASH, (190, 185, 180), up=fire > 0, n=60, speed=25 + 60 * fire)
+def apt87(f, t, lt, photo=0.0):
+    d = ImageDraw.Draw(f); d.rectangle([0, 0, W, H], fill=(60, 46, 34)); d.rectangle([0, 1350, W, H], fill=(44, 32, 24))
+    d.rectangle([140, 400, 420, 800], fill=(40, 40, 60)); d.rectangle([600, 480, 900, 760], fill=(90, 70, 50)); d.rectangle([250, 1150, 830, 1220], fill=(100, 70, 40)); d.rectangle([280, 1220, 310, 1400], fill=(70, 50, 30)); d.rectangle([770, 1220, 800, 1400], fill=(70, 50, 30))
+    sign(f, '13.11.1987', 750, 560, 40, (220, 200, 160))
+    if photo > 0:
+        d.rectangle([470, 980, 610, 1150], fill=(230, 220, 190)); d.rectangle([485, 995, 595, 1120], fill=(120, 110, 96))
+        put(f, spr('man', 120, **dict(KEREM, rim=(240, 220, 180))), 540, 1120); glow(f, 540, 1060, (255, 220, 160), 140, int(110 * photo))
+    particles(f, t, ASH, (170, 160, 150), n=25, speed=10)
+def noshadow(f, x, y, show=True):
+    if show: ImageDraw.Draw(f).ellipse([x - 140, y - 20, x + 140, y + 20], fill=(10, 8, 8))

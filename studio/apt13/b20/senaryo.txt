@@ -1,0 +1,13 @@
+# APARTMAN 13 · 20. Bölüm "Asansör"
+N|N|Elif, Nermin Hanım'ın dediklerini Kerem'e anlattığında, Kerem kimseye bağırmadı. Sadece pencereden uzun uzun dışarı baktı.
+K|Kerem|Ailemden birini istiyor. Peki. O zaman en büyükleri gidecek.
+E|Elif|Kerem, ne diyorsun? Hayır. Polise gideriz. Taşınırız. Bu gece başka yerde kalırız.
+K|Kerem|Bu bizim soyadımız Elif. Amcamın ailesi o katta yandı. Belki bu iş benim borcum. Gidip onunla konuşacağım. Erkek erkeğe.
+N|N|Gece saat üçe iki vardı. Elif yorgunluktan koltukta uyuyakalmıştı. Kerem sessizce ayakkabılarını giydi. Deniz'in kazan dairesinden getirdiği anahtarı cebine koydu.
+A|Ali|Baba? Nereye gidiyorsun? Gitme. Arkadaşım diyor ki, gidersen dönersin ama sen olarak dönmezsin.
+K|Kerem|Uyu oğlum. Sabah kahvaltıda buradayım. Söz.
+N|N|Asansörün kapısı açıktı. Sanki onu bekliyordu. Kerem içeri girdi. On ikinin üstündeki etiketsiz düğme, kırmızı kırmızı yanıyordu.
+K|Kerem|Tamam. Geldim işte. Konuşalım.
+N|N|Kerem düğmeye bastı. Asansör sarsıldı ve yukarı çıkmaya başladı. Gösterge on ikide durdu. Sonra karardı. Sonra kırmızı bir on üç yandı.
+N|N|Kapılar açıldı. Karşısında kül kokulu, loş bir koridor uzanıyordu. Tavandan, kar gibi, gri küller yağıyordu.
+KI|Kiraci|Hoş geldin Kerem. Seni çok bekledim. Yeğenim.
