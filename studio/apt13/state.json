@@ -252,5 +252,16 @@
   ],
   "youtube_account": "148790",
   "channel": "Tales & Notes",
-  "notes": "YouTube kanalı günde ~10 video yükleme sınırına takılıyor. Her çalışmada bekleyen bölümleri sırayla, sınır hatası gelene kadar yükle."
+  "notes": "YouTube kanalı günde ~10 video yükleme sınırına takılıyor. Her çalışmada bekleyen bölümleri sırayla, sınır hatası gelene kadar yükle.",
+  "instagram": {
+    "account": "keddyyy_mz",
+    "account_id": "17841400481672218",
+    "slots_local": [
+      "09:00",
+      "15:00",
+      "21:00"
+    ],
+    "next_ep": 1,
+    "posts": []
+  }
 }

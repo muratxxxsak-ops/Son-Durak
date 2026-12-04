@@ -1,6 +1,6 @@
 # Apartman 13 · YouTube stüdyosu: günlük çalışma talimatı
 
-Bu dosya, her gün otomatik çalışan oturumun izlediği talimattır. Kanal: "Tales & Notes" (Windsor youtube hesap id: 148790). **Bu dizi Instagram'a asla paylaşılmaz.**
+Bu dosya, her gün otomatik çalışan oturumun izlediği talimattır. Kanal: "Tales & Notes" (Windsor youtube hesap id: 148790). **Bu dizi Instagram'da sadece `keddyyy_mz` hesabında paylaşılır; o paylaşımları ayrı bir görev yapar (`INSTAGRAM.md`). Bu günlük YouTube görevi Instagram'a hiçbir şey paylaşmaz.**
 
 ## 0. Hazırlık
 1. Repo: `muratxxxsak-ops/Son-Durak` (push erişimiyle ekle, klonla). Repo kökünde: `bash studio/apt13/setup.sh`
@@ -53,6 +53,6 @@ Bu dosya, her gün otomatik çalışan oturumun izlediği talimattır. Kanal: "T
 3. Kullanıcıya 3–4 satırlık Türkçe bildirim gönder (PushNotification).
 
 ## Kurallar
-- Instagram'a, TikTok'a veya başka bir hesaba paylaşım yapma.
+- Bu görev sadece YouTube'a yükler. Instagram paylaşımı yalnızca `INSTAGRAM.md` görevinin işidir ve yalnızca `keddyyy_mz` hesabına yapılır. `murat250sr1` Instagram hesabına, TikTok'a veya başka bir hesaba asla paylaşım yapma.
 - Bir yükleme hata verirse aynı videoyu iki kez yükleme; önce kanaldaki son videoları oku.
 - Takıldığın bir şey olursa durma: yapabildiğin kadarını yap, sorunu rapora yaz.
