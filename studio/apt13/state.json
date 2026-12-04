@@ -261,7 +261,14 @@
       "15:00",
       "21:00"
     ],
-    "next_ep": 1,
-    "posts": []
+    "next_ep": 2,
+    "posts": [
+      {
+        "ep": 1,
+        "media_id": "17970807867211499",
+        "posted_at": "2026-12-04T23:57:10+03:00",
+        "note": "kullanıcı isteğiyle hemen paylaşıldı"
+      }
+    ]
   }
 }
