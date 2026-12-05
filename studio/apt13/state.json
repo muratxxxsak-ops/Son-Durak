@@ -6,7 +6,7 @@
     "21:00"
   ],
   "timezone": "Europe/Istanbul",
-  "rendered_through": 30,
+  "rendered_through": 32,
   "youtube": [
     {
       "ep": 1,
@@ -179,13 +179,13 @@
     },
     {
       "ep": 29,
-      "video_id": null,
+      "video_id": "e47yMpNHZuk",
       "publish_at": "2026-12-12T21:00:00+03:00",
       "title": "Hüsnü'nün İtirafı"
     },
     {
       "ep": 30,
-      "video_id": null,
+      "video_id": "qaemqd1ANxc",
       "publish_at": "2026-12-13T09:00:00+03:00",
       "title": "Yer Değiştirme"
     },
