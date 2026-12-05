@@ -43,6 +43,7 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 | `chat` | Mesajlaşma hikâyesi, ters köşe son (korku/gerilim/komedi) | 25–35 sn | EN |
 | `riddle` | Bilmece, defter + düşünme sayacı | 25–35 sn | EN |
 | `mindtrick` | "Aklından bir sayı tut", kara tahta | 20–30 sn | EN |
+| `explain` | Merak/bilim/gizem anlatımı, hareketli şemalar ("Why is the sky blue?", "The Wow! Signal") | 25–35 sn | EN |
 | `oddone` | "Farklı olanı bul", zorlaşan seviyeler | 25–35 sn | EN |
 
 **Sıradaki formatlar (her gün en az 1 yeni format ya da büyük varyant eklenecek):**
@@ -115,3 +116,13 @@ Kaynaklar: YouTube Shorts ürün sorumlusu Todd Sherman röportajı (Search Engi
 5. **Ton:** Samimi, meraklı, oyuna çağıran. Her video izleyiciye bir şey yaptırır: cevap ver, tahmin et, sayı tut, rengini seç.
 
 Yeni format eklerken bu 5 imzayı koru. Mantık başka kanallarla aynı olabilir, ama görünüş ve his Neuron Snack'e ait olmalı.
+
+## 7. İçerik sütunları (kullanıcı isteği: merak, gizem, bilim, öğrenme)
+Kanal sadece oyun değil, **"lokmalık öğrenme"** kanalı. Her gün 6 video şu 5 sütundan dengeli seçilir. **En az 2 video öğren/merak/gizem** sütunundan olur:
+1. **Oyna:** quiz, bilmece, farklı olanı bul, akıl okuma, tahmin yarışı
+2. **Öğren:** bilim, uzay, insan vücudu, hayvanlar, "nasıl çalışır", tarih tuhaflıkları (`explain`, `facts`)
+3. **Merak/Gizem:** çözülmemiş gizemler, tuhaf ama gerçek olaylar, kayıp şeyler, garip sinyaller (`explain`). Sadece belgelenmiş olaylar anlatılır. Spekülasyon spekülasyon olarak söylenir ("still debated", "nobody knows").
+4. **Hikâye:** ters köşe mesajlaşma ve kısa hikâyeler (kurgu olduğu belli)
+5. **İzle-tatmin:** fizik simülasyonları, göz yanılmaları
+
+**Doğruluk kuralı:** Öğren ve Merak videolarındaki her bilgi bilinen güvenilir bilgiye dayanır. Emin olunmayan tarih, sayı ya da isim kullanılmaz; gerekirse WebSearch ile doğrulanır. Kanca merak uyandırır ama yalan söylemez.

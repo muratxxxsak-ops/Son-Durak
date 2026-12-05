@@ -11,7 +11,7 @@
     "01:00",
     "04:00"
   ],
-  "next_id": 12,
+  "next_id": 14,
   "formats": [
     "quiz",
     "escape",
@@ -20,7 +20,8 @@
     "chat",
     "oddone",
     "riddle",
-    "mindtrick"
+    "mindtrick",
+    "explain"
   ],
   "format_scores": {},
   "last_new_format_date": "2026-12-05",
@@ -66,6 +67,10 @@
     ],
     "mindtricks": [
       "x2 +10 /2 -n = 5"
+    ],
+    "explainers": [
+      "Why is the sky blue (Rayleigh, sunset)",
+      "Wow! signal 1977"
     ]
   },
   "uploads": [
@@ -118,6 +123,17 @@
       "last_error": "2026-12-05T18:59+03:00 upload_video: HTTP 400 The user has exceeded the number of videos they may upload."
     },
     {
+      "id": "s012",
+      "video_id": null,
+      "status": "pending",
+      "format": "explain",
+      "lang": "en",
+      "title": "Why Is the Sky Blue? (Explained in 25 Seconds) 🌍",
+      "palette": "ocean",
+      "music": "chill",
+      "voice": "en-US-EmmaNeural"
+    },
+    {
       "id": "s002",
       "video_id": null,
       "status": "pending",
@@ -157,6 +173,17 @@
       "format": "illusion",
       "lang": "en",
       "title": "Stare at the Red Dot… This Black & White Photo Turns Color 👁️",
+      "palette": "noir",
+      "music": "mystery",
+      "voice": "en-GB-RyanNeural"
+    },
+    {
+      "id": "s013",
+      "video_id": null,
+      "status": "pending",
+      "format": "explain",
+      "lang": "en",
+      "title": "The Wow! Signal: A 72-Second Message Nobody Can Explain 📡",
       "palette": "noir",
       "music": "mystery",
       "voice": "en-GB-RyanNeural"
@@ -202,5 +229,12 @@
   ],
   "language": "en",
   "playlists": {},
-  "replied": []
+  "replied": [],
+  "content_pillars": [
+    "Oyna (quiz, bulmaca, bilmece, tahmin)",
+    "Öğren (bilim, uzay, nasıl çalışır, tarih)",
+    "Merak/Gizem (çözülmemiş gizemler, tuhaf olaylar)",
+    "Hikâye (ters köşe mesaj/kısa hikâye)",
+    "İzle-tatmin (fizik simülasyonu, illüzyon)"
+  ]
 }

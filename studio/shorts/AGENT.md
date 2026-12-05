@@ -22,7 +22,7 @@ Bu dosyayı her gün otomatik çalışan oturum izler. Kanal: "Tales & Notes" (W
   - Aynı format tekrar kullanılırken **alt tarzı da değişir**: farklı konu/tema (ör. quiz: bilim → tarih → coğrafya → film), farklı mekanik (ör. escape: halka sayısı, top sayısı, yerçekimi, şekil, melodi), farklı tür (ör. chat: korku → komedi → gizem → romantik), farklı palet, arka plan, müzik, ses ve hız. Format + palet + arka plan + müzik kombinasyonu son 30 videoda kullanılmışsa kullanılmaz.
   - Kullanılmış soru, bilgi, hikâye, bilmece, seviye, kanca cümlesi ve başlık (`state.json → used` ve bütün `specs/`) asla tekrar kullanılmaz.
   - **Sadece İngilizce** (kullanıcı kararı). Sesler dönüşümlü kullanılır.
-  - Hepsi aynı çatı altında: izleyiciyi oyuna katan merak/zekâ videoları (PLAN.md §5).
+  - Hepsi aynı çatı altında: izleyiciyi oyuna katan merak/zekâ videoları (PLAN.md §5). İçerik sütunları PLAN.md §7'de: her gün en az 2 öğren/merak/gizem videosu (`explain` ya da `facts`). Bilgiler doğrulanır.
   - **Her gün en az 1 yeni format ya da büyük varyant** ekle (PLAN.md §2'deki listeden ya da araştırmadan çıkan yeni bir viral fikirden). `formats/<ad>.py` olarak yaz, `build/setup/draw/sfx` arayüzünü kullan. Yeni format o günün videolarından biri olur ve `state.json → formats`'a eklenir.
   - Haftada bir (pazartesi) WebSearch ile güncel viral Shorts trendlerine bak. Yeni fikirleri PLAN.md'deki "sıradaki formatlar" listesine ekle.
 - En iyi performans gösteren formatlar (`format_scores`) diğerlerinden önce seçilir, ama yukarıdaki kurallar yine geçerlidir.

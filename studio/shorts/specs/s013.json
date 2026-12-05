@@ -1,0 +1,101 @@
+{
+  "id": "s013",
+  "format": "explain",
+  "lang": "en",
+  "voice": "en-GB-RyanNeural",
+  "rate": "+4%",
+  "palette": "noir",
+  "music": "mystery",
+  "music_gain": 0.9,
+  "seed": 13,
+  "bg_style": "dots",
+  "title": "The Wow! Signal: A 72-Second Message Nobody Can Explain 📡",
+  "category_id": "27",
+  "description": "In 1977 a radio telescope caught a signal so strong an astronomer wrote \"Wow!\" next to it. It has never been heard again.\n\n#mystery #space #wowsignal #astronomy #unsolved",
+  "tags": [
+    "wow signal",
+    "space mystery",
+    "unsolved mysteries",
+    "astronomy",
+    "radio telescope",
+    "aliens",
+    "science",
+    "1977"
+  ],
+  "beats": [
+    {
+      "say": "In 1977, a telescope heard something from space. And it has never heard it again.",
+      "big": "THE WOW! SIGNAL",
+      "visual": {
+        "type": "dish"
+      }
+    },
+    {
+      "say": "The Big Ear radio telescope in Ohio was scanning the sky, night after night.",
+      "visual": {
+        "type": "dish"
+      }
+    },
+    {
+      "say": "On August fifteenth, a signal appeared that was far stronger than the background noise.",
+      "big": "AUG 15, 1977",
+      "visual": {
+        "type": "timeline",
+        "marks": [
+          [
+            "1973",
+            "SETI search starts"
+          ],
+          [
+            "1977",
+            "the signal"
+          ],
+          [
+            "TODAY",
+            "still unexplained"
+          ]
+        ]
+      }
+    },
+    {
+      "say": "Astronomer Jerry Ehman saw it on the printout, circled it, and wrote one word.",
+      "visual": {
+        "type": "printout",
+        "cols": [
+          "111111",
+          "121111",
+          "6EQUJ5",
+          "111211",
+          "111111"
+        ],
+        "hi": [
+          2,
+          0,
+          5
+        ],
+        "note": "Wow!"
+      },
+      "min": 3.0,
+      "reveal": true
+    },
+    {
+      "say": "It lasted about seventy two seconds. Exactly what you'd expect from a source fixed in the sky.",
+      "visual": {
+        "type": "counter",
+        "value": 72,
+        "suffix": " SEC",
+        "label": "signal length",
+        "dur": 1.5
+      }
+    },
+    {
+      "say": "Scientists have searched that spot again and again. Nothing. Its source is still debated today.",
+      "big": "STILL UNSOLVED",
+      "visual": {
+        "type": "question"
+      }
+    }
+  ],
+  "outro": "Aliens, comet, or something else?",
+  "outro_say": "Aliens, a natural source, or something else? What do you think?"
+}

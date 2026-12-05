@@ -1,0 +1,74 @@
+{
+  "id": "s012",
+  "format": "explain",
+  "lang": "en",
+  "voice": "en-US-EmmaNeural",
+  "rate": "+8%",
+  "palette": "ocean",
+  "music": "chill",
+  "music_gain": 0.85,
+  "seed": 12,
+  "bg_style": "dots",
+  "title": "Why Is the Sky Blue? (Explained in 25 Seconds) 🌍",
+  "category_id": "27",
+  "description": "The sky isn't actually painted blue. Here's what sunlight and air are really doing, and why sunsets turn orange.\n\n#science #sky #physics #learnontiktok #didyouknow",
+  "tags": [
+    "why is the sky blue",
+    "science",
+    "physics",
+    "rayleigh scattering",
+    "sunset",
+    "explained",
+    "learn",
+    "fun science"
+  ],
+  "beats": [
+    {
+      "say": "Why is the sky blue? It's not water, and it's not space.",
+      "big": "WHY IS THE SKY BLUE?",
+      "visual": {
+        "type": "sky",
+        "mode": "day"
+      }
+    },
+    {
+      "say": "Sunlight looks white, but it's actually every color mixed together.",
+      "big": "WHITE = ALL COLORS",
+      "visual": {
+        "type": "sun_spectrum"
+      }
+    },
+    {
+      "say": "Each color travels as a wave. Blue waves are short. Red waves are long.",
+      "visual": {
+        "type": "waves"
+      }
+    },
+    {
+      "say": "When sunlight hits the air, tiny molecules bounce the short blue waves in every direction.",
+      "big": "AIR SCATTERS BLUE",
+      "visual": {
+        "type": "scatter"
+      }
+    },
+    {
+      "say": "So blue light reaches your eyes from all over the sky.",
+      "visual": {
+        "type": "sky",
+        "mode": "day"
+      }
+    },
+    {
+      "say": "At sunset, light crosses much more air. Most of the blue is scattered away, so oranges and reds are left.",
+      "big": "SUNSET = LESS BLUE",
+      "visual": {
+        "type": "sky",
+        "mode": "sunset",
+        "animate": true
+      },
+      "reveal": true
+    }
+  ],
+  "outro": "What should I explain next?",
+  "outro_say": "What should I explain next? Tell me in the comments."
+}

@@ -26,6 +26,7 @@ def texts(spec):
     for m in spec.get('messages', []):
         if len(m['text']) > 14: out.add(norm(m['text']))
     for lv in spec.get('levels', []): out.add(norm(f"{lv.get('base')}|{lv.get('odd')}"))
+    for b in spec.get('beats', []): out.add(norm(b['say']))
     for k in ('riddles', 'items', 'cards', 'steps', 'lines'):
         for x in spec.get(k, []): out.add(norm(json.dumps(x, ensure_ascii=False)))
     if spec.get('format') == 'illusion': out.add(norm('scene ' + spec.get('scene', '')))
