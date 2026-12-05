@@ -68,4 +68,4 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 ## 4. Yayın takvimi
 - Saatler (Europe/Istanbul): **08:00 · 11:00 · 13:00 · 17:00 · 19:00 · 23:00**. Bunlar Apartman 13'ün 09:00/15:00/21:00 slotlarıyla çakışmaz.
 - YouTube günde yaklaşık 10 yükleme kabul ediyor. Günlük 6 yükleme bu sınırın içinde kalıyor.
-- Videolar `privacy_status: private` + `publish_at` ile zamanlanır.
+- Videolar **anlık paylaşılır** (kullanıcı tercihi, 5 Aralık): her sabah 06:07'de üretim görevi kuyruğu 6 videoya tamamlar. Her slot saatinde paylaşım görevi sıradaki videoyu hemen herkese açık yükler. Böylece günlük yükleme sınırı tek seferde dolmaz ve hata olursa sadece bir slot etkilenir.
