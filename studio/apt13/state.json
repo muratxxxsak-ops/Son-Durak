@@ -6,7 +6,7 @@
     "21:00"
   ],
   "timezone": "Europe/Istanbul",
-  "rendered_through": 28,
+  "rendered_through": 30,
   "youtube": [
     {
       "ep": 1,
@@ -161,19 +161,19 @@
     },
     {
       "ep": 26,
-      "video_id": null,
+      "video_id": "xgZ1kDy3IBA",
       "publish_at": "2026-12-11T21:00:00+03:00",
       "title": "Saadet'in Sırrı"
     },
     {
       "ep": 27,
-      "video_id": null,
+      "video_id": "xiogPNNo-qE",
       "publish_at": "2026-12-12T09:00:00+03:00",
       "title": "Kiracı Konuşur"
     },
     {
       "ep": 28,
-      "video_id": null,
+      "video_id": "YiPP-AN1mTo",
       "publish_at": "2026-12-12T15:00:00+03:00",
       "title": "Deniz'in Planı"
     },
