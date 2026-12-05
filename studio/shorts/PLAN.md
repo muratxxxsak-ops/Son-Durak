@@ -71,7 +71,7 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 - Videolar **anlık paylaşılır** (kullanıcı tercihi, 5 Aralık): her sabah 06:07'de üretim görevi kuyruğu 6 videoya tamamlar. Her slot saatinde paylaşım görevi sıradaki videoyu hemen herkese açık yükler.
 
 ## 4b. Kanal kimliği
-- Kanal adı **Neuron Snack** (@NeuronSnack). Marka kiti `brand/` klasöründe. Video başlıkları ve yorum yanıtları bu kimliğe uygun yazılır (samimi, meraklı, oyuna çağıran).
+- Kanal adı **Neuron Snack** (@NeuronSnack1). Marka kiti `brand/` klasöründe. Video başlıkları ve yorum yanıtları bu kimliğe uygun yazılır (samimi, meraklı, oyuna çağıran).
 
 ## 5. Algoritma: keşfete nasıl düşülür (araştırma, 5 Aralık)
 Kaynaklar: YouTube Shorts ürün sorumlusu Todd Sherman röportajı (Search Engine Journal), vidIQ Shorts algoritma rehberi (Ekim 2026), vidIQ "ilk 10 video" çalışması (Temmuz 2026, 448 bin kanal), AIR Media-Tech çok dilli kanal analizi.
