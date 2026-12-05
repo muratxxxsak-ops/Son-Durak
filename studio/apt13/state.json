@@ -6,7 +6,7 @@
     "21:00"
   ],
   "timezone": "Europe/Istanbul",
-  "rendered_through": 24,
+  "rendered_through": 25,
   "youtube": [
     {
       "ep": 1,
@@ -131,25 +131,25 @@
     },
     {
       "ep": 21,
-      "video_id": null,
+      "video_id": "OD8G0oBiAU4",
       "publish_at": "2026-12-10T09:00:00+03:00",
       "title": "Kül Koridoru"
     },
     {
       "ep": 22,
-      "video_id": null,
+      "video_id": "3AojrQvUYMQ",
       "publish_at": "2026-12-10T15:00:00+03:00",
       "title": "Kapı 1301"
     },
     {
       "ep": 23,
-      "video_id": null,
+      "video_id": "MfAEvyFYSZ0",
       "publish_at": "2026-12-10T21:00:00+03:00",
       "title": "Dönen Kerem"
     },
     {
       "ep": 24,
-      "video_id": null,
+      "video_id": "C2sxE22sSqs",
       "publish_at": "2026-12-11T09:00:00+03:00",
       "title": "Elif Fark Eder"
     },
