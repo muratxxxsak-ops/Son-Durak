@@ -1,0 +1,70 @@
+{
+  "id": "s007",
+  "format": "quiz",
+  "lang": "en",
+  "voice": "en-US-EmmaNeural",
+  "rate": "+10%",
+  "palette": "ocean",
+  "music": "tension",
+  "bg_style": "dots",
+  "seed": 77,
+  "timer": 3,
+  "title": "Space Quiz: Can You Get 4/4? 🚀",
+  "hook_big": "4/4?",
+  "hook": "Space quiz. Can you get all 4?",
+  "hook_say": "Space quiz. Can you get all four right?",
+  "questions": [
+    {
+      "q": "Which planet has the most known moons?",
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Uranus"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "How long does sunlight take to reach Earth?",
+      "options": [
+        "8 seconds",
+        "8 minutes",
+        "8 hours"
+      ],
+      "answer": 1,
+      "reveal_say": "About eight minutes!"
+    },
+    {
+      "q": "Which planet spins on its side?",
+      "options": [
+        "Neptune",
+        "Mars",
+        "Uranus"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What is the hottest planet in our solar system?",
+      "options": [
+        "Mercury",
+        "Venus",
+        "Mars"
+      ],
+      "answer": 1,
+      "reveal_say": "Venus! Even hotter than Mercury."
+    }
+  ],
+  "outro_big": "?/4",
+  "outro": "Comment your score!",
+  "outro_say": "Comment your score!",
+  "description": "Four space questions, three seconds each. How many did you get right? Comment your score!\n\n#space #quiz #trivia #astronomy #brainteaser",
+  "tags": [
+    "space quiz",
+    "trivia",
+    "astronomy",
+    "planets",
+    "quiz",
+    "general knowledge",
+    "brain test"
+  ],
+  "category_id": "27"
+}

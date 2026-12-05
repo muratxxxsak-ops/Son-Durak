@@ -1,6 +1,6 @@
 # Tales & Notes · Viral Shorts planı (5 Aralık 2026)
 
-Apartman 13 dizisinin yeni bölüm yüklemesi durduruldu. Zamanlanmış 21–30. bölümler 10–13 Aralık'ta kendi saatlerinde yayınlanacak. Kanal artık **her gün 6 farklı Shorts** yayınlıyor. Videolar Türkçe ve İngilizce karışık, konu serbest. Her video bir öncekinden farklı formatta ve tarzda olmalı.
+Apartman 13 dizisinin yeni bölüm yüklemesi durduruldu. Zamanlanmış 21–30. bölümler 10–13 Aralık'ta kendi saatlerinde yayınlanacak. Kanal artık **her gün 6 farklı Shorts** yayınlıyor. **Dil: sadece İngilizce** (kullanıcı kararı, 5 Aralık; algoritma araştırması §5). Konu serbest ama hepsi aynı çatı altında: **izleyiciyi oyuna katan merak/zekâ videoları**. Her video bir öncekinden farklı formatta ve tarzda olmalı.
 
 ## 1. Araştırma: milyonlarca izlenen Shorts'ta ortak olan şeyler
 Kaynaklar: Virlo'nun en çok izlenen 50 Shorts çalışması (20 Kasım 2026), aifreeforever "2026'nın en çok izlenen Shorts'ları" listesi, virvid/anijam format analizleri, YouTube'un Temmuz 2026 "özgün olmayan içerik" politikası.
@@ -36,14 +36,14 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 ## 2. Format kütüphanesi (motor: `studio/shorts/engine.py`)
 | format | ilham aldığı viral tür | süre | dil |
 |---|---|---|---|
-| `quiz` | Bilgi yarışması, "5/5 yapabilir misin" | 30–45 sn | TR/EN |
-| `escape` | Fizik simülasyonu, "hangi top önce kaçar" (satisfying + yorum tahmini) | 25–35 sn | EN ağırlıklı |
-| `illusion` | Göz yanılması, "noktaya 15 sn bak" | 35–45 sn | TR/EN |
-| `facts` | Art arda şaşırtıcı bilgiler, kinetik yazı | 20–35 sn | TR/EN |
-| `chat` | Mesajlaşma hikâyesi, ters köşe son (korku/gerilim/komedi) | 30–45 sn | TR/EN |
-| `oddone` | "Farklı olanı bul", zorlaşan seviyeler | 25–35 sn | TR/EN |
+| `quiz` | Bilgi yarışması, "5/5 yapabilir misin" | 25–35 sn | EN |
+| `escape` | Fizik simülasyonu, "hangi top önce kaçar" (satisfying + yorum tahmini) | 25–35 sn | EN |
+| `illusion` | Göz yanılması, "noktaya 15 sn bak" | 30–40 sn | EN |
+| `facts` | Art arda şaşırtıcı bilgiler, kinetik yazı | 20–30 sn | EN |
+| `chat` | Mesajlaşma hikâyesi, ters köşe son (korku/gerilim/komedi) | 25–35 sn | EN |
+| `oddone` | "Farklı olanı bul", zorlaşan seviyeler | 25–35 sn | EN |
 
-**Sıradaki formatlar (her 2 günde en az 1 yeni format ya da büyük varyant eklenecek):**
+**Sıradaki formatlar (her gün en az 1 yeni format ya da büyük varyant eklenecek):**
 - `riddle`: bilmece + geri sayım
 - `mindtrick`: "aklından bir sayı tut" matematik hilesi
 - `wyr`: "hangisini seçerdin" oylaması
@@ -59,13 +59,40 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 - **Kesin kural (kullanıcı, 5 Aralık): her video bir öncekinden farklı olur, aynı video asla iki kez paylaşılmaz.** `check_unique.py` her yüklemeden önce bunu denetler: aynı dosya, aynı başlık, tekrar eden içerik, son 30 videoda kullanılmış stil kombinasyonu ya da önceki videoyla aynı format varsa yüklemeyi engeller.
 - Her gün en az 1 yeni format ya da büyük varyant eklenir.
 - Günün 6 videosu **6 farklı format** olur. Aynı format art arda iki kez gelmez, bir gün önceki son videoyla da aynı formatta başlanmaz.
-- Dil dağılımı: günde 3 Türkçe + 3 İngilizce, sırayla dönüşümlü.
+- Dil: sadece İngilizce. Sesler dönüşümlü (Andrew, Ava, Brian, Emma, Ryan, Sonia).
 - Renk paleti, arka plan stili, müzik ruh hali, ses ve hız art arda tekrarlanmaz.
 - Daha önce kullanılmış soru, bilgi, bilmece, hikâye ya da başlık tekrar kullanılmaz (`state.json → used`).
 - Her video kendi seed'iyle üretilir (fizik ve ızgara düzeni hep farklı).
 - Analize göre en iyi performans gösteren formatlar önce seçilir, ama bir format günde en fazla 1 kez kullanılır. Her gün en az 1 deneme/yeni fikir videosu olur.
 
 ## 4. Yayın takvimi
-- Saatler (Europe/Istanbul): **08:00 · 11:00 · 13:00 · 17:00 · 19:00 · 23:00**. Bunlar Apartman 13'ün 09:00/15:00/21:00 slotlarıyla çakışmaz.
+- Kitle İngilizce olduğu için saatler ABD/İngiltere'nin aktif saatlerine göre seçildi (Europe/Istanbul): **13:00 · 16:00 · 19:00 · 22:00 · 01:00 · 04:00**. Bunlar ABD doğu saatiyle 06:00 · 09:00 · 12:00 · 15:00 · 18:00 · 21:00'e denk geliyor.
 - YouTube günde yaklaşık 10 yükleme kabul ediyor. Günlük 6 yükleme bu sınırın içinde kalıyor.
-- Videolar **anlık paylaşılır** (kullanıcı tercihi, 5 Aralık): her sabah 06:07'de üretim görevi kuyruğu 6 videoya tamamlar. Her slot saatinde paylaşım görevi sıradaki videoyu hemen herkese açık yükler. Böylece günlük yükleme sınırı tek seferde dolmaz ve hata olursa sadece bir slot etkilenir.
+- Videolar **anlık paylaşılır** (kullanıcı tercihi, 5 Aralık): her sabah 06:07'de üretim görevi kuyruğu 6 videoya tamamlar. Her slot saatinde paylaşım görevi sıradaki videoyu hemen herkese açık yükler.
+
+## 5. Algoritma: keşfete nasıl düşülür (araştırma, 5 Aralık)
+Kaynaklar: YouTube Shorts ürün sorumlusu Todd Sherman röportajı (Search Engine Journal), vidIQ Shorts algoritma rehberi (Ekim 2026), vidIQ "ilk 10 video" çalışması (Temmuz 2026, 448 bin kanal), AIR Media-Tech çok dilli kanal analizi.
+
+**Nasıl çalışıyor?**
+1. Her Shorts önce küçük bir **test kitlesine** gösterilir. Bu kitlede iyi sonuç verirse daha geniş kitlelere açılır (keşfet). Kötü sonuç verirse birkaç yüz izlenmede durur.
+2. En önemli ilk sinyal **izlendi mi, kaydırıldı mı** oranıdır (Viewed vs Swiped away). Sonra izlenme yüzdesi ve tekrar izlenme (loop) gelir. Ardından beğeni, yorum, paylaşım ve abone gelir.
+3. YouTube'a göre "algoritma, izleyicinin kendisidir". Kanal belirli bir kitleye hitap ettikçe test kitlesi daha isabetli seçilir. Her videoda farklı bir kitle hedeflenirse sistem tahmin etmek zorunda kalır. Diller de ayrı pazarlardır ve öneriler diller arasında serbestçe geçmez. Bu yüzden kanal **sadece İngilizce** oldu.
+4. Yeni kanallarda Shorts'un ortanca izlenmesi ilk videodan itibaren ~1.300 civarında. Ama her kanalın ilk 10 videosundan biri ortancanın ~6,5 katına çıkıyor. Kanalların %48'i ilk 10 Shorts içinde en az bir kez 10.000 izlenmeyi geçiyor. Yani düzenli ve çok video paylaşmak, "patlayan" videoyu bulma şansını artırıyor. 200+ Shorts paylaşan kanallarda izlenme istikrarla yükseliyor.
+5. En iyi süreler 13 sn ve 60 sn civarı. Asıl kural şu: fikri anlatan **en kısa süre**. Uzun giriş, yavaş tempo ve geciken sonuç öldürür.
+6. Başlık, açıklama ve etiketler videonun aramada ve önerilerde anlaşılmasına yardım eder. Hashtag şart değil, birkaç tane alakalı olanı yeter.
+
+**Uyguladığımız kurallar**
+- **İlk kare = kanca.** Videonun 0. saniyesinde büyük yazı ve merak sorusu ekranda olur. Boş ekran, logo ya da yavaş açılış olmaz. Motor buna göre düzeltildi.
+- **Döngü.** Son 0,4 saniye ilk kareye geçiş yapar. Video bitince baştan başladığında kesintisiz görünür ve tekrar izlenmeyi artırır.
+- **Süre:** 15–35 sn. Quiz en fazla 4 soru, oddone en fazla 3 seviye.
+- **Etkileşim:** Her video sonunda tek kelimeyle cevaplanabilecek bir soru sorulur ("Comment your score", "Which color?"). Yorumlar test kitlesinde güçlü sinyal verir.
+- **Yorumlara hızlı yanıt.** Her paylaşım çalışması, önceki videolara gelen yeni yorumlara kısa ve sıcak yanıtlar verir. Yanıtlar konuşmayı uzatır.
+- **Başlık:** 40–70 karakter. Hem aranabilir anahtar kelime ("optical illusion", "space quiz") hem merak içerir. 2–4 alakalı hashtag kullanılır.
+- **Çatı kimlik:** Her video farklı format olsa da hepsi "izleyiciyi oyuna katan merak/zekâ" kategorisindedir: quiz, bulmaca, illüzyon, tahmin yarışı, şaşırtıcı bilgi, ters köşe hikâye.
+- **Ölçüm:** Windsor'da "kaydırıldı" verisi yok. Bunun yerine `engaged_views / views` ve `average_view_percentage` takip edilir. Bu oranları yüksek olan formatlar daha sık seçilir.
+- **Yapılmayacaklar:** Para ile izlenme ya da abone almak, "sub4sub", bot, aynı videoyu yeniden yüklemek, düşük performanslı videoları silmek. Bunlar kanala zarar verir.
+
+**Kullanıcının elle yapabileceği ücretsiz destekler (isteğe bağlı)**
+- Kanal adını ve açıklamasını İngilizce merak/zekâ temasına uygun yapmak.
+- YouTube Studio'da "Brain Games", "Illusions", "Quizzes" gibi oynatma listeleri açmak. Windsor oynatma listesi oluşturamıyor ama id'leri `state.json → playlists`'e yazılırsa görevler videoları otomatik ekler.
+- İlk saatlerde videoları kendi çevresinde paylaşmak (WhatsApp, diğer hesaplar).

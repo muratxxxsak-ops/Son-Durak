@@ -56,7 +56,7 @@ def draw(ctx, t):
     s, lt = seg_at(ctx, t); spec = ctx.spec; pal = ctx.pal
     im = bg(ctx, t, spec.get('bg_style', 'grid')); d = ImageDraw.Draw(im)
     if s['kind'] in ('hook', 'outro'):
-        a = ease_back(lt / 0.45)
+        a = (0.82 + 0.18 * ease_back(lt / 0.45)) if s['kind'] == 'hook' else ease_back(lt / 0.45)
         big = spec.get('hook_big', 'FIND IT') if s['kind'] == 'hook' else spec.get('outro_big', '?/3')
         sp = text_sprite(big, 'anton', 260, pal['acc'], 12); scaled_paste(im, sp, W / 2, 680, a)
         text_block(d, spec['hook'] if s['kind'] == 'hook' else spec['outro'], 'archivo', W / 2, 1100, 920, 420, pal['fg'], start=92, stroke=6)

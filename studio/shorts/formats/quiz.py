@@ -37,7 +37,7 @@ def draw(ctx, t):
     im = bg(ctx, t, spec.get('bg_style', 'blobs')); d = ImageDraw.Draw(im)
     n = len(spec['questions'])
     if s['kind'] == 'hook':
-        sc = ease_back(lt / 0.45)
+        sc = 0.82 + 0.18 * ease_back(lt / 0.45)
         sp = text_sprite(spec.get('hook_big', '5/5?'), 'anton', 330, pal['acc'], 14)
         scaled_paste(im, sp, W / 2, 700, sc)
         text_block(d, spec['hook'], 'archivo', W / 2, 1150, 920, 420, pal['fg'], start=96, stroke=6)

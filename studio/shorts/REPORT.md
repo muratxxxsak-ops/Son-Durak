@@ -1,5 +1,12 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2026-12-05 (akşam güncellemesi)
+- **Kanal dili: sadece İngilizce** (kullanıcı kararı). Türkçe videolar s001, s003 ve s005 hiç yüklenmedi, kuyruktan çıkarıldı. Yerlerine İngilizce s007 (uzay quizi), s008 (balon illüzyonu) ve s009 (ters köşe mesaj hikâyesi) üretildi.
+- **Algoritma araştırması** PLAN.md §5'e eklendi. Önemli noktalar: test kitlesi, izlendi/kaydırıldı oranı, tek kitle/dil, en kısa süre, döngü.
+- **Motor iyileştirmeleri:** İlk karede kanca artık ekranda. Son 0,4 saniye ilk kareye geçiş yapıyor (döngü). Ses sonda yumuşak bitiyor. Kuyruktaki tüm videolar bu ayarlarla yeniden üretildi.
+- **Paylaşım saatleri** ABD/İngiltere kitlesine göre değişti (İstanbul): 13:00 · 16:00 · 19:00 · 22:00 · 01:00 · 04:00.
+- **Kuyruk:** s009 chat → s002 escape → s007 quiz → s004 facts → s008 illusion → s006 oddone.
+
 ## 2026-12-05 (kurulum)
 - **Karar:** Apartman 13 YouTube yüklemeleri durduruldu. Zamanlanmış 21–30. bölümler 10–13 Aralık'ta yayınlanacak. Kanal günde 6 farklı Shorts'a geçti (TR/EN karışık, konu serbest).
 - **Araştırma:** En çok izlenen 50 Shorts'un ortanca süresi 22 sn. Öne çıkan kurallar: sonuç önce gelir, görüntü konuşmadan önemlidir, sahne 2–3 sn'de bir değişir, döngü ve yorum çağrısı kullanılır. YouTube'un Temmuz 2026 politikası şablon/tekrar içeriği cezalandırıyor, bu yüzden her video farklı formatta yapılıyor. Ayrıntılar: PLAN.md.

@@ -1,0 +1,80 @@
+{
+  "id": "s009",
+  "format": "chat",
+  "lang": "en",
+  "voice_me": "en-US-BrianNeural",
+  "voice_them": "en-US-AvaNeural",
+  "voice": "en-US-BrianNeural",
+  "rate": "+6%",
+  "palette": "candy",
+  "music": "chill",
+  "music_gain": 0.9,
+  "seed": 9,
+  "ui": "imsg",
+  "contact": "Unknown",
+  "status": "online",
+  "typing_label": "typing...",
+  "input_ph": "Message",
+  "time_label": "2:04",
+  "title": "A Wrong Number Texted Me at 2 AM… The Ending 🥹",
+  "hook": "A WRONG NUMBER TEXTED ME AT 2 AM...",
+  "hook_say": "A wrong number texted me at two A M.",
+  "messages": [
+    {
+      "from": "them",
+      "text": "Hey, is this Sam?",
+      "time": "2:04"
+    },
+    {
+      "from": "me",
+      "text": "No, sorry. Wrong number.",
+      "time": "2:04"
+    },
+    {
+      "from": "them",
+      "text": "Oh. It was the last number I had for my brother.",
+      "time": "2:05"
+    },
+    {
+      "from": "me",
+      "text": "How long since you two talked?",
+      "time": "2:05"
+    },
+    {
+      "from": "them",
+      "text": "Twelve years. We had a stupid fight.",
+      "time": "2:06",
+      "typing": 1.3
+    },
+    {
+      "from": "me",
+      "text": "Wait... what's your name?",
+      "time": "2:06",
+      "pause": 0.7
+    },
+    {
+      "from": "them",
+      "text": "Lily.",
+      "time": "2:06"
+    },
+    {
+      "from": "me",
+      "text": "Lily, Sam is my dad. He still keeps your photo on the fridge.",
+      "time": "2:07",
+      "pause": 0.8
+    }
+  ],
+  "end_text": "WOULD YOU CALL HER?",
+  "end_say": "Would you call her?",
+  "description": "A wrong number at 2 AM turned into the best message of my life. Would you call her?\n\n#textstory #story #wholesome #plottwist #texting",
+  "tags": [
+    "text story",
+    "texting story",
+    "wholesome",
+    "plot twist",
+    "short story",
+    "wrong number",
+    "storytime"
+  ],
+  "category_id": "24"
+}

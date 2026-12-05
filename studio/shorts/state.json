@@ -4,14 +4,14 @@
   "youtube_account": "148790",
   "timezone": "Europe/Istanbul",
   "slots_local": [
-    "08:00",
-    "11:00",
     "13:00",
-    "17:00",
+    "16:00",
     "19:00",
-    "23:00"
+    "22:00",
+    "01:00",
+    "04:00"
   ],
-  "next_id": 7,
+  "next_id": 10,
   "formats": [
     "quiz",
     "escape",
@@ -28,7 +28,11 @@
       "Venüs günü yılından uzun",
       "Ahtapotun 3 kalbi",
       "Bal arısının 4 kanadı",
-      "Muz üzümsü meyve"
+      "Muz üzümsü meyve",
+      "Most moons Saturn",
+      "Sunlight 8 minutes",
+      "Uranus spins on side",
+      "Venus hottest planet"
     ],
     "facts": [
       "Kleopatra ay inişine piramitten daha yakın",
@@ -38,10 +42,12 @@
       "Mısır mezarlarında yenilebilir bal"
     ],
     "stories": [
-      "Annem 03:12 mesaj: telefonu mutfakta, arkana bakma"
+      "Annem 03:12 mesaj: telefonu mutfakta, arkana bakma",
+      "Wrong number 2AM, Lily, Sam is my dad (wholesome)"
     ],
     "illusions": [
-      "afterimage beach"
+      "afterimage beach",
+      "afterimage balloons"
     ],
     "escape": [
       "4 top 9 halka elise"
@@ -54,28 +60,6 @@
   },
   "uploads": [
     {
-      "id": "s005",
-      "video_id": null,
-      "format": "chat",
-      "lang": "tr",
-      "title": "Annemden Gece 03:12'de Mesaj Geldi… 📱 #shorts",
-      "palette": "noir",
-      "music": "dark",
-      "voice": "tr-TR-AhmetNeural",
-      "status": "pending"
-    },
-    {
-      "id": "s002",
-      "video_id": null,
-      "format": "escape",
-      "lang": "en",
-      "title": "Which Ball Escapes First? 🔴🔵🟢🟡 #shorts",
-      "palette": "noir",
-      "music": "none",
-      "voice": null,
-      "status": "pending"
-    },
-    {
       "id": "s001",
       "video_id": null,
       "format": "quiz",
@@ -84,18 +68,8 @@
       "palette": "electric",
       "music": "pulse",
       "voice": "tr-TR-EmelNeural",
-      "status": "pending"
-    },
-    {
-      "id": "s004",
-      "video_id": null,
-      "format": "facts",
-      "lang": "en",
-      "title": "5 Facts That Sound Fake But Are 100% True 🤯 #shorts",
-      "palette": "sunset",
-      "music": "happy",
-      "voice": "en-US-AndrewNeural",
-      "status": "pending"
+      "status": "dropped",
+      "note": "Türkçe; kanal sadece İngilizce oldu, hiç yüklenmedi"
     },
     {
       "id": "s003",
@@ -106,23 +80,94 @@
       "palette": "noir",
       "music": "mystery",
       "voice": "tr-TR-AhmetNeural",
-      "status": "pending"
+      "status": "dropped",
+      "note": "Türkçe; kanal sadece İngilizce oldu, hiç yüklenmedi"
+    },
+    {
+      "id": "s005",
+      "video_id": null,
+      "format": "chat",
+      "lang": "tr",
+      "title": "Annemden Gece 03:12'de Mesaj Geldi… 📱 #shorts",
+      "palette": "noir",
+      "music": "dark",
+      "voice": "tr-TR-AhmetNeural",
+      "status": "dropped",
+      "note": "Türkçe; kanal sadece İngilizce oldu, hiç yüklenmedi"
+    },
+    {
+      "id": "s009",
+      "video_id": null,
+      "status": "pending",
+      "format": "chat",
+      "lang": "en",
+      "title": "A Wrong Number Texted Me at 2 AM… The Ending 🥹",
+      "palette": "candy",
+      "music": "chill",
+      "voice": "en-US-BrianNeural"
+    },
+    {
+      "id": "s002",
+      "video_id": null,
+      "status": "pending",
+      "format": "escape",
+      "lang": "en",
+      "title": "Which Ball Escapes First? 🔴🔵🟢🟡 #shorts",
+      "palette": "noir",
+      "music": "none",
+      "voice": null
+    },
+    {
+      "id": "s007",
+      "video_id": null,
+      "status": "pending",
+      "format": "quiz",
+      "lang": "en",
+      "title": "Space Quiz: Can You Get 4/4? 🚀",
+      "palette": "ocean",
+      "music": "tension",
+      "voice": "en-US-EmmaNeural"
+    },
+    {
+      "id": "s004",
+      "video_id": null,
+      "status": "pending",
+      "format": "facts",
+      "lang": "en",
+      "title": "5 Facts That Sound Fake But Are 100% True 🤯 #shorts",
+      "palette": "sunset",
+      "music": "happy",
+      "voice": "en-US-AndrewNeural"
+    },
+    {
+      "id": "s008",
+      "video_id": null,
+      "status": "pending",
+      "format": "illusion",
+      "lang": "en",
+      "title": "Stare at the Red Dot… This Black & White Photo Turns Color 👁️",
+      "palette": "noir",
+      "music": "mystery",
+      "voice": "en-GB-RyanNeural"
     },
     {
       "id": "s006",
       "video_id": null,
+      "status": "pending",
       "format": "oddone",
       "lang": "en",
       "title": "Find the Odd One Out in 5 Seconds 👀 Level 3 is Evil #shorts",
       "palette": "mint",
       "music": "chill",
-      "voice": "en-US-AvaNeural",
-      "status": "pending"
+      "voice": "en-US-AvaNeural"
     }
   ],
-  "note": "Kullanıcı 5 Aralık: zamanlama yerine slot saatinde anlık paylaşım. Üretim 06:07, paylaşım 08/11/13/17/19/23.",
+  "note": "5 Aralık: kanal sadece İngilizce (kullanıcı). Anlık paylaşım; üretim 06:07, paylaşım 13/16/19/22/01/04.",
   "rules": [
     "Her video bir öncekinden farklı olur; aynı video asla iki kez paylaşılmaz (kullanıcı, 5 Aralık). Yüklemeden önce check_unique.py zorunlu.",
     "Her gün en az 1 yeni format/varyant."
-  ]
+  ],
+  "language": "en",
+  "playlists": {},
+  "replied": []
 }

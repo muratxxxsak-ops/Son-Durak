@@ -12,26 +12,29 @@ Bu dosyayı her gün otomatik çalışan oturum izler. Kanal: "Tales & Notes" (W
 ## 1. Analiz (önce bu)
 1. `get_data` (youtube) ile son 14 günün videolarını oku: `video, video_title, video_view_count, video_like_count, video_comment_count, published_at`. Varsa `views, average_view_percentage, engaged_views` de oku.
 2. `state.json → uploads[]` kayıtlarını video id ile eşleştir. `stats` alanını güncelle (izlenme, beğeni, yorum, ölçüm tarihi).
-3. Format bazında ortalama izlenmeyi hesapla ve `state.json → format_scores` alanına yaz. Yayından 24 saat geçmemiş videolar hesaba katılmaz.
+3. Format bazında ortalama izlenmeyi, `engaged_views/views` oranını ve `average_view_percentage` değerini hesapla ve `state.json → format_scores` alanına yaz. Yayından 24 saat geçmemiş videolar hesaba katılmaz.
 4. Yeni yorumlara kısa, sıcak, videonun dilinde yanıt ver (`reply_to_comment`, günde en fazla 20). Spam ya da hakaret içeren yorumları `moderate_comment` → `heldForReview` yap.
 
 ## 2. Günün planı (6 video)
-- Slotlar (Europe/Istanbul): 08:00, 11:00, 13:00, 17:00, 19:00, 23:00. Paylaşım görevi her slotta `pending` kuyruğunun başındaki videoyu yükler. Bu görevin işi kuyrukta **6 video** olmasını sağlamak: yeni video sayısı = 6 − `pending` sayısı (en az 0). Kuyruk sırası dil ve format çeşitliliğine göre dizilir (TR/EN dönüşümlü, art arda aynı format yok).
+- Slotlar (Europe/Istanbul): 13:00, 16:00, 19:00, 22:00, 01:00, 04:00. Paylaşım görevi her slotta `pending` kuyruğunun başındaki videoyu yükler. Bu görevin işi kuyrukta **6 video** olmasını sağlamak: yeni video sayısı = 6 − `pending` sayısı (en az 0). Kuyruk sırası dil ve format çeşitliliğine göre dizilir (TR/EN dönüşümlü, art arda aynı format yok).
 - **Kullanıcının kesin kuralı: her video bir öncekinden farklı olacak, aynı video asla iki kez paylaşılmayacak.** Bu yüzden:
   - Bir format günde en fazla 1 kez kullanılır. Aynı format art arda gelmez, önceki günün son formatıyla da başlanmaz.
   - Aynı format tekrar kullanılırken **alt tarzı da değişir**: farklı konu/tema (ör. quiz: bilim → tarih → coğrafya → film), farklı mekanik (ör. escape: halka sayısı, top sayısı, yerçekimi, şekil, melodi), farklı tür (ör. chat: korku → komedi → gizem → romantik), farklı palet, arka plan, müzik, ses ve hız. Format + palet + arka plan + müzik kombinasyonu son 30 videoda kullanılmışsa kullanılmaz.
   - Kullanılmış soru, bilgi, hikâye, bilmece, seviye, kanca cümlesi ve başlık (`state.json → used` ve bütün `specs/`) asla tekrar kullanılmaz.
-  - 3 Türkçe + 3 İngilizce, dönüşümlü.
+  - **Sadece İngilizce** (kullanıcı kararı). Sesler dönüşümlü kullanılır.
+  - Hepsi aynı çatı altında: izleyiciyi oyuna katan merak/zekâ videoları (PLAN.md §5).
   - **Her gün en az 1 yeni format ya da büyük varyant** ekle (PLAN.md §2'deki listeden ya da araştırmadan çıkan yeni bir viral fikirden). `formats/<ad>.py` olarak yaz, `build/setup/draw/sfx` arayüzünü kullan. Yeni format o günün videolarından biri olur ve `state.json → formats`'a eklenir.
   - Haftada bir (pazartesi) WebSearch ile güncel viral Shorts trendlerine bak. Yeni fikirleri PLAN.md'deki "sıradaki formatlar" listesine ekle.
 - En iyi performans gösteren formatlar (`format_scores`) diğerlerinden önce seçilir, ama yukarıdaki kurallar yine geçerlidir.
 - İçerik kalitesi:
-  - Kanca ilk 2 saniyede olmalı.
-  - Video 20–45 saniye arası olmalı.
+  - **İlk karede (0. saniye) kanca yazısı ekranda olmalı.** Boş ya da sıfırdan büyüyen açılış olmaz.
+  - Video 15–35 saniye arası olmalı. Quiz en fazla 4 soru, oddone en fazla 3 seviye.
+  - Başlık 40–70 karakter olmalı, aranabilir anahtar kelime + merak içermeli. Açıklamada 2–4 alakalı hashtag olmalı.
+  - PLAN.md §5'teki algoritma kurallarına uy.
   - Sonda bir etkileşim çağrısı olmalı.
   - Bilgiler doğru olmalı. Emin değilsen o bilgiyi kullanma. Uydurma istatistik ("insanların %3'ü...") kullanma.
   - Kan, vahşet, hayvana eziyet ya da gerçek kişi taklidi olmaz. Başka kanalların içeriği kopyalanmaz.
-- Sesler (edge-tts): TR → `tr-TR-AhmetNeural` / `tr-TR-EmelNeural`. EN → `en-US-AndrewNeural`, `en-US-AvaNeural`, `en-US-BrianNeural`, `en-US-EmmaNeural`, `en-GB-RyanNeural`, `en-GB-SoniaNeural` (dönüşümlü).
+- Sesler (edge-tts, sadece İngilizce): `en-US-AndrewNeural`, `en-US-AvaNeural`, `en-US-BrianNeural`, `en-US-EmmaNeural`, `en-GB-RyanNeural`, `en-GB-SoniaNeural` (dönüşümlü).
 
 ## 3. Üretim
 1. Her video için `specs/sNNN.json` yaz. Numara: `state.json → next_id`. Spec içinde `title`, `description`, `tags` alanları da olmalı. Mevcut spec'leri örnek al.

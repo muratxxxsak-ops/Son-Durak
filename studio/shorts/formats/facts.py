@@ -32,7 +32,7 @@ def draw(ctx, t):
     s, lt = seg_at(ctx, t); spec = ctx.spec; pal = ctx.pal
     if s['kind'] in ('hook', 'outro'):
         im = bg(ctx, t, spec.get('bg_style', 'rays')); d = ImageDraw.Draw(im)
-        a = ease_back(lt / 0.45)
+        a = (0.82 + 0.18 * ease_back(lt / 0.45)) if s['kind'] == 'hook' else ease_back(lt / 0.45)
         big = spec.get('hook_big', 'TRUE?') if s['kind'] == 'hook' else spec.get('outro_big', '?')
         sp = text_sprite(big, 'anton', 280, pal['acc'], 12); scaled_paste(im, sp, W / 2, 640, a)
         text_block(d, spec['hook'] if s['kind'] == 'hook' else spec['outro'], 'anton', W / 2, 1050, 940, 420, pal['fg'], start=110, stroke=6)

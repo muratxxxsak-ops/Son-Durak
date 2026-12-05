@@ -354,6 +354,7 @@ def render(spec_path, stills=None, out=None):
     master = mixv + sfxm + bed * duck
     master = np.tanh(master * 1.6) / 1.6
     master = master[:int(ctx.total * SR)]
+    fo = int(0.3 * SR); master[-fo:] *= np.linspace(1, 0, fo)
     os.makedirs(os.path.join(HERE, 'out'), exist_ok=True)
     wav = f'/tmp/{sid}.wav'
     pcm = (np.clip(master, -1, 1) * 32767).astype(np.int16)
@@ -365,8 +366,12 @@ def render(spec_path, stills=None, out=None):
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                           '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-pix_fmt', 'yuv420p',
                           '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
+    # seamless loop: last LOOP seconds cross-fade into the first frame (hook), so replays feel continuous
+    LOOP = float(spec.get('loop_fade', 0.4)); first = fmt.draw(ctx, 0.0)
     for f_ in range(nf):
-        im = fmt.draw(ctx, f_ / FPS)
+        t_ = f_ / FPS; im = fmt.draw(ctx, t_)
+        if LOOP > 0 and t_ > ctx.total - LOOP:
+            im = Image.blend(im, first, clamp01((t_ - (ctx.total - LOOP)) / LOOP))
         p.stdin.write(im.tobytes())
     p.stdin.close(); p.wait()
     sz = os.path.getsize(out) / 1e6
