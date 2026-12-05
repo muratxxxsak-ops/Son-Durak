@@ -6,7 +6,7 @@
     "21:00"
   ],
   "timezone": "Europe/Istanbul",
-  "rendered_through": 25,
+  "rendered_through": 28,
   "youtube": [
     {
       "ep": 1,
@@ -155,7 +155,7 @@
     },
     {
       "ep": 25,
-      "video_id": null,
+      "video_id": "u7M2_0aYo8A",
       "publish_at": "2026-12-11T15:00:00+03:00",
       "title": "Ali Korkmuyor"
     },
