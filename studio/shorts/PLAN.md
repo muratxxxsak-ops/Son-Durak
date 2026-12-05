@@ -56,6 +56,8 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 - `timer`: "10.00'da durdur" refleks oyunu
 
 ## 3. Çeşitlilik kuralları (her gün)
+- **Kesin kural (kullanıcı, 5 Aralık): her video bir öncekinden farklı olur, aynı video asla iki kez paylaşılmaz.** `check_unique.py` her yüklemeden önce bunu denetler: aynı dosya, aynı başlık, tekrar eden içerik, son 30 videoda kullanılmış stil kombinasyonu ya da önceki videoyla aynı format varsa yüklemeyi engeller.
+- Her gün en az 1 yeni format ya da büyük varyant eklenir.
 - Günün 6 videosu **6 farklı format** olur. Aynı format art arda iki kez gelmez, bir gün önceki son videoyla da aynı formatta başlanmaz.
 - Dil dağılımı: günde 3 Türkçe + 3 İngilizce, sırayla dönüşümlü.
 - Renk paleti, arka plan stili, müzik ruh hali, ses ve hız art arda tekrarlanmaz.

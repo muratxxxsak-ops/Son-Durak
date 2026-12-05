@@ -17,13 +17,14 @@ Bu dosyayı her gün otomatik çalışan oturum izler. Kanal: "Tales & Notes" (W
 
 ## 2. Günün planı (6 video)
 - Slotlar (Europe/Istanbul): 08:00, 11:00, 13:00, 17:00, 19:00, 23:00. Hedef: şu andan en az 1 saat sonraki **ilk 6 boş slotu** doldurmak. `state.json → uploads[]` içinde dolu olan slotlar boş sayılmaz. Önce `pending` (yüklenememiş) videolar yüklenir, sonra yeni videolar üretilir. Bir çalışmada toplam en fazla 6 yükleme yapılır (bekleyenler dahil). Yeni video sayısı = 6 − yüklenen bekleyen sayısı.
-- PLAN.md §3'teki çeşitlilik kuralları zorunlu:
-  - 6 farklı format. Aynı format art arda gelmez, önceki günün son formatıyla da başlanmaz.
+- **Kullanıcının kesin kuralı: her video bir öncekinden farklı olacak, aynı video asla iki kez paylaşılmayacak.** Bu yüzden:
+  - Bir format günde en fazla 1 kez kullanılır. Aynı format art arda gelmez, önceki günün son formatıyla da başlanmaz.
+  - Aynı format tekrar kullanılırken **alt tarzı da değişir**: farklı konu/tema (ör. quiz: bilim → tarih → coğrafya → film), farklı mekanik (ör. escape: halka sayısı, top sayısı, yerçekimi, şekil, melodi), farklı tür (ör. chat: korku → komedi → gizem → romantik), farklı palet, arka plan, müzik, ses ve hız. Format + palet + arka plan + müzik kombinasyonu son 30 videoda kullanılmışsa kullanılmaz.
+  - Kullanılmış soru, bilgi, hikâye, bilmece, seviye, kanca cümlesi ve başlık (`state.json → used` ve bütün `specs/`) asla tekrar kullanılmaz.
   - 3 Türkçe + 3 İngilizce, dönüşümlü.
-  - Palet, arka plan, müzik, ses ve hız art arda tekrarlanmaz.
-  - Kullanılmış soru, bilgi, hikâye ve başlıklar (`state.json → used`) tekrar kullanılmaz.
-- En iyi performans gösteren formatlar (`format_scores`) günde en fazla 2 kez kullanılır, art arda kullanılmaz.
-- **Her 2 günde en az 1 yeni format ya da büyük varyant** ekle (PLAN.md §2'deki "sıradaki formatlar" listesinden ya da yeni bir viral fikirden). `formats/<ad>.py` olarak yaz. `build/setup/draw/sfx` arayüzünü kullan, mevcut formatları örnek al. Yeni format o günün videolarından biri olur.
+  - **Her gün en az 1 yeni format ya da büyük varyant** ekle (PLAN.md §2'deki listeden ya da araştırmadan çıkan yeni bir viral fikirden). `formats/<ad>.py` olarak yaz, `build/setup/draw/sfx` arayüzünü kullan. Yeni format o günün videolarından biri olur ve `state.json → formats`'a eklenir.
+  - Haftada bir (pazartesi) WebSearch ile güncel viral Shorts trendlerine bak. Yeni fikirleri PLAN.md'deki "sıradaki formatlar" listesine ekle.
+- En iyi performans gösteren formatlar (`format_scores`) diğerlerinden önce seçilir, ama yukarıdaki kurallar yine geçerlidir.
 - İçerik kalitesi:
   - Kanca ilk 2 saniyede olmalı.
   - Video 20–45 saniye arası olmalı.
@@ -46,6 +47,7 @@ Bu dosyayı her gün otomatik çalışan oturum izler. Kanal: "Tales & Notes" (W
 - `tags`: 5–10 etiket.
 - `category_id`: bilgi/quiz/illüzyon için "27" (Eğitim), diğerleri için "24" (Eğlence).
 - `made_for_kids`: false, `privacy_status`: "private", `publish_at`: slot saati (ör. `2026-12-07T08:00:00+03:00`).
+- **Yüklemeden önce zorunlu kontrol:** `python3 check_unique.py sNNN`. "TEKRAR VAR" çıkarsa o videoyu YÜKLEME. Spec'i değiştir (yeni içerik, yeni stil), yeniden üret, tekrar kontrol et. Çıkan md5'i upload kaydına `md5` olarak yaz.
 - Dönen video id'yi hemen `state.json → uploads[]` içine yaz: `{id, video_id, publish_at, format, lang, title, palette, music, voice}`. Kullanılan soruları, bilgileri ve hikâyeyi `used` listesine ekle.
 - "exceeded the number of videos" hatası gelirse yüklemeyi durdur. Kalan videolar `pending` olarak kalır ve ertesi gün önce bunlar yüklenir. Aynı videoyu iki kez yükleme: hata alırsan önce kanaldaki son videoları oku.
 

@@ -126,5 +126,9 @@
       "status": "pending"
     }
   ],
-  "note": "YouTube kanalı günde ~10 yükleme kabul ediyor. Apartman 13 21-30 10-13 Aralık 09/15/21 slotlarında yayınlanacak. 5 Aralık: ilk 6 video üretildi ama günlük yükleme sınırı doluydu; 6 Aralık çalışmasında sırayla ilk boş slotlara yüklenecek."
+  "note": "YouTube kanalı günde ~10 yükleme kabul ediyor. Apartman 13 21-30 10-13 Aralık 09/15/21 slotlarında yayınlanacak. 5 Aralık: ilk 6 video üretildi ama günlük yükleme sınırı doluydu; 6 Aralık çalışmasında sırayla ilk boş slotlara yüklenecek.",
+  "rules": [
+    "Her video bir öncekinden farklı olur; aynı video asla iki kez paylaşılmaz (kullanıcı, 5 Aralık). Yüklemeden önce check_unique.py zorunlu.",
+    "Her gün en az 1 yeni format/varyant."
+  ]
 }
