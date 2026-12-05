@@ -1,0 +1,57 @@
+{
+  "id": "s004",
+  "format": "facts",
+  "lang": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "palette": "sunset",
+  "music": "happy",
+  "music_gain": 0.9,
+  "seed": 4,
+  "bg_style": "rays",
+  "title": "5 Facts That Sound Fake But Are 100% True 🤯 #shorts",
+  "hook_big": "100% TRUE",
+  "hook": "5 FACTS THAT SOUND FAKE",
+  "hook_say": "Five facts that sound fake, but are one hundred percent true.",
+  "facts": [
+    {
+      "big": "CLOSER TO THE MOON LANDING",
+      "sub": "Cleopatra",
+      "say": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid."
+    },
+    {
+      "big": "OLDER THAN TREES",
+      "sub": "Sharks",
+      "say": "Sharks have been around longer than trees. By tens of millions of years."
+    },
+    {
+      "big": "A BERRY",
+      "sub": "Bananas",
+      "say": "Botanically, a banana is a berry. But a strawberry is not."
+    },
+    {
+      "big": "CUBE POOP",
+      "sub": "Wombats",
+      "say": "Wombats poop little cubes. And they stack them to mark their territory."
+    },
+    {
+      "big": "3,000 YEARS",
+      "sub": "Honey",
+      "say": "Archaeologists found honey in ancient Egyptian tombs, and it was still edible."
+    }
+  ],
+  "outro_big": "1-5?",
+  "outro": "WHICH ONE SHOCKED YOU?",
+  "outro_say": "Which one shocked you the most? Comment the number.",
+  "description": "Five facts that sound made up but are completely true. Which one surprised you most?\n\n#facts #didyouknow #funfacts #shorts #mindblown",
+  "tags": [
+    "facts",
+    "fun facts",
+    "did you know",
+    "true facts",
+    "mind blown",
+    "interesting facts",
+    "shorts"
+  ],
+  "category_id": "27"
+}

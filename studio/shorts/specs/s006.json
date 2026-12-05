@@ -1,0 +1,61 @@
+{
+  "id": "s006",
+  "format": "oddone",
+  "lang": "en",
+  "voice": "en-US-AvaNeural",
+  "rate": "+8%",
+  "palette": "mint",
+  "music": "chill",
+  "seed": 66,
+  "bg_style": "grid",
+  "timer": 5,
+  "title": "Find the Odd One Out in 5 Seconds 👀 Level 3 is Evil #shorts",
+  "hook_big": "5 SEC",
+  "hook": "Find the odd one out. Level 3 is evil.",
+  "hook_say": "Find the odd one out in five seconds. Level three is evil.",
+  "found_say": "Here it is!",
+  "levels": [
+    {
+      "base": "O",
+      "odd": "Q",
+      "cols": 8,
+      "rows": 11,
+      "label": "LEVEL 1",
+      "task": "Find the Q",
+      "say": "Level one. Find the Q."
+    },
+    {
+      "base": "8",
+      "odd": "B",
+      "cols": 9,
+      "rows": 13,
+      "label": "LEVEL 2",
+      "task": "Find the B",
+      "say": "Level two. Find the B."
+    },
+    {
+      "base": "m",
+      "odd": "rn",
+      "cols": 9,
+      "rows": 14,
+      "label": "LEVEL 3",
+      "task": "Find \"rn\"",
+      "say": "Level three. Find the letters r, n.",
+      "scale": 0.7
+    }
+  ],
+  "outro_big": "?/3",
+  "outro": "How many did you find?",
+  "outro_say": "How many did you find? Comment one, two or three.",
+  "description": "Three grids, five seconds each. Level 3 is the tricky one. How many did you find?\n\n#puzzle #findtheoddoneout #braintest #shorts #eyetest",
+  "tags": [
+    "find the odd one out",
+    "puzzle",
+    "brain test",
+    "eye test",
+    "visual puzzle",
+    "brain teaser",
+    "shorts"
+  ],
+  "category_id": "24"
+}

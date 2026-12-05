@@ -1,5 +1,7 @@
 # Apartman 13 · YouTube stüdyosu: günlük çalışma talimatı
 
+> **DURDURULDU (5 Aralık 2026, kullanıcı isteği):** Apartman 13'e yeni YouTube yüklemesi yapılmaz. Zamanlanmış 21–30. bölümler yayına çıkar. Günlük görev artık `studio/shorts/AGENT.md`'yi uygular.
+
 Bu dosya, her gün otomatik çalışan oturumun izlediği talimattır. Kanal: "Tales & Notes" (Windsor youtube hesap id: 148790). **Bu dizi Instagram'da sadece `keddyyy_mz` hesabında paylaşılır; o paylaşımları ayrı bir görev yapar (`INSTAGRAM.md`). Bu günlük YouTube görevi Instagram'a hiçbir şey paylaşmaz.**
 
 ## 0. Hazırlık

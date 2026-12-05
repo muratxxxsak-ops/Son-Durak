@@ -1,0 +1,86 @@
+{
+  "id": "s005",
+  "format": "chat",
+  "lang": "tr",
+  "voice_me": "tr-TR-AhmetNeural",
+  "voice_them": "tr-TR-EmelNeural",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+4%",
+  "palette": "noir",
+  "music": "dark",
+  "music_gain": 1.0,
+  "seed": 5,
+  "ui": "dark",
+  "title": "Annemden Gece 03:12'de Mesaj Geldi… 📱 #shorts",
+  "contact": "Annem",
+  "status": "çevrimiçi",
+  "time_label": "03:12",
+  "hook": "ANNEMDEN GECE 03:12'DE MESAJ GELDİ...",
+  "hook_say": "Annemden gece üçü on iki geçe mesaj geldi.",
+  "glitch_from": 8,
+  "messages": [
+    {
+      "from": "them",
+      "text": "Uyudun mu?",
+      "time": "03:12"
+    },
+    {
+      "from": "me",
+      "text": "Yok, film izliyorum. Niye sordun?",
+      "time": "03:12"
+    },
+    {
+      "from": "them",
+      "text": "Mutfaktan ses geliyor. Bir bakar mısın?",
+      "time": "03:13"
+    },
+    {
+      "from": "me",
+      "text": "Tamam, iniyorum.",
+      "time": "03:13"
+    },
+    {
+      "from": "me",
+      "text": "Kimse yok anne. Sen mi indin?",
+      "time": "03:14"
+    },
+    {
+      "from": "them",
+      "text": "Ben bu gece teyzendeyim ya. Unuttun mu?",
+      "time": "03:14",
+      "typing": 1.4
+    },
+    {
+      "from": "me",
+      "text": "Anne... senin telefonun mutfak masasında duruyor.",
+      "time": "03:15",
+      "pause": 0.8
+    },
+    {
+      "from": "me",
+      "text": "Şarjda. Ekranında bana yazdığın mesajlar açık.",
+      "time": "03:15",
+      "pause": 0.6
+    },
+    {
+      "from": "them",
+      "text": "Arkana bakma.",
+      "time": "03:15",
+      "typing": 2.2,
+      "alert": true,
+      "rate": "-12%"
+    }
+  ],
+  "end_text": "SEN OLSAN NE YAPARDIN?",
+  "end_say": "Sen olsan ne yapardın?",
+  "description": "Gece 03:12'de annemden mesaj geldi. Ama o gece evde değildi… Sen olsan ne yapardın?\n\n#korku #mesajlaşma #gerilim #shorts #korkuhikayeleri",
+  "tags": [
+    "korku",
+    "mesaj hikayesi",
+    "korku hikayeleri",
+    "gerilim",
+    "kısa korku",
+    "shorts"
+  ],
+  "category_id": "24"
+}

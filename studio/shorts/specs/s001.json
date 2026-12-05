@@ -1,0 +1,76 @@
+{
+  "id": "s001",
+  "format": "quiz",
+  "lang": "tr",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+12%",
+  "palette": "electric",
+  "music": "pulse",
+  "bg_style": "blobs",
+  "seed": 11,
+  "timer": 3,
+  "title": "5 Soru: Hepsini Bilen Dahidir 🧠 #shorts",
+  "hook_big": "5/5?",
+  "hook": "5 soru. Hepsini bilen dahidir!",
+  "questions": [
+    {
+      "q": "Vücudumuzun en büyük organı hangisi?",
+      "options": [
+        "Karaciğer",
+        "Deri",
+        "Akciğer"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Hangi gezegende bir gün, bir yıldan uzundur?",
+      "options": [
+        "Mars",
+        "Jüpiter",
+        "Venüs"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Bir ahtapotun kaç kalbi vardır?",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Bal arısının kaç kanadı vardır?",
+      "options": [
+        "2",
+        "4",
+        "6"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Botanik olarak muz hangisidir?",
+      "options": [
+        "Sebze",
+        "Üzümsü meyve",
+        "Kabuklu yemiş"
+      ],
+      "answer": 1,
+      "reveal_say": "Cevap: üzümsü meyve. Yani muz aslında bir bakka!"
+    }
+  ],
+  "outro_big": "?/5",
+  "outro": "Kaç tane bildin? Yorumlara yaz!",
+  "description": "5 soru, 3 saniye süre. Hepsini bilebilecek misin? Kaç tane bildiğini yorumlara yaz!\n\n#bilgiyarışması #genelkültür #quiz #shorts #bilmece",
+  "tags": [
+    "bilgi yarışması",
+    "genel kültür",
+    "quiz",
+    "türkçe quiz",
+    "sorular",
+    "beyin testi",
+    "shorts"
+  ],
+  "category_id": "27"
+}

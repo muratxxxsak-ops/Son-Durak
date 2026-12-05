@@ -1,0 +1,69 @@
+{
+  "id": "s002",
+  "format": "escape",
+  "lang": "en",
+  "palette": "noir",
+  "music": "none",
+  "seed": 21,
+  "title": "Which Ball Escapes First? 🔴🔵🟢🟡 #shorts",
+  "hook": "WHICH COLOR ESCAPES FIRST?",
+  "balls": [
+    {
+      "name": "Red",
+      "color": [
+        255,
+        59,
+        59
+      ]
+    },
+    {
+      "name": "Blue",
+      "color": [
+        59,
+        130,
+        255
+      ]
+    },
+    {
+      "name": "Green",
+      "color": [
+        40,
+        220,
+        110
+      ]
+    },
+    {
+      "name": "Yellow",
+      "color": [
+        255,
+        214,
+        10
+      ]
+    }
+  ],
+  "rings": 9,
+  "r0": 130,
+  "ring_step": 42,
+  "gap_deg": 40,
+  "melody": "elise",
+  "transpose": 0,
+  "hue0": 0.5,
+  "end_window": [
+    24,
+    36
+  ],
+  "win_text": "{name} WINS!",
+  "cta": "Did you pick right? Tell me below!",
+  "rings_left_label": "RINGS LEFT: {n}",
+  "description": "4 balls, 9 spinning rings, one winner. Pick your color before it ends and comment it below!\n\n#satisfying #simulation #physics #shorts #oddlysatisfying",
+  "tags": [
+    "satisfying",
+    "ball escape",
+    "physics simulation",
+    "bouncing balls",
+    "oddly satisfying",
+    "which ball wins",
+    "shorts"
+  ],
+  "category_id": "24"
+}

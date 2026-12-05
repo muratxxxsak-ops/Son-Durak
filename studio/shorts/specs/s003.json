@@ -1,0 +1,33 @@
+{
+  "id": "s003",
+  "format": "illusion",
+  "lang": "tr",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+5%",
+  "palette": "noir",
+  "music": "mystery",
+  "music_gain": 0.8,
+  "seed": 3,
+  "scene": "beach",
+  "stare": 15,
+  "title": "Bu Siyah Beyaz Fotoğraf Renkli Görünecek 👁️ #shorts",
+  "intro_text": "KIRMIZI NOKTAYA 15 SANİYE BAK",
+  "intro_say": "Kırmızı noktaya on beş saniye bak. Gözünü kırpma, sakın kaydırma.",
+  "stare_text": "GÖZÜNÜ AYIRMA",
+  "switch_text": "ŞİMDİ RENKLERİ GÖR",
+  "switch_say": "Şimdi noktaya bakmaya devam et. Bu fotoğraf tamamen siyah beyaz. Ama renkleri görüyorsun, değil mi?",
+  "reveal_text": "BEYNİN RENKLERİ UYDURDU",
+  "reveal_say": "Gördüğün renkler gerçek değildi. Gözündeki hücreler yorulunca beynin zıt renkleri kendisi tamamladı.",
+  "outro_text": "SEN RENKLERİ GÖRDÜN MÜ?",
+  "outro_say": "Sen renkleri gördün mü? Yorumlara yaz.",
+  "description": "Kırmızı noktaya 15 saniye bak, sonra siyah beyaz fotoğrafı renkli gör. Sen de gördün mü?\n\n#gözyanılması #illüzyon #beyin #shorts #ilginç",
+  "tags": [
+    "göz yanılması",
+    "illüzyon",
+    "optik illüzyon",
+    "beyin oyunu",
+    "ilginç bilgiler",
+    "shorts"
+  ],
+  "category_id": "27"
+}
