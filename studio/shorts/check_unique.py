@@ -66,7 +66,12 @@ def main(sid):
     # style combo vs last 30 specs before this one
     prev = sorted([o for o in others if o['id'] < sid], key=lambda o: o['id'])[-30:]
     if any(style(o) == style(spec) for o in prev): errs.append(f'stil kombinasyonu son 30 videoda kullanıldı: {style(spec)}')
-    if prev and prev[-1].get('format') == spec.get('format'): errs.append('bir önceki videoyla aynı format')
+    # previous video = the one before this in the publishing queue (state.json uploads order)
+    q = [u for u in ups if u.get('status') in ('pending', 'published') or u.get('video_id')]
+    ids = [u['id'] for u in q]
+    if sid in ids and ids.index(sid) > 0:
+        pu = q[ids.index(sid) - 1]
+        if pu.get('format') == spec.get('format'): errs.append(f"sıradaki bir önceki video ({pu['id']}) ile aynı format")
     if errs:
         print('TEKRAR VAR, YÜKLEME:'); [print(' -', e) for e in errs]; sys.exit(1)
     print('OK', h)
