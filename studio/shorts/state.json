@@ -120,7 +120,7 @@
       "palette": "candy",
       "music": "chill",
       "voice": "en-US-BrianNeural",
-      "last_error": "2026-12-05T18:59+03:00 upload_video: HTTP 400 The user has exceeded the number of videos they may upload."
+      "last_error": "2026-12-05T21:59+03:00 upload_video: Windsor's daily YouTube upload capacity is used up (resets midnight Pacific). Önceki: 18:59 HTTP 400 exceeded the number of videos."
     },
     {
       "id": "s012",
