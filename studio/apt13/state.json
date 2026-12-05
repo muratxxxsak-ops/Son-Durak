@@ -13,43 +13,50 @@
       "video_id": "g30ccq9g_u0",
       "publish_at": "2026-12-03T12:11:00+03:00",
       "title": "Ucuz Kira",
-      "note": "test: hemen yayınlandı"
+      "note": "test: hemen yayınlandı",
+      "youtube_status": "private (5 Ara kullanıcı: hikâye kanaldan kaldırılsın)"
     },
     {
       "ep": 2,
       "video_id": "CYrriLYk6PA",
       "publish_at": "2026-12-03T21:00:00+03:00",
-      "title": "Kurallar"
+      "title": "Kurallar",
+      "youtube_status": "private (5 Ara kullanıcı: hikâye kanaldan kaldırılsın)"
     },
     {
       "ep": 3,
       "video_id": "yzFP0HQeiL4",
       "publish_at": "2026-12-04T09:00:00+03:00",
-      "title": "03:00"
+      "title": "03:00",
+      "youtube_status": "private (5 Ara kullanıcı: hikâye kanaldan kaldırılsın)"
     },
     {
       "ep": 4,
       "video_id": "uJ_iT7_QgR0",
       "publish_at": "2026-12-04T15:00:00+03:00",
-      "title": "Üç Vuruş"
+      "title": "Üç Vuruş",
+      "youtube_status": "private (5 Ara kullanıcı: hikâye kanaldan kaldırılsın)"
     },
     {
       "ep": 5,
       "video_id": "i6Z4YNOp520",
       "publish_at": "2026-12-04T21:00:00+03:00",
-      "title": "Kapıcı"
+      "title": "Kapıcı",
+      "youtube_status": "private (5 Ara kullanıcı: hikâye kanaldan kaldırılsın)"
     },
     {
       "ep": 6,
       "video_id": "KpaCDd3jCyY",
       "publish_at": "2026-12-05T09:00:00+03:00",
-      "title": "Ali'nin Arkadaşı"
+      "title": "Ali'nin Arkadaşı",
+      "youtube_status": "private (5 Ara kullanıcı: hikâye kanaldan kaldırılsın)"
     },
     {
       "ep": 7,
       "video_id": "V2vABMtIM6I",
       "publish_at": "2026-12-05T15:00:00+03:00",
-      "title": "Saadet Teyze"
+      "title": "Saadet Teyze",
+      "youtube_status": "private (5 Ara kullanıcı: hikâye kanaldan kaldırılsın)"
     },
     {
       "ep": 8,
@@ -304,5 +311,5 @@
       }
     ]
   },
-  "youtube_paused": "5 Aralık: kanal İngilizce Shorts kanalına dönüştü; 8–30. bölümler gizli, yayına çıkmayacak. 1–7 yayında."
+  "youtube_paused": "5 Aralık: kullanıcı Apartman 13'ü YouTube kanalından tamamen kaldırmak istedi. 1–30 hepsi gizli; silme işlemini kullanıcı YouTube Studio'dan yapacak (Windsor silme desteklemiyor). Yeni YouTube yüklemesi yok."
 }
