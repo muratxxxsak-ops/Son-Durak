@@ -16,7 +16,7 @@ Bu dosyayı her gün otomatik çalışan oturum izler. Kanal: "Tales & Notes" (W
 4. Yeni yorumlara kısa, sıcak, videonun dilinde yanıt ver (`reply_to_comment`, günde en fazla 20). Spam ya da hakaret içeren yorumları `moderate_comment` → `heldForReview` yap.
 
 ## 2. Günün planı (6 video)
-- Slotlar (Europe/Istanbul): 08:00, 11:00, 13:00, 17:00, 19:00, 23:00. Hedef: şu andan en az 1 saat sonraki **ilk 6 boş slotu** doldurmak. `state.json → uploads[]` içinde dolu olan slotlar boş sayılmaz. Önce `pending` (yüklenememiş) videolar yüklenir, sonra yeni videolar üretilir. Günde toplam en fazla 6 yeni video üretilir.
+- Slotlar (Europe/Istanbul): 08:00, 11:00, 13:00, 17:00, 19:00, 23:00. Hedef: şu andan en az 1 saat sonraki **ilk 6 boş slotu** doldurmak. `state.json → uploads[]` içinde dolu olan slotlar boş sayılmaz. Önce `pending` (yüklenememiş) videolar yüklenir, sonra yeni videolar üretilir. Bir çalışmada toplam en fazla 6 yükleme yapılır (bekleyenler dahil). Yeni video sayısı = 6 − yüklenen bekleyen sayısı.
 - PLAN.md §3'teki çeşitlilik kuralları zorunlu:
   - 6 farklı format. Aynı format art arda gelmez, önceki günün son formatıyla da başlanmaz.
   - 3 Türkçe + 3 İngilizce, dönüşümlü.
