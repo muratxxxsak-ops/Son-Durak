@@ -1,6 +1,7 @@
 """Negative afterimage illusion: stare at the dot on an inverted picture, then a grayscale picture looks coloured.
 spec: scene (beach|mountains|balloons), stare (sec), intro_say, intro_text, stare_text, switch_say, switch_text, reveal_say, reveal_text, outro_say, outro_text
 """
+BRAND_POS = None  # mascot would distract here
 import math, random
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageOps

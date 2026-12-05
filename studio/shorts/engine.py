@@ -248,6 +248,12 @@ def SFX(name):
         y = np.zeros(10, np.float32)
         for i, n in enumerate([72, 76, 79, 84]): y = over(y, tone(note_freq(n), 0.8, 'bell', 0.4, 0.18), i * 0.07)
         return y
+    if name == 'crunch':  # Neuron Snack signature: a little cookie bite
+        y = np.zeros(int(0.32 * SR), np.float32)
+        for k, (off, g) in enumerate([(0.0, 0.5), (0.05, 0.35), (0.11, 0.42), (0.17, 0.25)]):
+            b = noise(0.06, g, lp=3500 - k * 400, seed=11 + k); b = b * np.linspace(1, 0, len(b)) ** 2
+            y = over(y, b, off)[:len(y)]
+        return y.astype(np.float32)
     if name.startswith('note:'):
         n = int(name.split(':')[1]); return tone(note_freq(n), 0.6, 'bell', 0.35, 0.3)
     if name.startswith('pluck:'):
@@ -318,6 +324,39 @@ def seg_at(ctx, t):
         if s['start'] <= t < s['end']: return s, t - s['start']
     return ctx.tl[-1], t - ctx.tl[-1]['start']
 
+# ---------------------------------------------------------------- brand: Neuron Snack mascot "Snacky"
+_mascot = {}
+def mascot(size=150, blink=False):
+    k = (size, blink)
+    if k in _mascot: return _mascot[k]
+    import importlib.util
+    sp = importlib.util.spec_from_file_location('make_brand', os.path.join(HERE, 'brand', 'make_brand.py'))
+    mb = importlib.util.module_from_spec(sp); sp.loader.exec_module(mb)
+    S = 600; im = mb.neuron(S, bg=False); d = ImageDraw.Draw(im)
+    cx, cy = S * 0.5, S * 0.55
+    for ex in (cx - 0.07 * S, cx + 0.05 * S):
+        if blink:
+            d.line((ex - 0.04 * S, cy - 0.03 * S, ex + 0.04 * S, cy - 0.03 * S), fill=(20, 10, 30), width=int(0.018 * S))
+        else:
+            d.ellipse((ex - 0.045 * S, cy - 0.075 * S, ex + 0.045 * S, cy + 0.015 * S), fill=(255, 255, 255))
+            d.ellipse((ex - 0.02 * S, cy - 0.045 * S, ex + 0.02 * S, cy - 0.005 * S), fill=(20, 10, 30))
+    d.arc((cx - 0.06 * S, cy + 0.0 * S, cx + 0.04 * S, cy + 0.08 * S), 20, 160, fill=(20, 10, 30), width=int(0.016 * S))
+    m = im.convert('L').point(lambda v: 255 if v > 12 else 0).filter(ImageFilter.GaussianBlur(1.5))
+    rgba = im.convert('RGBA'); rgba.putalpha(m)
+    rgba = rgba.resize((size, size), Image.LANCZOS)
+    _mascot[k] = rgba; return rgba
+
+def brand_overlay(ctx, fmt, im, t):
+    pos = getattr(fmt, 'BRAND_POS', (105, 115))
+    if pos is None or not ctx.spec.get('brand', True): return im
+    pulse = 0.0
+    for rt in ctx.reveals:
+        if 0 <= t - rt < 0.6: pulse = max(pulse, math.exp(-(t - rt) * 6) * math.sin((t - rt) * 18 + 1.5))
+    sc = 1.0 + 0.25 * abs(pulse); bob = 6 * math.sin(t * 2.4)
+    blink = (t % 3.2) < 0.12
+    scaled_paste(im, mascot(150, blink), pos[0], pos[1] + bob, sc, maxw=None)
+    return im
+
 def render(spec_path, stills=None, out=None):
     spec = json.load(open(spec_path))
     fmt = importlib.import_module('formats.' + spec['format'])
@@ -330,10 +369,14 @@ def render(spec_path, stills=None, out=None):
     if hasattr(fmt, 'setup'): fmt.setup(ctx)
     ctx.total = getattr(ctx, 'total_override', None) or ctx.total
     print(f"[{spec['id']}] {spec['format']} total={ctx.total:.1f}s segs={len(ctx.tl)}")
+    ctx.events = list(fmt.sfx(ctx)) if hasattr(fmt, 'sfx') else []
+    ctx.reveals = [tt for (tt, name, g) in ctx.events if name in ('ding', 'reveal')]
+    ctx.events += [(tt + 0.02, 'crunch', 0.8) for tt in ctx.reveals]
+    frame = lambda tt: brand_overlay(ctx, fmt, fmt.draw(ctx, tt), tt)
     sid = spec['id']
     if stills:
         os.makedirs('/tmp/cs', exist_ok=True)
-        ims = [fmt.draw(ctx, min(float(s), ctx.total - 0.05)).resize((270, 480)) for s in stills]
+        ims = [frame(min(float(s), ctx.total - 0.05)).resize((270, 480)) for s in stills]
         sheet = Image.new('RGB', (270 * len(ims), 480))
         for i, im in enumerate(ims): sheet.paste(im, (270 * i, 0))
         sheet.save(f'/tmp/cs/{sid}.jpg', quality=85); print('still ->', f'/tmp/cs/{sid}.jpg'); return
@@ -342,7 +385,7 @@ def render(spec_path, stills=None, out=None):
     for off, y in clips:
         s = int(off * SR); mixv[s:s + len(y)] += y[:n - s]
     sfxm = np.zeros(n, np.float32)
-    for (tt, name, g) in (fmt.sfx(ctx) if hasattr(fmt, 'sfx') else []):
+    for (tt, name, g) in ctx.events:
         y = SFX(name) * g; s = int(tt * SR)
         if 0 <= s < n: sfxm[s:s + len(y)] += y[:n - s]
     bed = music_bed(spec.get('music', 'pulse'), n / SR, spec.get('seed', 1)) * float(spec.get('music_gain', 1.0))
@@ -367,9 +410,9 @@ def render(spec_path, stills=None, out=None):
                           '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-pix_fmt', 'yuv420p',
                           '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
     # seamless loop: last LOOP seconds cross-fade into the first frame (hook), so replays feel continuous
-    LOOP = float(spec.get('loop_fade', 0.4)); first = fmt.draw(ctx, 0.0)
+    LOOP = float(spec.get('loop_fade', 0.4)); first = frame(0.0)
     for f_ in range(nf):
-        t_ = f_ / FPS; im = fmt.draw(ctx, t_)
+        t_ = f_ / FPS; im = frame(t_)
         if LOOP > 0 and t_ > ctx.total - LOOP:
             im = Image.blend(im, first, clamp01((t_ - (ctx.total - LOOP)) / LOOP))
         p.stdin.write(im.tobytes())

@@ -160,7 +160,7 @@ def draw(ctx, t):
     im = ImageChops.add(im, gl.point(lambda v: int(v * 0.55)))
     d = ImageDraw.Draw(im)
     # header
-    text_block(d, spec['hook'], 'anton', W / 2, 270, 960, 260, pal['fg'], start=104, stroke=6)
+    text_block(d, spec['hook'], 'anton', W / 2, 270, 760, 260, pal['fg'], start=104, stroke=6)
     # scoreboard
     nb = len(spec['balls']); sw = 200; x0 = W / 2 - sw * nb / 2
     for i, (p, score) in enumerate(fr['balls']):

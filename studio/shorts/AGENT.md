@@ -33,7 +33,8 @@ Bu dosyayı her gün otomatik çalışan oturum izler. Kanal: "Tales & Notes" (W
   - PLAN.md §5'teki algoritma kurallarına uy.
   - Sonda bir etkileşim çağrısı olmalı.
   - Bilgiler doğru olmalı. Emin değilsen o bilgiyi kullanma. Uydurma istatistik ("insanların %3'ü...") kullanma.
-  - Kan, vahşet, hayvana eziyet ya da gerçek kişi taklidi olmaz. Başka kanalların içeriği kopyalanmaz.
+  - Kan, vahşet, hayvana eziyet ya da gerçek kişi taklidi olmaz.
+  - **Özgünlük (kullanıcı kuralı):** Başkasının videosu, görüntüsü, müziği ya da metni asla kullanılmaz. Sadece format mantığı alınır. Neuron Snack imza stili korunur (PLAN.md §6: Snacky maskot, crunch sesi, pop altyazı, döngü, oyuna çağıran ton).
 - Sesler (edge-tts, sadece İngilizce): `en-US-AndrewNeural`, `en-US-AvaNeural`, `en-US-BrianNeural`, `en-US-EmmaNeural`, `en-GB-RyanNeural`, `en-GB-SoniaNeural` (dönüşümlü).
 
 ## 3. Üretim

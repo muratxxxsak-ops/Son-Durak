@@ -1,5 +1,6 @@
 """Text-message story. spec: contact, status, hook, hook_say, messages[{from: me|them, text, say?}], end_text, end_say,
 voice_me, voice_them, glitch_from (index), ui (palette-like dict optional), time_label"""
+BRAND_POS = None  # mascot would distract here
 import math, random
 from PIL import Image, ImageDraw, ImageFilter, ImageChops
 from engine import W, H, font, mix, clamp01, ease_out, ease_back, text_block, wrap, caption

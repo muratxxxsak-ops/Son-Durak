@@ -99,3 +99,19 @@ Kaynaklar: YouTube Shorts ürün sorumlusu Todd Sherman röportajı (Search Engi
 - Kanal adını ve açıklamasını İngilizce merak/zekâ temasına uygun yapmak.
 - YouTube Studio'da "Brain Games", "Illusions", "Quizzes" gibi oynatma listeleri açmak. Windsor oynatma listesi oluşturamıyor ama id'leri `state.json → playlists`'e yazılırsa görevler videoları otomatik ekler.
 - İlk saatlerde videoları kendi çevresinde paylaşmak (WhatsApp, diğer hesaplar).
+
+## 6. Özgünlük ve Neuron Snack imza stili (kullanıcı, 5 Aralık)
+**Kural: başkasının videosu, görüntüsü, müziği, sesi ya da metni asla kullanılmaz.** Viral videolardan sadece *mantık* (format fikri) alınır. Görünüş, ses ve kimlik tamamen bize ait olur.
+- Bütün görüntüler `engine.py` ile kodla çizilir. Stok video, indirilmiş klip, ekran kaydı ya da yapay zekâyla taklit edilmiş görüntü kullanılmaz.
+- Müzik prosedürel olarak üretilir. Melodiler sadece kamu malı eserlerden (Beethoven, Pachelbel, Grieg, halk ezgileri) alınır. Popüler şarkı ya da "trend ses" kullanılmaz.
+- Sesler edge-tts ile seslendirilir. Gerçek kişi taklidi yapılmaz.
+- Sorular, hikâyeler ve bilmeceler kendi cümlelerimizle yazılır. Klasik bilmeceler serbesttir ama başka kanalın senaryosu kopyalanmaz.
+
+**İmza stili (her videoda, format ne olursa olsun):**
+1. **Snacky maskot:** Isırılmış kurabiye gövdeli, gözlü nöron (kanal logosunun karakter hali). Sol üst köşede hafifçe sallanır ve göz kırpar. Doğru cevap ya da sonuç anında zıplar. Dikkati dağıtacağı formatlarda (illüzyon, mesajlaşma) gösterilmez: format dosyasında `BRAND_POS = None`.
+2. **"Crunch" imza sesi:** Her cevap ya da sonuç anında küçük bir kurabiye ısırma sesi çalar. İzleyici zamanla bu sesi kanalla eşleştirir.
+3. **Kelime kelime pop altyazı:** Konuşulan kelime renkli ve büyür.
+4. **Döngü sonu:** Son 0,4 saniye ilk kareye bağlanır.
+5. **Ton:** Samimi, meraklı, oyuna çağıran. Her video izleyiciye bir şey yaptırır: cevap ver, tahmin et, sayı tut, rengini seç.
+
+Yeni format eklerken bu 5 imzayı koru. Mantık başka kanallarla aynı olabilir, ama görünüş ve his Neuron Snack'e ait olmalı.
