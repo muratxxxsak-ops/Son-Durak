@@ -49,7 +49,7 @@ Bu dosyayı her gün otomatik çalışan oturum izler. Kanal: "Tales & Notes" (W
 - `made_for_kids`: false, `privacy_status`: "private", `publish_at`: slot saati (ör. `2026-12-07T08:00:00+03:00`).
 - **Yüklemeden önce zorunlu kontrol:** `python3 check_unique.py sNNN`. "TEKRAR VAR" çıkarsa o videoyu YÜKLEME. Spec'i değiştir (yeni içerik, yeni stil), yeniden üret, tekrar kontrol et. Çıkan md5'i upload kaydına `md5` olarak yaz.
 - Dönen video id'yi hemen `state.json → uploads[]` içine yaz: `{id, video_id, publish_at, format, lang, title, palette, music, voice}`. Kullanılan soruları, bilgileri ve hikâyeyi `used` listesine ekle.
-- "exceeded the number of videos" hatası gelirse yüklemeyi durdur. Kalan videolar `pending` olarak kalır ve ertesi gün önce bunlar yüklenir. Aynı videoyu iki kez yükleme: hata alırsan önce kanaldaki son videoları oku.
+- "exceeded the number of videos" hatası gelirse yüklemeyi durdur. Bu çalışmada hiç video yüklenemediyse `send_later` (claude-code-remote) ile 45 dakika sonrasına bu oturuma "Bekleyen Shorts yüklemelerini tekrar dene" mesajı kur ve yeniden dene. Saat 16:00'ya (Europe/Istanbul) kadar bu şekilde tekrar dene; slotları o anki saate göre yeniden hesapla. Sonra bırak. Kalan videolar `pending` olarak kalır ve ertesi gün önce bunlar yüklenir. Aynı videoyu iki kez yükleme: hata alırsan önce kanaldaki son videoları oku.
 
 ## 5. Rapor
 1. `studio/shorts/REPORT.md` en üstüne bugünün özetini yaz:
