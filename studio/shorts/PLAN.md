@@ -63,7 +63,7 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 - Renk paleti, arka plan stili, müzik ruh hali, ses ve hız art arda tekrarlanmaz.
 - Daha önce kullanılmış soru, bilgi, bilmece, hikâye ya da başlık tekrar kullanılmaz (`state.json → used`).
 - Her video kendi seed'iyle üretilir (fizik ve ızgara düzeni hep farklı).
-- Analize göre en iyi performans gösteren formatlara biraz daha sık yer verilir (en fazla günde 2 kez, art arda değil). Her gün en az 1 deneme/yeni fikir videosu olur.
+- Analize göre en iyi performans gösteren formatlar önce seçilir, ama bir format günde en fazla 1 kez kullanılır. Her gün en az 1 deneme/yeni fikir videosu olur.
 
 ## 4. Yayın takvimi
 - Saatler (Europe/Istanbul): **08:00 · 11:00 · 13:00 · 17:00 · 19:00 · 23:00**. Bunlar Apartman 13'ün 09:00/15:00/21:00 slotlarıyla çakışmaz.
