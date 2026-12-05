@@ -41,11 +41,11 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 | `illusion` | Göz yanılması, "noktaya 15 sn bak" | 30–40 sn | EN |
 | `facts` | Art arda şaşırtıcı bilgiler, kinetik yazı | 20–30 sn | EN |
 | `chat` | Mesajlaşma hikâyesi, ters köşe son (korku/gerilim/komedi) | 25–35 sn | EN |
+| `riddle` | Bilmece, defter + düşünme sayacı | 25–35 sn | EN |
+| `mindtrick` | "Aklından bir sayı tut", kara tahta | 20–30 sn | EN |
 | `oddone` | "Farklı olanı bul", zorlaşan seviyeler | 25–35 sn | EN |
 
 **Sıradaki formatlar (her gün en az 1 yeni format ya da büyük varyant eklenecek):**
-- `riddle`: bilmece + geri sayım
-- `mindtrick`: "aklından bir sayı tut" matematik hilesi
 - `wyr`: "hangisini seçerdin" oylaması
 - `stroop`: renk adı testi / refleks testi
 - `count`: "kaç üçgen var" sayma bulmacası

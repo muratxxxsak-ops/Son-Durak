@@ -1,0 +1,54 @@
+{
+  "id": "s011",
+  "format": "mindtrick",
+  "lang": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+2%",
+  "palette": "forest",
+  "music": "mystery",
+  "music_gain": 0.8,
+  "seed": 11,
+  "title": "I Can Read Your Mind in 20 Seconds 🧠 (Try It)",
+  "hook_big": "MIND READ",
+  "hook": "Think of any number from 1 to 10.",
+  "hook_say": "I can read your mind. Think of any number from one to ten.",
+  "steps": [
+    {
+      "op": "×2",
+      "text": "Double it",
+      "say": "Double it."
+    },
+    {
+      "op": "+10",
+      "text": "Add ten",
+      "say": "Now add ten."
+    },
+    {
+      "op": "÷2",
+      "text": "Cut it in half",
+      "say": "Cut it in half."
+    },
+    {
+      "op": "−?",
+      "text": "Subtract your first number",
+      "say": "Now subtract the number you started with.",
+      "min": 2.8
+    }
+  ],
+  "result": 5,
+  "result_text": "YOUR NUMBER IS",
+  "result_say": "Your number is five!",
+  "outro": "Did I read your mind? YES or NO?",
+  "outro_say": "Did I read your mind? Comment yes or no.",
+  "description": "Think of a number, follow 4 steps, and I'll guess where you end up. Did it work? Comment YES or NO!\n\n#mindreading #mathtrick #braingames #magic",
+  "tags": [
+    "mind reading",
+    "math trick",
+    "magic trick",
+    "brain games",
+    "think of a number",
+    "mind trick",
+    "illusion"
+  ],
+  "category_id": "24"
+}

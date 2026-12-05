@@ -11,14 +11,16 @@
     "01:00",
     "04:00"
   ],
-  "next_id": 10,
+  "next_id": 12,
   "formats": [
     "quiz",
     "escape",
     "illusion",
     "facts",
     "chat",
-    "oddone"
+    "oddone",
+    "riddle",
+    "mindtrick"
   ],
   "format_scores": {},
   "last_new_format_date": "2026-12-05",
@@ -56,6 +58,14 @@
       "O/Q",
       "8/B",
       "m/rn"
+    ],
+    "riddles": [
+      "keys but no locks: piano",
+      "wetter the more it dries: towel",
+      "tall young short old: candle"
+    ],
+    "mindtricks": [
+      "x2 +10 /2 -n = 5"
     ]
   },
   "uploads": [
@@ -160,6 +170,28 @@
       "palette": "mint",
       "music": "chill",
       "voice": "en-US-AvaNeural"
+    },
+    {
+      "id": "s010",
+      "video_id": null,
+      "status": "pending",
+      "format": "riddle",
+      "lang": "en",
+      "title": "3 Riddles in 30 Seconds: Can You Solve Them All? 💡",
+      "palette": "paper",
+      "music": "chill",
+      "voice": "en-GB-SoniaNeural"
+    },
+    {
+      "id": "s011",
+      "video_id": null,
+      "status": "pending",
+      "format": "mindtrick",
+      "lang": "en",
+      "title": "I Can Read Your Mind in 20 Seconds 🧠 (Try It)",
+      "palette": "forest",
+      "music": "mystery",
+      "voice": "en-US-AndrewNeural"
     }
   ],
   "note": "5 Aralık: kanal sadece İngilizce (kullanıcı). Anlık paylaşım; üretim 06:07, paylaşım 13/16/19/22/01/04.",

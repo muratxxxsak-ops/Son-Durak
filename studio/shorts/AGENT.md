@@ -9,9 +9,6 @@ Bu dosyayı her gün otomatik çalışan oturum izler. Kanal: "Tales & Notes" (W
 3. `studio/shorts/STOP` dosyası varsa ya da `state.json → active` false ise: üretim ve yükleme yapma. Sadece analizi yap, raporla, bitir.
 4. Windsor `get_connectors` ile youtube hesabını kontrol et.
 
-## 0b. Tek seferlik kontrol (6 ve 7 Aralık)
-Apartman 13'ün 1–30. bölümleri (kullanıcı kanaldan tamamen kaldırılmasını istedi) (id'ler `studio/apt13/state.json → youtube[]`) kullanıcı kararıyla gizli yapıldı. `get_data` ile bu id'lerin `privacy_status` değerine bak. Biri `public` olmuşsa `update_video_details` ile önce `unlisted`, sonra `private` yap ve rapora yaz. Bu bölümleri asla yayına açma.
-
 ## 1. Analiz (önce bu)
 1. `get_data` (youtube) ile son 14 günün videolarını oku: `video, video_title, video_view_count, video_like_count, video_comment_count, published_at`. Varsa `views, average_view_percentage, engaged_views` de oku.
 2. `state.json → uploads[]` kayıtlarını video id ile eşleştir. `stats` alanını güncelle (izlenme, beğeni, yorum, ölçüm tarihi).

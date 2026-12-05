@@ -1,0 +1,47 @@
+{
+  "id": "s010",
+  "format": "riddle",
+  "lang": "en",
+  "voice": "en-GB-SoniaNeural",
+  "rate": "+6%",
+  "palette": "paper",
+  "music": "chill",
+  "music_gain": 0.9,
+  "seed": 10,
+  "timer": 5,
+  "title": "3 Riddles in 30 Seconds: Can You Solve Them All? 💡",
+  "hook_big": "3 RIDDLES",
+  "hook": "Can you solve all 3 before the timer?",
+  "hook_say": "Three riddles. Can you solve them before the timer?",
+  "riddles": [
+    {
+      "q": "What has keys but can't open a single lock?",
+      "a": "A piano",
+      "a_say": "A piano!"
+    },
+    {
+      "q": "What gets wetter the more it dries?",
+      "a": "A towel",
+      "a_say": "A towel!"
+    },
+    {
+      "q": "I'm tall when I'm young and short when I'm old. What am I?",
+      "a": "A candle",
+      "a_say": "A candle!"
+    }
+  ],
+  "outro_big": "?/3",
+  "outro": "How many did you get? Comment your score!",
+  "outro_say": "How many did you get? Comment your score.",
+  "description": "Three classic riddles, five seconds each. How many did you solve? Comment your score!\n\n#riddles #brainteaser #puzzle #riddle",
+  "tags": [
+    "riddles",
+    "riddle",
+    "brain teaser",
+    "puzzle",
+    "can you solve it",
+    "logic",
+    "brain games"
+  ],
+  "category_id": "24"
+}
