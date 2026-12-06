@@ -150,7 +150,7 @@
       "palette": "noir",
       "music": "none",
       "voice": null,
-      "last_error": "2026-12-06T19:00+03:00 Windsor daily YouTube upload capacity used up (resets midnight PT)"
+      "last_error": "2026-12-06T22:00+03:00 Windsor daily YouTube API quota used up (get_data refused; resets midnight PT ~11:00 TR). 2nd failed slot today (19:00, 22:00)"
     },
     {
       "id": "s007",
