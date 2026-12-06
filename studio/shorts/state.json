@@ -116,15 +116,16 @@
     },
     {
       "id": "s009",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "dtVncMX7FfU",
+      "status": "published",
       "format": "chat",
       "lang": "en",
       "title": "A Wrong Number Texted Me at 2 AM… The Ending 🥹",
       "palette": "candy",
       "music": "chill",
       "voice": "en-US-BrianNeural",
-      "last_error": "2026-12-06T03:59+03:00 get_data: Windsor günlük YouTube API kotası hâlâ dolu (~11:00 TR sıfırlanır); kanal kontrolü yapılamadığı için yükleme denenmedi. Önceki: 2026-12-06T00:59+03:00 get_data: Windsor günlük YouTube API kotası dolu (Pasifik gece yarısı ~11:00 TR sıfırlanır); kanal kontrolü yapılamadığı için yükleme denenmedi.; 2026-12-05 23:27, 21:59 kapasite dolu, 18:59 HTTP 400 exceeded the number of videos."
+      "published_at": "2026-12-06T13:01+03:00",
+      "md5": "d5dc1b9429c325117b7cd8ea5ee8a257"
     },
     {
       "id": "s012",
