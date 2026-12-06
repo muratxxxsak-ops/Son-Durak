@@ -129,14 +129,16 @@
     },
     {
       "id": "s012",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "9CTXa4NW8x4",
+      "status": "published",
       "format": "explain",
       "lang": "en",
       "title": "Why Is the Sky Blue? (Explained in 25 Seconds) 🌍",
       "palette": "ocean",
       "music": "chill",
-      "voice": "en-US-EmmaNeural"
+      "voice": "en-US-EmmaNeural",
+      "published_at": "2026-12-06T16:00+03:00",
+      "md5": "ec9ee385c8a5723e10d3f550d1146eb2"
     },
     {
       "id": "s002",
