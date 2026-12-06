@@ -8,7 +8,7 @@
   - s014 · stroop · electric/rays/pulse · Ava · 33,7 sn · "Stroop Test: Say the COLOR, Not the Word 🎨 Level 3 Is Brutal" · check_unique OK.
 - **Bugünkü slotlar (sıra):** 13:00 s009 chat → 16:00 s012 explain → 19:00 s002 escape → 22:00 s007 quiz → 01:00 s004 facts → 04:00 s014 stroop. Yarına kalan: s008 illusion, s013 explain, s006 oddone, s010 riddle, s011 mindtrick.
 - **Öğrenilenler:** Henüz veri yok. İlk ölçüm, ilk yüklemeden 24 saat sonra.
-- **Güncelleme:** Kullanıcı kanalın YouTube kimlik incelemesine takıldığını fark etti ve inceleme için başvurdu. Yüklemeler onaya kadar beklemede; onay gelince yeniden denenecek.
+- **Güncelleme:** Kullanıcı kanalın YouTube kimlik incelemesine takıldığını fark etti ve inceleme için başvurdu. 06:40'ta kullanıcı yükleme yapabildiğini bildirdi (kuyruk dışı kendi videosunu elle paylaştı, kuyruk değişmedi). Windsor kotası ~11:00'de açılınca 13:00 slotu s009 ile devam eder.
 - **Sorunlar:** Windsor YouTube API kotası gece boyunca dolu kaldı; tüm yayın akışı ~11:00'e kadar bekliyor. Kuyruk birikiyor (11 bekleyen); yükleme düzelmezse yarın yeni üretim yine sadece 1 yeni format olur.
 
 ## 2026-12-05 (akşam güncellemesi)

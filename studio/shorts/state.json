@@ -253,5 +253,5 @@
     "Hikâye (ters köşe mesaj/kısa hikâye)",
     "İzle-tatmin (fizik simülasyonu, illüzyon)"
   ],
-  "youtube_block": "2026-12-06: Kanal YouTube kimlik incelemesinde (kullanıcı başvurdu). Onay gelince kullanıcı haber verecek; o zamana kadar yükleme hataları beklenen durum."
+  "note_2026_12_06": "06:40: Kullanıcı kimlik doğrulamasının açıldığını bildirdi ve kuyruk dışı kendi videosunu elle yükledi; kuyruk aynen kaldı. Windsor YouTube API kotası ~11:00 TR'de sıfırlanır, 13:00 slotu s009'u yükler."
 }
