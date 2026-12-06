@@ -1,0 +1,29 @@
+{
+  "id": "s014",
+  "format": "stroop",
+  "lang": "en",
+  "voice": "en-US-AvaNeural",
+  "rate": "+10%",
+  "palette": "electric",
+  "music": "pulse",
+  "music_gain": 0.8,
+  "seed": 1406,
+  "bg_style": "rays",
+  "title": "Stroop Test: Say the COLOR, Not the Word 🎨 Level 3 Is Brutal",
+  "category_id": "24",
+  "description": "Your brain reads words faster than it names colors, so this gets hard fast. Say the ink color out loud, not the word. Which level broke you?\n\n#strooptest #braintest #reflextest #brainteaser",
+  "tags": ["stroop test", "color word test", "brain test", "reflex test", "say the color", "brain teaser", "focus test", "shorts"],
+  "hook_big": "SAY THE COLOR",
+  "hook": "Not the word. Out loud. Level 3 is brutal.",
+  "hook_say": "Say the color, not the word. Out loud. Level three is brutal.",
+  "demo": ["BLUE", "RED"],
+  "rounds": [
+    {"label": "LEVEL 1", "speed": "SLOW", "n": 4, "interval": 1.0, "say": "Level one. Nice and slow.", "reveal_say": "Easy, right?"},
+    {"label": "LEVEL 2", "speed": "FASTER", "n": 7, "interval": 0.7, "say": "Level two. Faster.", "reveal_say": "Still with me?"},
+    {"label": "LEVEL 3", "speed": "MAX SPEED", "n": 9, "interval": 0.5, "say": "Level three. Don't blink.", "reveal_say": "Check your answers!"}
+  ],
+  "outro_big": "LEVEL ?",
+  "outro_demo": ["GREEN", "PURPLE"],
+  "outro": "Which level broke your brain?",
+  "outro_say": "Which level broke your brain? Comment one, two or three."
+}
