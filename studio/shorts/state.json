@@ -4,12 +4,8 @@
   "youtube_account": "148790",
   "timezone": "Europe/Istanbul",
   "slots_local": [
-    "13:00",
-    "16:00",
     "19:00",
-    "22:00",
-    "01:00",
-    "04:00"
+    "23:00 (yedek)"
   ],
   "next_id": 16,
   "formats": [
@@ -171,6 +167,30 @@
       "published_at": "2026-12-07T16:00+03:00"
     },
     {
+      "id": "s015",
+      "video_id": null,
+      "status": "pending",
+      "format": "count",
+      "lang": "en",
+      "title": "How Many Squares Do You See? 🔲 Counting Puzzle (It's NOT 9)",
+      "palette": "neon",
+      "music": "tension",
+      "voice": "en-US-BrianNeural",
+      "md5": "fe989f30c6c694682925925de19df50f"
+    },
+    {
+      "id": "s008",
+      "video_id": null,
+      "status": "pending",
+      "format": "illusion",
+      "lang": "en",
+      "title": "Stare at the Red Dot… This Black & White Photo Turns Color 👁️",
+      "palette": "noir",
+      "music": "mystery",
+      "voice": "en-GB-RyanNeural",
+      "md5": "caee27d0806010f8f0464071aba7d3d4"
+    },
+    {
       "id": "s004",
       "video_id": null,
       "status": "pending",
@@ -196,16 +216,16 @@
       "md5": "ef4559628efd01536287500d64c3204f"
     },
     {
-      "id": "s008",
+      "id": "s006",
       "video_id": null,
       "status": "pending",
-      "format": "illusion",
+      "format": "oddone",
       "lang": "en",
-      "title": "Stare at the Red Dot… This Black & White Photo Turns Color 👁️",
-      "palette": "noir",
-      "music": "mystery",
-      "voice": "en-GB-RyanNeural",
-      "md5": "caee27d0806010f8f0464071aba7d3d4"
+      "title": "Find the Odd One Out in 5 Seconds 👀 Level 3 is Evil #shorts",
+      "palette": "mint",
+      "music": "chill",
+      "voice": "en-US-AvaNeural",
+      "md5": "379da68b1fc3cd574838c33489b370df"
     },
     {
       "id": "s013",
@@ -218,18 +238,6 @@
       "music": "mystery",
       "voice": "en-GB-RyanNeural",
       "md5": "911fb5cafe501b4a2de03129217e6705"
-    },
-    {
-      "id": "s006",
-      "video_id": null,
-      "status": "pending",
-      "format": "oddone",
-      "lang": "en",
-      "title": "Find the Odd One Out in 5 Seconds 👀 Level 3 is Evil #shorts",
-      "palette": "mint",
-      "music": "chill",
-      "voice": "en-US-AvaNeural",
-      "md5": "379da68b1fc3cd574838c33489b370df"
     },
     {
       "id": "s010",
@@ -254,18 +262,6 @@
       "music": "mystery",
       "voice": "en-US-AndrewNeural",
       "md5": "9df98c3b7671d2566177480cf49c0c17"
-    },
-    {
-      "id": "s015",
-      "video_id": null,
-      "status": "pending",
-      "format": "count",
-      "lang": "en",
-      "title": "How Many Squares Do You See? 🔲 Counting Puzzle (It's NOT 9)",
-      "palette": "neon",
-      "music": "tension",
-      "voice": "en-US-BrianNeural",
-      "md5": "fe989f30c6c694682925925de19df50f"
     }
   ],
   "note": "5 Aralık: kanal sadece İngilizce (kullanıcı). Anlık paylaşım; üretim 06:07, paylaşım 13/16/19/22/01/04.",
@@ -283,5 +279,7 @@
     "Hikâye (ters köşe mesaj/kısa hikâye)",
     "İzle-tatmin (fizik simülasyonu, illüzyon)"
   ],
-  "note_2026_12_06": "06:40: Kullanıcı kimlik doğrulamasının açıldığını bildirdi ve kuyruk dışı kendi videosunu elle yükledi; kuyruk aynen kaldı. Windsor YouTube API kotası ~11:00 TR'de sıfırlanır, 13:00 slotu s009'u yükler."
+  "note_2026_12_06": "06:40: Kullanıcı kimlik doğrulamasının açıldığını bildirdi ve kuyruk dışı kendi videosunu elle yükledi; kuyruk aynen kaldı. Windsor YouTube API kotası ~11:00 TR'de sıfırlanır, 13:00 slotu s009'u yükler.",
+  "note_2026_12_07": "Kullanıcı kanal yönetimini tamamen Claude'a bıraktı (7 Aralık akşam). Windsor ekip limiti: günde 1 YouTube yüklemesi (sıfırlanma 00:00 PT = 11:00 TR). Yayın günde 1 Shorts'a indi (19:00 TR, 23:00 yedek). Kuyruk 'oyna/izle' formatlarına göre sıralandı: ilk veride escape 1.150 izlenme, quiz 49, explain 3, chat 0. Uzun video (haftalık, 8-15 dk) LONGFORM.md planında.",
+  "longform": []
 }

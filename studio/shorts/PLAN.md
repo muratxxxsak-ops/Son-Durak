@@ -70,6 +70,7 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 - Analize göre en iyi performans gösteren formatlar önce seçilir, ama bir format günde en fazla 1 kez kullanılır. Her gün en az 1 deneme/yeni fikir videosu olur.
 
 ## 4. Yayın takvimi
+- **7 Aralık güncellemesi:** Windsor ekip limiti günde 1 YouTube yüklemesi. Yayın günde **1 Shorts, 19:00 TR** (ABD doğu 11:00, İngiltere 16:00), 23:00 yedek slot. Pazar günü Shorts yerine haftalık uzun video (`LONGFORM.md`). Aşağıdaki 6 slotlu düzen eskidir.
 - Kitle İngilizce olduğu için saatler ABD/İngiltere'nin aktif saatlerine göre seçildi (Europe/Istanbul): **13:00 · 16:00 · 19:00 · 22:00 · 01:00 · 04:00**. Bunlar ABD doğu saatiyle 06:00 · 09:00 · 12:00 · 15:00 · 18:00 · 21:00'e denk geliyor.
 - YouTube günde yaklaşık 10 yükleme kabul ediyor. Günlük 6 yükleme bu sınırın içinde kalıyor.
 - Videolar **anlık paylaşılır** (kullanıcı tercihi, 5 Aralık): her sabah 06:07'de üretim görevi kuyruğu 6 videoya tamamlar. Her slot saatinde paylaşım görevi sıradaki videoyu hemen herkese açık yükler.

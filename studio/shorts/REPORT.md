@@ -1,5 +1,14 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2026-12-07 (akşam · yönetim kararları)
+- **Kullanıcı kanalın bütün yönetimini Claude'a bıraktı.** Hedef: izlenme + abone.
+- **Veri (ilk ölçüm, ömür boyu):** s002 escape 1.150 izlenme / 11 beğeni (13:00) · s007 quiz 49 / 2 (16:00) · s012 explain 3 · s009 chat 0. Yorum yok. Analytics (retention, trafik kaynağı) henüz boş, YouTube 2–3 gün gecikmeli veriyor.
+- **Sorun:** Windsor ekip limiti günde 1 YouTube yüklemesi (19:00 s004 reddedildi). 6 slotlu düzen her gün 5 hata üretiyordu.
+- **Karar 1, yayın:** Günde 1 Shorts, 19:00 TR (23:00 yedek, sadece o gün yükleme yoksa). Kuyruk hedefi 5 video, günde en fazla 2 yeni üretim.
+- **Karar 2, kuyruk sırası:** Veriye göre "izle + tahmin et" formatları öne: s015 count → s008 illusion → s004 facts → s014 stroop → s006 oddone → s013 explain → s010 riddle → s011 mindtrick. Hepsi check_unique OK.
+- **Karar 3, kazanan formata yatırım:** Ortalamanın 3 katını geçen formatın farklı mekanikli varyantı 2 gün içinde kuyruğa (escape için ilk aday).
+- **Karar 4, uzun video:** Haftada 1, pilot 8–15 dk, cumartesi üretim, pazar 19:00 yükleme. İlk konu "10 Space Mysteries Scientists Still Can't Explain". Ayrıntı: LONGFORM.md.
+
 ## 2026-12-07 (sabah üretimi)
 - **Dün paylaşılan:** 13:01 s009 chat EN "A Wrong Number Texted Me at 2 AM… The Ending 🥹" (dtVncMX7FfU) · 16:00 s012 explain EN "Why Is the Sky Blue? (Explained in 25 Seconds) 🌍" (9CTXa4NW8x4). 19:00, 22:00, 01:00 ve 04:00 slotlarında s002 escape yüklenemedi (Windsor günlük YouTube API kotası dolu).
 - **Analiz:** Yapılamadı. Windsor `get_data` bu sabah da "daily YouTube API quota used up" döndü (sıfırlanma ≈ 11:00 TR). `format_scores` boş, yorum yanıtı verilemedi. En iyi/en kötü video henüz ölçülemedi.

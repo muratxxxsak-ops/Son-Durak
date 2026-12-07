@@ -1,16 +1,16 @@
-# Tales & Notes · Shorts ANLIK PAYLAŞIM talimatı (her slot)
+# Neuron Snack (Tales & Notes) · Shorts ANLIK PAYLAŞIM talimatı
 
-Bu görev her gün 13:00, 16:00, 19:00, 22:00, 01:00 ve 04:00'te (Europe/Istanbul) çalışır. Her çalışmada **tek bir video** paylaşır, videoyu **hemen herkese açık** yükler ve zamanlama kullanmaz. Sadece YouTube "Tales & Notes" hesabına yükler (Windsor `youtube`, hesap 148790). Instagram, TikTok ya da başka hesaba hiçbir şey paylaşmaz.
+**Günde 1 Shorts** (7 Aralık kararı: Windsor ekip limiti günde 1 YouTube yüklemesi, sıfırlanma 00:00 PT = 11:00 TR).
+Görev her gün **19:00** (ana slot, ABD doğu 11:00 / İngiltere 16:00) ve **23:00** (yedek slot) Europe/Istanbul'da çalışır. Videoyu **hemen herkese açık** yükler, zamanlama kullanmaz. Sadece YouTube kanalına yükler (Windsor `youtube`, hesap 148790). Instagram, TikTok ya da başka hesaba hiçbir şey paylaşmaz.
 
 1. Repo: `muratxxxsak-ops/Son-Durak`. Repo kökünde `bash studio/shorts/setup.sh` çalıştır.
 2. `studio/shorts/STOP` dosyası varsa ya da `state.json → active` false ise hiçbir şey yapmadan bitir.
-3. `state.json → uploads[]` içinde `status: "pending"` olan **ilk** kaydı al.
-   - Hiç bekleyen video yoksa: `AGENT.md` §2–§3 kurallarıyla hızlıca **1 yeni video** üret, `media/shorts`'a koy, push et ve onu kullan.
-4. `python3 studio/shorts/check_unique.py sNNN` çalıştır. "TEKRAR VAR" çıkarsa bu videoyu atla ve `status: "rejected"` yap. Sıradaki bekleyen videoya geç; o yoksa yeni bir video üret.
-5. Aynı videoyu iki kez yüklememek için kanalın son videolarını oku (`get_data` → `video, video_title, published_at`, son 3 gün). Aynı başlık zaten varsa yükleme. Kaydı `video_id` ile işaretle ve bitir.
-6. `https://son-durak.vercel.app/media/shorts/sNNN.mp4` adresinin 200 ya da 206 döndüğünü kontrol et.
-7. Windsor `youtube` → `upload_video` çağrısını spec'teki bilgilerle yap: `title`, `description`, `tags`, `category_id` (spec'te yoksa "24"), `made_for_kids: false`, **`privacy_status: "public"`**. `publish_at` verme.
-8. `state.json → playlists` içinde videonun formatına uyan bir oynatma listesi varsa `add_video_to_playlist` ile ekle.
-9. Yorumlar: son 7 günün yorumlarını oku (`comment_id, comment_video_id, comment_text, comment_author, comment_reply_count`). Yanıtlanmamış yorumlara kısa, sıcak ve videonun dilinde yanıt ver (`reply_to_comment`, bu çalışmada en fazla 8). Spam varsa `moderate_comment` → heldForReview yap. Yanıtlanan comment_id'leri `state.json → replied` listesine yaz.
-10. Başarılı olursa kaydı güncelle: `video_id`, `status: "published"`, `published_at` (şu anki saat, +03:00), `md5`. Sonra commit + push et. Normal başarılı paylaşımda bildirim gönderme.
-11. "exceeded the number of videos" ya da başka bir hata gelirse kaydı `pending` bırak, `last_error` alanına yaz, commit + push et. Sıradaki slot tekrar dener. Bir günde 2. kez hata alındıysa kullanıcıya kısa bir Türkçe bildirim gönder (PushNotification).
+3. **Bugün zaten yüklendi mi?** `state.json → uploads[]` içinde `published_at` değeri bugün 11:00 TR'den sonra olan bir kayıt varsa (ya da `longform` kaydı bugün yüklendiyse) yükleme yapma. Sadece 9. adımı (yorumlar) yap, değişiklik varsa commit + push et, bildirim göndermeden bitir.
+4. **Pazar günleri** `studio/shorts/LONGFORM.md` → `state.json → longform[]` içinde `status: "ready"` bir uzun video varsa bugünün yüklemesi odur (LONGFORM.md §4). Yoksa normal Shorts ile devam et.
+5. `state.json → uploads[]` içinde `status: "pending"` olan **ilk** kaydı al. Hiç bekleyen video yoksa `AGENT.md` §2–§3 kurallarıyla hızlıca 1 yeni video üret, `media/shorts`'a koy, push et ve onu kullan.
+6. `python3 studio/shorts/check_unique.py sNNN` çalıştır. "TEKRAR VAR" çıkarsa bu videoyu atla, `status: "rejected"` yap ve sıradakine geç.
+7. Kanalın son videolarını oku (`get_data` → `video, video_title, published_at`, son 3 gün). Aynı başlık zaten varsa yükleme; kaydı o `video_id` ile `published` işaretle ve bitir. `https://son-durak.vercel.app/media/shorts/sNNN.mp4` adresi 200/206 dönmeli.
+8. Windsor `youtube` → `upload_video`: spec'teki `title`, `description`, `tags`, `category_id` (yoksa "24"), `made_for_kids: false`, **`privacy_status: "public"`**. `publish_at` verme. `state.json → playlists` içinde formata uyan liste varsa `add_video_to_playlist` ile ekle.
+9. Yorumlar: son 7 günün yorumlarını oku (`comment_id, comment_video_id, comment_text, comment_author, comment_reply_count`). `state.json → replied` içinde olmayan her yoruma kısa, sıcak, İngilizce yanıt ver (en fazla 10). Yanıt izleyiciyi konuşmaya devam ettirsin: tahminini/puanını öv, küçük bir karşı soru sor ("Nice! Did you get level 3 too?"). Spam → `moderate_comment` heldForReview. Yanıtlananları `replied`'a yaz.
+10. Başarılıysa kaydı güncelle: `video_id`, `status: "published"`, `published_at` (+03:00), `md5`. Commit + push. Bildirim gönderme.
+11. Hata ("upload limit", "exceeded", kota vb.): kaydı `pending` bırak, `last_error`'a yaz, commit + push. **19:00 slotunda bildirim gönderme** (23:00 tekrar dener). **23:00 slotunda da yüklenemediyse** ve bugün hiç yükleme olmadıysa kullanıcıya kısa Türkçe bildirim gönder (PushNotification).
