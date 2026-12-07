@@ -11,7 +11,7 @@
     "01:00",
     "04:00"
   ],
-  "next_id": 15,
+  "next_id": 16,
   "formats": [
     "quiz",
     "escape",
@@ -22,10 +22,11 @@
     "riddle",
     "mindtrick",
     "explain",
-    "stroop"
+    "stroop",
+    "count"
   ],
   "format_scores": {},
-  "last_new_format_date": "2026-12-06",
+  "last_new_format_date": "2026-12-07",
   "used": {
     "quiz_questions": [
       "Vücudun en büyük organı (deri)",
@@ -75,6 +76,9 @@
     ],
     "stroop": [
       "say the color not the word, 3 levels 4/7/9 words, 1.0/0.7/0.5s, seed 1406 (demo BLUE/red, outro GREEN/purple)"
+    ],
+    "count": [
+      "squares 2x2=5, rects 1x4=10, squares 3x3=14 (hook 'it's NOT nine'), outro bonus 4x4 squares=30 (answer for comments)"
     ]
   },
   "uploads": [
@@ -240,6 +244,18 @@
       "palette": "forest",
       "music": "mystery",
       "voice": "en-US-AndrewNeural"
+    },
+    {
+      "id": "s015",
+      "video_id": null,
+      "status": "pending",
+      "format": "count",
+      "lang": "en",
+      "title": "How Many Squares Do You See? 🔲 Counting Puzzle (It's NOT 9)",
+      "palette": "neon",
+      "music": "tension",
+      "voice": "en-US-BrianNeural",
+      "md5": "fe989f30c6c694682925925de19df50f"
     }
   ],
   "note": "5 Aralık: kanal sadece İngilizce (kullanıcı). Anlık paylaşım; üretim 06:07, paylaşım 13/16/19/22/01/04.",

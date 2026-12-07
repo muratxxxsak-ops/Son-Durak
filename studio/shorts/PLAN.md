@@ -45,11 +45,14 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 | `mindtrick` | "Aklından bir sayı tut", kara tahta | 20–30 sn | EN |
 | `explain` | Merak/bilim/gizem anlatımı, hareketli şemalar ("Why is the sky blue?", "The Wow! Signal") | 25–35 sn | EN |
 | `oddone` | "Farklı olanı bul", zorlaşan seviyeler | 25–35 sn | EN |
+| `stroop` | Renk-kelime refleks testi (6 Aralık) | 30–35 sn | EN |
+| `count` | "Kaç kare var?" sayma bulmacası, cevap koddan hesaplanır (7 Aralık) | 30–35 sn | EN |
 
 **Sıradaki formatlar (her gün en az 1 yeni format ya da büyük varyant eklenecek):**
 - `wyr`: "hangisini seçerdin" oylaması
-- `stroop`: renk adı testi / refleks testi
-- `count`: "kaç üçgen var" sayma bulmacası
+- `count` varyantı: üçgen sayma (cevap yine koddan hesaplanmalı)
+- `spotdiff`: iki resim arasında 3 farkı bul (7 Aralık haftalık trend taraması)
+- `emoji`: emojilerden film/kelime tahmini (7 Aralık haftalık trend taraması)
 - `flag`: bayrak/harita tahmini
 - `race`: veri yarışı (doğrulanmış veriyle)
 - `story60`: 60 saniyelik ters köşeli anlatı (illüstrasyonlu)

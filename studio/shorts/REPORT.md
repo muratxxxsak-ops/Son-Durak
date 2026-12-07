@@ -1,5 +1,16 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2026-12-07 (sabah üretimi)
+- **Dün paylaşılan:** 13:01 s009 chat EN "A Wrong Number Texted Me at 2 AM… The Ending 🥹" (dtVncMX7FfU) · 16:00 s012 explain EN "Why Is the Sky Blue? (Explained in 25 Seconds) 🌍" (9CTXa4NW8x4). 19:00, 22:00, 01:00 ve 04:00 slotlarında s002 escape yüklenemedi (Windsor günlük YouTube API kotası dolu).
+- **Analiz:** Yapılamadı. Windsor `get_data` bu sabah da "daily YouTube API quota used up" döndü (sıfırlanma ≈ 11:00 TR). `format_scores` boş, yorum yanıtı verilemedi. En iyi/en kötü video henüz ölçülemedi.
+- **Kuyruk:** 9 video bekliyordu (6'nın üstünde), bu yüzden sadece günün zorunlu yeni format videosu üretildi.
+- **Yeni format: `count`** ("How many squares?" sayma bulmacası, 3 tur + 4×4 bonus soru yorumlara). Cevaplar ve sesli döküm koddan hesaplanıyor, yanlış sayı riski yok. `formats/count.py`.
+  - s015 · count · neon/blobs/tension · Brian · 33,5 sn · "How Many Squares Do You See? 🔲 Counting Puzzle (It's NOT 9)" · check_unique OK.
+- **Bugünkü slotlar (sıra):** 13:00 s002 escape → 16:00 s007 quiz → 19:00 s004 facts → 22:00 s014 stroop → 01:00 s008 illusion → 04:00 s013 explain. Yarına kalan: s006 oddone, s010 riddle, s011 mindtrick, s015 count.
+- **Haftalık trend taraması (pazartesi):** PLAN.md sıradaki formatlara `spotdiff` ve `emoji` eklendi.
+- **Öğrenilenler:** Veri yok; ilk ölçüm kota açılınca.
+- **Sorunlar:** Windsor YouTube API kotası her gece doluyor; dün 6 slottan sadece 2'si paylaşılabildi. Kuyruk 10 videoya çıktı. Kota sorunu sürerse günlük paylaşım sayısı fiilen ~2'de kalır.
+
 ## 2026-12-06 (sabah üretimi, 06:10)
 - **Dün paylaşılan:** yok. s009 (chat) 5 Aralık 18:59, 21:59, 23:27 ve 6 Aralık 00:59, 03:59 slotlarında yüklenemedi (önce YouTube günlük yükleme sınırı, sonra Windsor'un günlük YouTube API kotası). Kanalda henüz yeni Shorts yok.
 - **Analiz:** Yapılamadı. Windsor `get_data` 06:09'da da "daily YouTube API quota used up" döndü (Pasifik gece yarısı ≈ 11:00 TR sıfırlanır). `format_scores` boş kaldı, yorum yanıtı verilemedi. 13:00 paylaşım görevi kota açılınca hem yüklemeyi hem yorumları yapacak.

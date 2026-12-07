@@ -1,0 +1,68 @@
+{
+  "id": "s015",
+  "format": "count",
+  "lang": "en",
+  "voice": "en-US-BrianNeural",
+  "rate": "+14%",
+  "palette": "neon",
+  "music": "tension",
+  "music_gain": 0.8,
+  "seed": 1507,
+  "bg_style": "blobs",
+  "title": "How Many Squares Do You See? 🔲 Counting Puzzle (It's NOT 9)",
+  "category_id": "24",
+  "description": "Three counting puzzles, three seconds each. Big squares hide inside small ones, so count carefully. Then try the 4×4 bonus grid and drop your answer in the comments!\n\n#brainteaser #puzzle #howmanysquares #iqtest",
+  "tags": [
+    "how many squares",
+    "counting puzzle",
+    "brain teaser",
+    "visual puzzle",
+    "iq test",
+    "squares puzzle",
+    "logic puzzle",
+    "shorts"
+  ],
+  "hook_big": "HOW MANY SQUARES?",
+  "hook_grid": [
+    3,
+    3
+  ],
+  "hook": "Hint: it's NOT nine. Count fast!",
+  "hook_say": "How many squares do you see? Hint: it's not nine.",
+  "rounds": [
+    {
+      "label": "ROUND 1",
+      "cols": 2,
+      "rows": 2,
+      "kind": "squares",
+      "think": 2.5,
+      "say": "Warm up. How many squares?",
+      "reveal_say": ""
+    },
+    {
+      "label": "ROUND 2",
+      "cols": 4,
+      "rows": 1,
+      "kind": "rects",
+      "think": 2.5,
+      "say": "Now rectangles. Squares count too.",
+      "reveal_say": ""
+    },
+    {
+      "label": "ROUND 3",
+      "cols": 3,
+      "rows": 3,
+      "kind": "squares",
+      "think": 3.0,
+      "say": "Final round. The classic.",
+      "reveal_say": "Told you it wasn't nine."
+    }
+  ],
+  "outro_big": "BONUS: 4×4",
+  "outro_grid": [
+    4,
+    4
+  ],
+  "outro": "How many squares here? Comment your number!",
+  "outro_say": "Bonus round. How many squares in this one? Comment your number."
+}
