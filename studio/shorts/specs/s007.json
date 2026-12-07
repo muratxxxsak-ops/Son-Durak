@@ -11,8 +11,8 @@
   "timer": 3,
   "title": "Space Quiz: Can You Get 4/4? 🚀",
   "hook_big": "4/4?",
-  "hook": "Space quiz. Can you get all 4?",
-  "hook_say": "Space quiz. Can you get all four right?",
+  "hook": "Answer before the timer. Can you get 4/4?",
+  "hook_say": "Space quiz. Answer before the timer. Can you get all four?",
   "questions": [
     {
       "q": "Which planet has the most known moons?",

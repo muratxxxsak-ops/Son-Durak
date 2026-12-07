@@ -45,6 +45,19 @@ def draw(ctx, t):
     from engine import seg_at
     s, lt = seg_at(ctx, t); spec = ctx.spec; pal = ctx.pal
     im = page(ctx).copy(); d = ImageDraw.Draw(im)
+    if s['kind'] == 'hook' and spec.get('hook_preview', True):
+        a = 0.85 + 0.15 * ease_back(lt / 0.4)
+        sp = text_sprite(spec.get('hook_big', '3 RIDDLES'), 'comic', 150, pal['acc'], 6); scaled_paste(im, sp, W / 2, 230, a)
+        r0 = spec['riddles'][0]
+        note = Image.new('RGBA', (880, 620), tuple(spec.get('note_color', (255, 236, 130))) + (255,)); nd = ImageDraw.Draw(note)
+        from engine import fit_text
+        f, ls = fit_text(r0['q'], 'comic', 780, 520, start=80, minsize=40)
+        lh = f.size * 1.15; y0 = 310 - lh * len(ls) / 2
+        for k, l in enumerate(ls): nd.text((440, y0 + k * lh + lh / 2), l, font=f, fill=(30, 30, 35), anchor='mm')
+        note = note.rotate(-2, resample=Image.BICUBIC, expand=True); scaled_paste(im, note, W / 2, 680, 1.0)
+        d = ImageDraw.Draw(im)
+        text_block(d, spec['hook'], 'comic', W / 2, 1250, 880, 300, pal['fg'], start=80)
+        return im
     if s['kind'] in ('hook', 'outro'):
         a = (0.85 + 0.15 * ease_back(lt / 0.4)) if s['kind'] == 'hook' else ease_back(lt / 0.4)
         bulb(d, W / 2, 560, 120, True, pal)

@@ -161,6 +161,8 @@ def draw(ctx, t):
     d = ImageDraw.Draw(im)
     # header
     text_block(d, spec['hook'], 'anton', W / 2, 270, 760, 260, pal['fg'], start=104, stroke=6)
+    if spec.get('hook_sub') and t < ctx.end:
+        d.text((W / 2, 440), spec['hook_sub'], font=font('archivo', 52), fill=pal['acc2'], anchor='mm', stroke_width=5, stroke_fill=(0, 0, 0))
     # scoreboard
     nb = len(spec['balls']); sw = 200; x0 = W / 2 - sw * nb / 2
     for i, (p, score) in enumerate(fr['balls']):

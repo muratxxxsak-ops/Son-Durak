@@ -55,6 +55,13 @@ def draw(ctx, t):
     from engine import seg_at
     s, lt = seg_at(ctx, t); spec = ctx.spec; pal = ctx.pal
     im = bg(ctx, t, spec.get('bg_style', 'grid')); d = ImageDraw.Draw(im)
+    if s['kind'] == 'hook' and spec.get('hook_preview', True):
+        a = 0.88 + 0.12 * ease_back(lt / 0.45)
+        grid(ctx, im, 0, t=t)
+        sp = text_sprite(spec.get('hook_big', 'FIND IT'), 'anton', 170, pal['acc'], 12); scaled_paste(im, sp, W / 2 + 50, 265, a, maxw=760)
+        d = ImageDraw.Draw(im)
+        text_block(d, spec['hook'], 'archivo', W / 2, 1720, 940, 230, pal['fg'], start=72, stroke=6, stroke_fill=auto_stroke(pal['fg']))
+        return im
     if s['kind'] in ('hook', 'outro'):
         a = (0.82 + 0.18 * ease_back(lt / 0.45)) if s['kind'] == 'hook' else ease_back(lt / 0.45)
         big = spec.get('hook_big', 'FIND IT') if s['kind'] == 'hook' else spec.get('outro_big', '?/3')

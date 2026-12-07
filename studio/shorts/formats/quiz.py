@@ -38,6 +38,15 @@ def draw(ctx, t):
     n = len(spec['questions'])
     if s['kind'] == 'hook':
         sc = 0.82 + 0.18 * ease_back(lt / 0.45)
+        if spec.get('hook_preview', True):  # s015 edit: big question top, the real challenge in the middle, hint below
+            sp = text_sprite(spec.get('hook_big', '5/5?'), 'anton', 220, pal['acc'], 14)
+            scaled_paste(im, sp, W / 2, 330, sc)
+            q0 = spec['questions'][0]
+            card(im, (70, 520, W - 70, 1000), pal['fg'], 48); d = ImageDraw.Draw(im)
+            d.text((W / 2, 580), 'QUESTION 1', font=font('anton', 56), fill=pal['acc2'] if sum(pal['fg']) <= 400 else pal['bg1'], anchor='mm')
+            text_block(d, q0['q'], 'archivo', W / 2, 790, 860, 330, pal['bg1'] if sum(pal['fg']) > 400 else pal['acc'], start=78)
+            text_block(d, spec['hook'], 'archivo', W / 2, 1290, 920, 300, pal['fg'], start=84, stroke=6)
+            return im
         sp = text_sprite(spec.get('hook_big', '5/5?'), 'anton', 330, pal['acc'], 14)
         scaled_paste(im, sp, W / 2, 700, sc)
         text_block(d, spec['hook'], 'archivo', W / 2, 1150, 920, 420, pal['fg'], start=96, stroke=6)

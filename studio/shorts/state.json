@@ -154,7 +154,8 @@
       "palette": "noir",
       "music": "none",
       "voice": null,
-      "last_error": "2026-12-07T03:58+03:00 Windsor daily YouTube API quota still used up (get_data refused; resets midnight PT ~11:00 TR). 2nd failed slot on 7 Dec (04:00), user notified"
+      "last_error": "2026-12-07T03:58+03:00 Windsor daily YouTube API quota still used up (get_data refused; resets midnight PT ~11:00 TR). 2nd failed slot on 7 Dec (04:00), user notified",
+      "md5": "a868f5de0d24bf5d9430093e5710bff2"
     },
     {
       "id": "s007",
@@ -165,7 +166,8 @@
       "title": "Space Quiz: Can You Get 4/4? 🚀",
       "palette": "ocean",
       "music": "tension",
-      "voice": "en-US-EmmaNeural"
+      "voice": "en-US-EmmaNeural",
+      "md5": "7158c0f2b74b6d2aeb9afe0dc3b7c3ab"
     },
     {
       "id": "s004",
@@ -176,7 +178,8 @@
       "title": "5 Facts That Sound Fake But Are 100% True 🤯 #shorts",
       "palette": "sunset",
       "music": "happy",
-      "voice": "en-US-AndrewNeural"
+      "voice": "en-US-AndrewNeural",
+      "md5": "89c69ba7d16b3699c2428a9cc0ababf1"
     },
     {
       "id": "s014",
@@ -199,7 +202,8 @@
       "title": "Stare at the Red Dot… This Black & White Photo Turns Color 👁️",
       "palette": "noir",
       "music": "mystery",
-      "voice": "en-GB-RyanNeural"
+      "voice": "en-GB-RyanNeural",
+      "md5": "caee27d0806010f8f0464071aba7d3d4"
     },
     {
       "id": "s013",
@@ -210,7 +214,8 @@
       "title": "The Wow! Signal: A 72-Second Message Nobody Can Explain 📡",
       "palette": "noir",
       "music": "mystery",
-      "voice": "en-GB-RyanNeural"
+      "voice": "en-GB-RyanNeural",
+      "md5": "911fb5cafe501b4a2de03129217e6705"
     },
     {
       "id": "s006",
@@ -221,7 +226,8 @@
       "title": "Find the Odd One Out in 5 Seconds 👀 Level 3 is Evil #shorts",
       "palette": "mint",
       "music": "chill",
-      "voice": "en-US-AvaNeural"
+      "voice": "en-US-AvaNeural",
+      "md5": "379da68b1fc3cd574838c33489b370df"
     },
     {
       "id": "s010",
@@ -232,7 +238,8 @@
       "title": "3 Riddles in 30 Seconds: Can You Solve Them All? 💡",
       "palette": "paper",
       "music": "chill",
-      "voice": "en-GB-SoniaNeural"
+      "voice": "en-GB-SoniaNeural",
+      "md5": "74f1c89ec185b4e9ad993509f4f906f2"
     },
     {
       "id": "s011",
@@ -243,7 +250,8 @@
       "title": "I Can Read Your Mind in 20 Seconds 🧠 (Try It)",
       "palette": "forest",
       "music": "mystery",
-      "voice": "en-US-AndrewNeural"
+      "voice": "en-US-AndrewNeural",
+      "md5": "9df98c3b7671d2566177480cf49c0c17"
     },
     {
       "id": "s015",

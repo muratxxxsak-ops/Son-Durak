@@ -9,6 +9,7 @@
 - **Bugünkü slotlar (sıra):** 13:00 s002 escape → 16:00 s007 quiz → 19:00 s004 facts → 22:00 s014 stroop → 01:00 s008 illusion → 04:00 s013 explain. Yarına kalan: s006 oddone, s010 riddle, s011 mindtrick, s015 count.
 - **Haftalık trend taraması (pazartesi):** PLAN.md sıradaki formatlara `spotdiff` ve `emoji` eklendi.
 - **Öğrenilenler:** Veri yok; ilk ölçüm kota açılınca.
+- **Kurgu güncellemesi (09:30, kullanıcı isteği):** s015 kurgusu bütün videoların şablonu yapıldı (PLAN.md §8). Açılışta bulmacanın kendisi ekranda: quiz ilk soruyu, oddone harf ızgarasını, riddle ilk bilmeceyi gösteriyor; escape'e "Pick your color NOW!" eklendi. Kuyruktaki s002, s007, s006, s010, s013 yeniden üretildi. s010 (35,5→32,6 sn) ve s013 (37,3→34,9 sn) 35 sn sınırına çekildi. 10 bekleyen videonun hepsi check_unique OK.
 - **Sorunlar:** Windsor YouTube API kotası her gece doluyor; dün 6 slottan sadece 2'si paylaşılabildi. Kuyruk 10 videoya çıktı. Kota sorunu sürerse günlük paylaşım sayısı fiilen ~2'de kalır.
 
 ## 2026-12-06 (sabah üretimi, 06:10)

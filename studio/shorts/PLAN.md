@@ -129,3 +129,14 @@ Kanal sadece oyun değil, **"lokmalık öğrenme"** kanalı. Her gün 6 video ş
 5. **İzle-tatmin:** fizik simülasyonları, göz yanılmaları
 
 **Doğruluk kuralı:** Öğren ve Merak videolarındaki her bilgi bilinen güvenilir bilgiye dayanır. Emin olunmayan tarih, sayı ya da isim kullanılmaz; gerekirse WebSearch ile doğrulanır. Kanca merak uyandırır ama yalan söylemez.
+
+## 8. Kurgu şablonu (kullanıcı kararı, 7 Aralık: "s015 kurgusunu örnek al")
+Bütün videolar s015 (`count`, "How Many Squares Do You See?") kurgusunu izler. Format ne olursa olsun:
+1. **0. saniye = meydan okumanın kendisi.** Üstte büyük soru ("HOW MANY SQUARES?"), ortada çözülecek şey (ızgara, ilk soru kartı, ilk bilmece, ilk harf ızgarası, yarış alanı), altta kısa bir ipucu ya da ters köşe cümle ("Hint: it's NOT nine", "Start looking NOW", "Pick your color NOW"). Sadece yazıdan oluşan açılış yok.
+2. **Turlar:** 3 tur, her tur kolaydan zora. Üstte ilerleme çubuğu ve tur etiketi.
+3. **Düşünme süresi:** 2,5–4 sn geri sayım halkası + tik-tak sesi. İzleyici cevabı kafasında verir.
+4. **Adım adım cevap:** Cevap tek seferde değil, parça parça açılır (vurgulanan şekil, sayaç, pop sesi). Son sayıda ding + crunch ve Snacky zıplar. Sayısal cevaplar elle yazılmaz, koddan hesaplanır.
+5. **Bonus soru ile bitiş:** Son ekranda cevabı verilmeyen bir bonus soru sorulur ("How many squares here? Comment your number!"). Bu yorum getirir. Son kare açılışa bağlanır (döngü).
+6. **Süre 30–35 sn**, konuşma hızı +8–14%. 35 sn'yi geçen video kuyruğa girmez.
+
+Uygulama: `quiz`, `oddone` ve `riddle` formatlarında açılış artık ilk soruyu/ızgarayı/bilmeceyi gösteriyor (`hook_preview`, varsayılan açık). `escape` formatına `hook_sub` eklendi. Kuyruktaki s002, s007, s006, s010 ve s013 bu kurguyla yeniden üretildi (7 Aralık).

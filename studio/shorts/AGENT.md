@@ -28,6 +28,7 @@ Bu dosyayı her gün otomatik çalışan oturum izler. Kanal: "Tales & Notes" (W
 - En iyi performans gösteren formatlar (`format_scores`) diğerlerinden önce seçilir, ama yukarıdaki kurallar yine geçerlidir.
 - İçerik kalitesi:
   - **İlk karede (0. saniye) kanca yazısı ekranda olmalı.** Boş ya da sıfırdan büyüyen açılış olmaz.
+  - **Kurgu şablonu (kullanıcı, 7 Aralık): s015 `count` videosu örnek kurgudur.** Her yeni video PLAN.md §8'deki 6 adımlı kurguya uyar: soru üstte + meydan okumanın kendisi ortada + ipucu/ters köşe cümlesi altta (0. saniyede), ilerleme çubuğu, geri sayım, adım adım açılan cevap (sayaç + pop sesi + crunch), sonda yorumlara bırakılan bonus soru.
   - Video 15–35 saniye arası olmalı. Quiz en fazla 4 soru, oddone en fazla 3 seviye.
   - Başlık 40–70 karakter olmalı, aranabilir anahtar kelime + merak içermeli. Açıklamada 2–4 alakalı hashtag olmalı.
   - PLAN.md §5'teki algoritma kurallarına uy.
