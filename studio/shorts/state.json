@@ -159,15 +159,16 @@
     },
     {
       "id": "s007",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "vTpMSA7gpu8",
+      "status": "published",
       "format": "quiz",
       "lang": "en",
       "title": "Space Quiz: Can You Get 4/4? 🚀",
       "palette": "ocean",
       "music": "tension",
       "voice": "en-US-EmmaNeural",
-      "md5": "7158c0f2b74b6d2aeb9afe0dc3b7c3ab"
+      "md5": "7158c0f2b74b6d2aeb9afe0dc3b7c3ab",
+      "published_at": "2026-12-07T16:00+03:00"
     },
     {
       "id": "s004",
