@@ -146,16 +146,16 @@
     },
     {
       "id": "s002",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "BMZvKTkWBZo",
+      "status": "published",
       "format": "escape",
       "lang": "en",
       "title": "Which Ball Escapes First? 🔴🔵🟢🟡 #shorts",
       "palette": "noir",
       "music": "none",
       "voice": null,
-      "last_error": "2026-12-07T03:58+03:00 Windsor daily YouTube API quota still used up (get_data refused; resets midnight PT ~11:00 TR). 2nd failed slot on 7 Dec (04:00), user notified",
-      "md5": "a868f5de0d24bf5d9430093e5710bff2"
+      "md5": "a868f5de0d24bf5d9430093e5710bff2",
+      "published_at": "2026-12-07T13:00+03:00"
     },
     {
       "id": "s007",
