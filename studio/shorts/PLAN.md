@@ -47,6 +47,7 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 | `oddone` | "Farklı olanı bul", zorlaşan seviyeler | 25–35 sn | EN |
 | `stroop` | Renk-kelime refleks testi (6 Aralık) | 30–35 sn | EN |
 | `count` | "Kaç kare var?" sayma bulmacası, cevap koddan hesaplanır (7 Aralık) | 30–35 sn | EN |
+| `lastball` | escape ailesi, yeni mekanik: tek dönen halka, genişleyen boşluk, düşen top elenir, "son kalan kazanır" (8 Aralık, kazanan formata yatırım) | 25–30 sn | EN |
 
 **Sıradaki formatlar (her gün en az 1 yeni format ya da büyük varyant eklenecek):**
 - `wyr`: "hangisini seçerdin" oylaması

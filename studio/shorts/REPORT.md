@@ -1,5 +1,16 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2026-12-08 (sabah üretimi)
+- **Dün paylaşılan (7 Aralık):** 13:00 s002 escape "Which Ball Escapes First? 🔴🔵🟢🟡" (BMZvKTkWBZo) · 16:00 s007 quiz "Space Quiz: Can You Get 4/4? 🚀" (vTpMSA7gpu8). 19:00 s004 Windsor günlük 1 yükleme limiti yüzünden atlandı.
+- **Veri (06:10, ömür boyu izlenme):** s002 escape **1.176** / 11 beğeni · s007 quiz 76 / 2 · s012 explain 4 · s009 chat 0. Yorum yok (yanıt verilecek yorum yok). Analytics (views, engaged_views, average_view_percentage) Windsor'da hâlâ boş; YouTube gecikmesi.
+- **En iyi:** s002 escape (kanal ortalamasının ~4 katı). **En kötü:** s009 chat (0). escape ve quiz henüz 24 saati doldurmadı, skorları ön ölçüm olarak `format_scores`'a yazıldı.
+- **Kuyruk:** 8 bekleyen (hedef 5), bu yüzden sadece günün yeni format videosu üretildi.
+- **Yeni format: `lastball`** (kazanan formata yatırım kuralı: escape'in farklı mekanikli varyantı). Tek dönen halka, boşluk zamanla genişliyor, boşluktan düşen top elenir, son kalan kazanır. Eleme sırası ve kazanan simülasyondan geliyor. Skor tablosunda elenen toplar sıralarıyla işaretleniyor, ilerleme çubuğu, "OUT!" patlaması, sonda bonus soru (rövanşta ilk kim düşer). `formats/lastball.py`.
+  - s016 · lastball · ocean/mountain(Grieg)/none · Sonia · 27,6 sn · "Last Ball Standing: Which Color Survives the Ring? 🎯 Pick Now" · check_unique OK.
+- **Karar, kuyruk sırası:** s016 ikinci sıraya alındı (bugün 19:00 s015 count → 9 Aralık s016 lastball → s008 illusion → s004 facts → s014 stroop → s006 oddone → s013 explain → s010 riddle → s011 mindtrick). Gerekçe: tek güçlü sinyal escape (izle + tahmin et + renk seç); varyantı 2 gün kuralı içinde yayına girer, art arda aynı format yok.
+- **Öğrenilenler:** "Renk seç + fizik yarışı" kancası açık ara kazanıyor (1.176 vs 76). "Dinle" formatları (explain, chat) neredeyse hiç dağıtım almadı; kuyrukta arkada kalmaya devam ediyorlar. Sonraki günlerde escape ailesine 1 varyant daha (ör. labirent/yerçekimi dönüşü) aday.
+- **Sorunlar:** Windsor retention verisi boş; günde 1 yükleme limiti sürüyor.
+
 ## 2026-12-07 (akşam · yönetim kararları)
 - **Kullanıcı kanalın bütün yönetimini Claude'a bıraktı.** Hedef: izlenme + abone.
 - **Veri (ilk ölçüm, ömür boyu):** s002 escape 1.150 izlenme / 11 beğeni (13:00) · s007 quiz 49 / 2 (16:00) · s012 explain 3 · s009 chat 0. Yorum yok. Analytics (retention, trafik kaynağı) henüz boş, YouTube 2–3 gün gecikmeli veriyor.
