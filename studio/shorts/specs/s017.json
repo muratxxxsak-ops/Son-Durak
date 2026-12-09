@@ -1,0 +1,95 @@
+{
+  "id": "s017",
+  "format": "plinko",
+  "lang": "en",
+  "voice": "en-US-EmmaNeural",
+  "rate": "+10%",
+  "palette": "lava",
+  "music": "none",
+  "seed": 1709,
+  "title": "Plinko Race: Which Color Scores the Most Points? 🔥 Pick Now",
+  "description": "Five balls, one peg board, three drops. Every bin is worth points and the highest total wins. Pick your color before the first drop and tell me how it finished!\n\n#plinko #satisfying #physicssimulation #marblerace",
+  "tags": [
+    "plinko",
+    "plinko race",
+    "physics simulation",
+    "satisfying",
+    "marble race",
+    "which color wins",
+    "ball drop",
+    "shorts"
+  ],
+  "category_id": "24",
+  "hook": "WHICH COLOR SCORES THE MOST?",
+  "hook_sub": "3 drops. Edges pay 50. Pick ONE!",
+  "hook_say": "Five balls, three drops, edges pay fifty. Which color scores the most? Pick one now!",
+  "balls": [
+    {
+      "name": "Blue",
+      "color": [
+        70,
+        150,
+        255
+      ]
+    },
+    {
+      "name": "Green",
+      "color": [
+        60,
+        220,
+        110
+      ]
+    },
+    {
+      "name": "Purple",
+      "color": [
+        170,
+        90,
+        255
+      ]
+    },
+    {
+      "name": "Cyan",
+      "color": [
+        40,
+        230,
+        240
+      ]
+    },
+    {
+      "name": "White",
+      "color": [
+        245,
+        245,
+        245
+      ]
+    }
+  ],
+  "bins": [
+    50,
+    20,
+    10,
+    5,
+    1,
+    5,
+    10,
+    20,
+    50
+  ],
+  "rounds": 3,
+  "ball_r": 22,
+  "gravity": 2000,
+  "restitution": 0.5,
+  "melody": "canon",
+  "transpose": 0,
+  "round_window": [
+    3.8,
+    5.0
+  ],
+  "want_comeback": true,
+  "round_label": "DROP {k}/{n}",
+  "win_text": "{name} WINS!",
+  "cta": "Did YOUR color win? How many points?",
+  "bonus": "Bonus: which color hits a 50 first in the rematch? Comment it!",
+  "outro": 4.2
+}

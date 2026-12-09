@@ -1,5 +1,17 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2026-12-09 (sabah üretimi)
+- **Dün paylaşılan (8 Aralık):** 19:00 s015 count "How Many Squares Do You See? 🔲 Counting Puzzle (It's NOT 9)" (lJOp4lHSNzg).
+- **Veri (06:10, ömür boyu izlenme):** s002 escape **1.240** / 10 beğeni · s007 quiz 76 / 2 · s012 explain 4 (analytics: 3 izlenme, 1 engaged, ort. izlenme %175, yani döngü çalışıyor) · s009 chat 0 · s015 count 0 (yayından ~11 saat sonra; Windsor verisi gecikmeli olabilir, skora katılmadı). Yorum yok, yanıt verilecek yorum yok.
+- **En iyi:** s002 escape (1.240). **En kötü:** s009 chat (0). s015 count'un ilk saatlerde 0 görünmesi izlenecek; yarın 24 saat dolunca skorlanır.
+- **Kuyruk:** 8 bekleyen (hedef 5–6), bu yüzden sadece günün yeni format videosu üretildi.
+- **Yeni format: `plinko`** (escape ailesinin ikinci farklı mekanikli varyantı, kazanan formata yatırım). Çivili tahta, 5 renkli top × 3 atış, 9 puanlı kutu (50/20/10/5/1/5/10/20/50), canlı puan tablosu ve lider çerçevesi, her çivide Pachelbel Canon notası, her düşüşte "+N" ve pop, sonda kazanan + crunch + bonus soru. Atış sonuçları ve kazanan simülasyondan; tohum seçimi "son atışta lider değişsin" (ters köşe) ve beraberlik olmasın şartıyla yapılıyor. `formats/plinko.py`.
+  - s017 · plinko · lava/canon/none · Emma · 21,2 sn · "Plinko Race: Which Color Scores the Most Points? 🔥 Pick Now" · Green 75 ile kazanıyor (Purple 65, Cyan 65, Blue 60, White 50) · check_unique OK.
+- **Karar, kuyruk sırası:** bugün 19:00 s016 lastball → s008 illusion → s017 plinko → s004 facts → s014 stroop → s006 oddone → s013 explain → s010 riddle → s011 mindtrick. Gerekçe: escape ailesinin iki varyantı (lastball, plinko) art arda gelmesin diye araya illusion kondu; ikisi de 3 gün içinde yayında.
+- **Motor düzeltmesi:** `music: none` olan videolarda ses dizisi uzunluğu 1 örnek farkla hata verebiliyordu; `engine.py`'de müzik yatağı ana ses uzunluğuna eşitleniyor.
+- **Öğrenilenler:** Tek güçlü sinyal hâlâ "renk seç + fizik yarışı". explain'in izlenme oranı yüksek (%175, döngü) ama dağıtım almıyor. Kısa (≈21 sn) fizik videosunun döngü etkisi plinko ile test edilecek.
+- **Sorunlar:** Windsor analytics (engaged_views, average_view_percentage) çoğu videoda hâlâ 0; günde 1 yükleme limiti sürüyor.
+
 ## 2026-12-08 (sabah üretimi)
 - **Dün paylaşılan (7 Aralık):** 13:00 s002 escape "Which Ball Escapes First? 🔴🔵🟢🟡" (BMZvKTkWBZo) · 16:00 s007 quiz "Space Quiz: Can You Get 4/4? 🚀" (vTpMSA7gpu8). 19:00 s004 Windsor günlük 1 yükleme limiti yüzünden atlandı.
 - **Veri (06:10, ömür boyu izlenme):** s002 escape **1.176** / 11 beğeni · s007 quiz 76 / 2 · s012 explain 4 · s009 chat 0. Yorum yok (yanıt verilecek yorum yok). Analytics (views, engaged_views, average_view_percentage) Windsor'da hâlâ boş; YouTube gecikmesi.

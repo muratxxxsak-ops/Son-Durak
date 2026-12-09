@@ -389,6 +389,7 @@ def render(spec_path, stills=None, out=None):
         y = SFX(name) * g; s = int(tt * SR)
         if 0 <= s < n: sfxm[s:s + len(y)] += y[:n - s]
     bed = music_bed(spec.get('music', 'pulse'), n / SR, spec.get('seed', 1)) * float(spec.get('music_gain', 1.0))
+    bed = np.pad(bed, (0, max(0, n - len(bed))))[:n]
     # duck under voice
     envv = np.abs(mixv); k = int(0.25 * SR)
     if k > 1:
