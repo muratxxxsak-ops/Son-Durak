@@ -43,7 +43,9 @@ Sonuç: **"izle + renk seç + sonucu bekle"** ve **"gözünü kandıran görsel"
 
 ## 5. Kuyruk ve sıra
 - Paylaşım görevi `pending` olan **ilk** kaydı yükler; bu yüzden üretim görevi kuyruğu her sabah şu sıraya dizer: Renk Yarışı → göz/dikkat → Renk Yarışı → … (aynı mekanik art arda gelmez).
-- Kuyrukta en az 3 Renk Yarışı bekler. Günlük yükleme hakkı 1 (Windsor). Kullanıcı ekstra elle yükleme yapmak isterse PUBLISH.md §12 paketiyle günde 1 ek video gönderilir (sadece kullanıcı isterse).
+- **Günde 2 video (kullanıcı kararı, 10 Aralık 23:29):** Windsor günde 1 yükleme yapar (19:00). Kullanıcı her gün 1 videoyu da kendisi elle yükler. Paylaşım görevi her gün 19:00 çalışmasında, otomatik yüklemeden sonra kuyruktaki bir sonraki uygun videoyu (farklı aile/mekanik) `manual_sent` yapar ve kullanıcıya PUBLISH.md §14 paketini gönderir. Kullanıcı onu ertesi gün öğleden sonra (ABD sabahı, ~16:00 TR) yükler.
+- Elle yüklenen videolar Windsor'un günlük hakkını kullanmaz; o gün kullanıcı yükleme yaptı diye otomatik yükleme atlanmaz.
+- Üretim görevi bu yüzden günde 2–3 video üretir; kuyrukta en az 6 bekleyen video, bunların en az 4'ü Renk Yarışı olur.
 
 ## 6. Haftalık kontrol (her pazartesi raporu)
 - Format aileleri: ortalama izlenme, beğeni/izlenme, yorum/izlenme, abone kazancı. En iyi mekanik bir sonraki haftanın ağırlığını alır.

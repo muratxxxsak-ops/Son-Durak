@@ -326,7 +326,7 @@
     {
       "id": "s017",
       "video_id": null,
-      "status": "pending",
+      "status": "manual_sent",
       "format": "plinko",
       "lang": "en",
       "title": "Plinko Race: Which Color Scores the Most Points? 🔥 Pick Now",
@@ -334,9 +334,9 @@
       "music": "none",
       "voice": "en-US-EmmaNeural",
       "md5": "28aaae1d593971b6d0fe5ad3ee2708db",
-      "manual_sent_at": "2026-12-10T21:01+03:00",
+      "manual_sent_at": "2026-12-10T23:35+03:00",
       "note": "Kullanıcıya elle yükleme için verildi (günün 2. videosu)",
-      "note_growth": "10 Ara: elle yüklenmedi, kazanan aile, ilk sıraya alındı"
+      "note_growth": "10 Ara 23:35: kullanıcı elle yükleyecek (günlük elle paket düzeni başladı)"
     },
     {
       "id": "s006",
