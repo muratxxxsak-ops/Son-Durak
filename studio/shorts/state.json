@@ -259,15 +259,16 @@
     },
     {
       "id": "s008",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "bzEU7rPaVxM",
+      "status": "published",
       "format": "illusion",
       "lang": "en",
       "title": "Stare at the Red Dot… This Black & White Photo Turns Color 👁️",
       "palette": "noir",
       "music": "mystery",
       "voice": "en-GB-RyanNeural",
-      "md5": "caee27d0806010f8f0464071aba7d3d4"
+      "md5": "caee27d0806010f8f0464071aba7d3d4",
+      "published_at": "2026-12-10T18:59+03:00"
     },
     {
       "id": "s017",
