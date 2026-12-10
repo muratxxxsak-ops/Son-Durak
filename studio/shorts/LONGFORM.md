@@ -26,6 +26,7 @@ Sonrası: verilere göre en iyi giden seri tipi tekrarlanır (ör. "Space Myster
 - **Açıklama:** 2 cümle özet, bölüm zaman damgaları (00:00 …), kaynaklar, 3 hashtag. Kategori 27 (Education).
 
 ## 4. Yükleme (pazar, PUBLISH.md §4)
+- **Kullanıcı kararı (10 Aralık):** İlk uzun video(lar)ı kullanıcı kendisi YouTube'a yükler. Video hazır olunca kullanıcıya PUBLISH.md §12'deki elle paylaşım paketi (indirme linki, kapak linki, başlık, açıklama + zaman damgaları + kaynaklar, etiketler, ayarlar, adımlar) gönderilir; kayıt `manual_sent` olur, takibi PUBLISH.md §13. Elle yüklemede Windsor'un 100 MB sınırı yoktur; yine de Vercel'de barındırılabilmesi için dosya makul boyutta tutulur.
 - `state.json → longform[]` kaydı: `{id, title, status: "ready"|"published"|"rejected", file, md5, duration_s, video_id, published_at, chapters}`.
 - Yükleme öncesi: aynı başlık kanalda var mı, md5 daha önce yüklendi mi kontrol et. Sonra `upload_video` (public, category 27, made_for_kids false). Başarılıysa `published` yap.
 - Pazar günü yüklenemezse pazartesi 19:00 slotu uzun videoyu dener (Shorts bir gün bekler).
