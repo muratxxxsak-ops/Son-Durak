@@ -8,6 +8,8 @@ Karar (7 Aralık, kanal yönetimi Claude'da): Shorts kanalı keşfettirir ama ab
 - Konu çatısı Shorts ile aynı: **merak / gizem / şaşırtıcı bilgi + izleyiciyi oyuna katma**. Shorts'tan uzun videoya köprü: her uzun videonun 1–2 bölümü ayrı Shorts'a da dönüşür ("Full story on our channel").
 
 ## 2. Seri sırası (her hafta bir sonraki, kullanılanlar `state.json → longform`)
+**10 Aralık güncellemesi (GROWTH.md §4, veri: top yarışları ve illüzyonlar kazanıyor):** Yeni sıra (1) **Color Ball Tournament · Season 1** (16 renk eleme ağacı, 12–15 dk, sonuçlar simülasyondan, görüntü tamamen kodla), (2) **30 Optical Illusions That Break Your Brain** (12–15 dk), (3) **Color Ball Tournament · Season 2** (20 dk). Aşağıdaki eski liste bunlardan sonra, verilere göre kullanılır.
+
 1. **10 Space Mysteries Scientists Still Can't Explain** (Wow! Signal, Tabby's Star, Oumuamua, Hubble tension, Fermi paradox, Great Attractor, fast radio bursts, dark matter; sadece belgelenmiş uzay olayları)
 2. **The Ultimate Brain Test: 40 Puzzles, Illusions & Riddles** (oyun formatlarının uzun hali; TV'de ailece oynanır, bölüm sonlarında puan tablosu)
 3. **Deep Ocean Mysteries** (belgelenmiş olaylar)

@@ -271,9 +271,62 @@
       "published_at": "2026-12-10T18:59+03:00"
     },
     {
+      "id": "s004",
+      "video_id": null,
+      "status": "parked",
+      "format": "facts",
+      "lang": "en",
+      "title": "5 Facts That Sound Fake But Are 100% True 🤯 #shorts",
+      "palette": "sunset",
+      "music": "happy",
+      "voice": "en-US-AndrewNeural",
+      "md5": "89c69ba7d16b3699c2428a9cc0ababf1",
+      "last_error": "2026-12-07T18:59+03:00 Windsor: daily YouTube upload limit for this team: 1 upload a day, 0 remain (resets midnight PT = 11:00 TR)",
+      "parked_reason": "GROWTH.md 10 Ara: düşük performanslı aile"
+    },
+    {
+      "id": "s013",
+      "video_id": null,
+      "status": "parked",
+      "format": "explain",
+      "lang": "en",
+      "title": "The Wow! Signal: A 72-Second Message Nobody Can Explain 📡",
+      "palette": "noir",
+      "music": "mystery",
+      "voice": "en-GB-RyanNeural",
+      "md5": "911fb5cafe501b4a2de03129217e6705",
+      "parked_reason": "GROWTH.md 10 Ara: düşük performanslı aile"
+    },
+    {
+      "id": "s010",
+      "video_id": null,
+      "status": "parked",
+      "format": "riddle",
+      "lang": "en",
+      "title": "3 Riddles in 30 Seconds: Can You Solve Them All? 💡",
+      "palette": "paper",
+      "music": "chill",
+      "voice": "en-GB-SoniaNeural",
+      "md5": "74f1c89ec185b4e9ad993509f4f906f2",
+      "parked_reason": "GROWTH.md 10 Ara: düşük performanslı aile"
+    },
+    {
+      "id": "s011",
+      "video_id": null,
+      "status": "parked",
+      "format": "mindtrick",
+      "lang": "en",
+      "title": "I Can Read Your Mind in 20 Seconds 🧠 (Try It)",
+      "palette": "forest",
+      "music": "mystery",
+      "voice": "en-US-AndrewNeural",
+      "md5": "9df98c3b7671d2566177480cf49c0c17",
+      "parked_reason": "GROWTH.md 10 Ara: düşük performanslı aile"
+    },
+    {
       "id": "s017",
       "video_id": null,
-      "status": "manual_sent",
+      "status": "pending",
       "format": "plinko",
       "lang": "en",
       "title": "Plinko Race: Which Color Scores the Most Points? 🔥 Pick Now",
@@ -282,32 +335,8 @@
       "voice": "en-US-EmmaNeural",
       "md5": "28aaae1d593971b6d0fe5ad3ee2708db",
       "manual_sent_at": "2026-12-10T21:01+03:00",
-      "note": "Kullanıcıya elle yükleme için verildi (günün 2. videosu)"
-    },
-    {
-      "id": "s004",
-      "video_id": null,
-      "status": "pending",
-      "format": "facts",
-      "lang": "en",
-      "title": "5 Facts That Sound Fake But Are 100% True 🤯 #shorts",
-      "palette": "sunset",
-      "music": "happy",
-      "voice": "en-US-AndrewNeural",
-      "md5": "89c69ba7d16b3699c2428a9cc0ababf1",
-      "last_error": "2026-12-07T18:59+03:00 Windsor: daily YouTube upload limit for this team: 1 upload a day, 0 remain (resets midnight PT = 11:00 TR)"
-    },
-    {
-      "id": "s014",
-      "video_id": null,
-      "status": "pending",
-      "format": "stroop",
-      "lang": "en",
-      "title": "Stroop Test: Say the COLOR, Not the Word 🎨 Level 3 Is Brutal",
-      "palette": "electric",
-      "music": "pulse",
-      "voice": "en-US-AvaNeural",
-      "md5": "ef4559628efd01536287500d64c3204f"
+      "note": "Kullanıcıya elle yükleme için verildi (günün 2. videosu)",
+      "note_growth": "10 Ara: elle yüklenmedi, kazanan aile, ilk sıraya alındı"
     },
     {
       "id": "s006",
@@ -322,40 +351,16 @@
       "md5": "379da68b1fc3cd574838c33489b370df"
     },
     {
-      "id": "s013",
+      "id": "s014",
       "video_id": null,
       "status": "pending",
-      "format": "explain",
+      "format": "stroop",
       "lang": "en",
-      "title": "The Wow! Signal: A 72-Second Message Nobody Can Explain 📡",
-      "palette": "noir",
-      "music": "mystery",
-      "voice": "en-GB-RyanNeural",
-      "md5": "911fb5cafe501b4a2de03129217e6705"
-    },
-    {
-      "id": "s010",
-      "video_id": null,
-      "status": "pending",
-      "format": "riddle",
-      "lang": "en",
-      "title": "3 Riddles in 30 Seconds: Can You Solve Them All? 💡",
-      "palette": "paper",
-      "music": "chill",
-      "voice": "en-GB-SoniaNeural",
-      "md5": "74f1c89ec185b4e9ad993509f4f906f2"
-    },
-    {
-      "id": "s011",
-      "video_id": null,
-      "status": "pending",
-      "format": "mindtrick",
-      "lang": "en",
-      "title": "I Can Read Your Mind in 20 Seconds 🧠 (Try It)",
-      "palette": "forest",
-      "music": "mystery",
-      "voice": "en-US-AndrewNeural",
-      "md5": "9df98c3b7671d2566177480cf49c0c17"
+      "title": "Stroop Test: Say the COLOR, Not the Word 🎨 Level 3 Is Brutal",
+      "palette": "electric",
+      "music": "pulse",
+      "voice": "en-US-AvaNeural",
+      "md5": "ef4559628efd01536287500d64c3204f"
     }
   ],
   "note": "5 Aralık: kanal sadece İngilizce (kullanıcı). Anlık paylaşım; üretim 06:07, paylaşım 13/16/19/22/01/04.",
@@ -375,5 +380,21 @@
   ],
   "note_2026_12_06": "06:40: Kullanıcı kimlik doğrulamasının açıldığını bildirdi ve kuyruk dışı kendi videosunu elle yükledi; kuyruk aynen kaldı. Windsor YouTube API kotası ~11:00 TR'de sıfırlanır, 13:00 slotu s009'u yükler.",
   "note_2026_12_07": "Kullanıcı kanal yönetimini tamamen Claude'a bıraktı (7 Aralık akşam). Windsor ekip limiti: günde 1 YouTube yüklemesi (sıfırlanma 00:00 PT = 11:00 TR). Yayın günde 1 Shorts'a indi (19:00 TR, 23:00 yedek). Kuyruk 'oyna/izle' formatlarına göre sıralandı: ilk veride escape 1.150 izlenme, quiz 49, explain 3, chat 0. Uzun video (haftalık, 8-15 dk) LONGFORM.md planında.",
-  "longform": []
+  "longform": [],
+  "race_no": 4,
+  "race_wins": {},
+  "growth": {
+    "goal": {
+      "subs": 1000,
+      "long_hours": 4000,
+      "shorts_views_90d": 10000000
+    },
+    "plan": "GROWTH.md",
+    "since": "2026-12-10",
+    "baseline": {
+      "subs": 1,
+      "views": 2565,
+      "videos": 7
+    }
+  }
 }
