@@ -18,6 +18,7 @@ Görev her gün **19:00** (ana slot, ABD doğu 11:00 / İngiltere 16:00) ve **23
     - Video indirme linki: `https://son-durak.vercel.app/media/shorts/sNNN.mp4` (uzun video ise `media/long/LNNN.mp4`, varsa kapak linki `LNNN_thumb.png`)
     - Başlık (İngilizce, spec'teki gibi), Açıklama (tam metin), Etiketler (virgülle), Kategori (adıyla: 27 = Eğitim, 24 = Eğlence, 22 = Kişiler ve Bloglar)
     - Ayarlar: "Çocuklar için yapılmadı", Herkese açık, hemen yayınla
+    - Videoyu telefona kaydetme (kullanıcı iPhone kullanıyor, linkten doğrudan indiremedi — 10 Aralık): "Linki Safari'de aç, video oynayınca alttaki Paylaş (⬆️) düğmesine dokun → 'Dosyalara Kaydet' ya da 'Videoyu Kaydet'. Olmazsa bu sohbette Claude'a 'videoyu gönder' yaz."
     - Kısa yükleme adımları: YouTube uygulaması → + → Video yükle → videoyu seç → başlık/açıklama/etiketleri yapıştır → Yayınla
     - Hatırlatma: "Aynı videoyu bir kez yükle; yarın sistem kanalda bunu görüp kendi kuyruğundan düşer."
    Sistem çalışamazsa (repo, Windsor bağlantısı vb.) ayrıca kısa Türkçe hata bildirimi gönder.
