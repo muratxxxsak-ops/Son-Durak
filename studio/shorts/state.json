@@ -403,8 +403,8 @@
     },
     {
       "id": "s018",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "1d4WP77aP6A",
+      "status": "published",
       "format": "marblerace",
       "lang": "en",
       "title": "Marble Race Down 6 Ramps: Which Color Crosses First? · Color Race #4",
@@ -412,19 +412,21 @@
       "music": "none",
       "voice": "en-US-AndrewNeural",
       "race_no": 4,
-      "md5": "18c81e0e3f78ae7a6d2adeb3a529c1be"
+      "md5": "18c81e0e3f78ae7a6d2adeb3a529c1be",
+      "published_at": "2026-12-11T19:01+03:00"
     },
     {
       "id": "s006",
       "video_id": null,
-      "status": "pending",
+      "status": "manual_sent",
       "format": "oddone",
       "lang": "en",
       "title": "Find the Odd One Out in 5 Seconds 👀 Level 3 is Evil #shorts",
       "palette": "mint",
       "music": "chill",
       "voice": "en-US-AvaNeural",
-      "md5": "379da68b1fc3cd574838c33489b370df"
+      "md5": "379da68b1fc3cd574838c33489b370df",
+      "manual_sent_at": "2026-12-11T19:03+03:00"
     },
     {
       "id": "s019",
@@ -485,7 +487,10 @@
   ],
   "language": "en",
   "playlists": {},
-  "replied": [],
+  "replied": [
+    "Ugw_f9ij7DXhVgjR1pB4AaABAg",
+    "Ugx62Xt9XKWccGme8JN4AaABAg"
+  ],
   "content_pillars": [
     "Oyna (quiz, bulmaca, bilmece, tahmin)",
     "Öğren (bilim, uzay, nasıl çalışır, tarih)",
