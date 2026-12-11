@@ -1,5 +1,23 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2026-12-11 (sabah üretimi)
+- **Dün paylaşılan (10 Aralık):** 18:59 s008 illusion "Stare at the Red Dot… This Black & White Photo Turns Color 👁️" (bzEU7rPaVxM, Windsor) · 23:40 s017 plinko "Plinko Race: Which Color Scores the Most Points? 🔥 Pick Now" (sP-ULgYK-Bc, kullanıcı elle).
+- **Not:** 10 Aralık sabah üretim raporu yok (o gün üretim yapılmamış görünüyor); kuyrukta sadece 2 bekleyen vardı.
+- **Veri (06:25, ömür boyu izlenme):** s002 escape **1.303** / 10 beğeni (engaged 482/1.244 = %39, ort. izlenme %67,9) · s008 illusion **1.298** / 12 beğeni / **4 yorum** (12 saatte!) · s016 lastball **1.209** / 5 · s017 plinko 167 (ilk ~10 saat) · s007 quiz 78 · s012 explain 6 (%90) · s009 chat 2 · s015 count 2.
+- **En iyi:** s008 illusion (12 saatte 1.298, kanalın ilk yorumları). **En kötü:** s015 count (2 izlenme, 60+ saat). Renk yarışları istikrarlı ~1.200–1.300 bandında.
+- **Yorumlar:** 2 yorum (s008, "Why did it work 😭", "Es"); ikisinin de zaten 1 yanıtı var, yeni yanıt gerekmedi.
+- **Hedefe ilerleme:** abone 1 / 1.000 · uzun video izlenme saati 0 / 4.000 · Shorts toplam izlenme ~4.065 / 10M (90 gün).
+- **Kuyruğa eklenen (4 yeni, kuyruk 6):** sıra = s018 marblerace → s006 oddone → s019 escape → s014 stroop → s020 lastball → s021 plinko (Renk Yarışı ↔ göz/dikkat dönüşümlü, 4/6 Renk Yarışı).
+  - s018 · **marblerace (YENİ FORMAT)** · forest/canon · Andrew · 25,9 sn · "Marble Race Down 6 Ramps: Which Color Crosses First? · Color Race #4" · White kazanıyor (4 lider değişimi) · check_unique OK.
+  - s019 · escape **sıfır yerçekimi** varyantı (6 top, 10 halka) · neon/twinkle · Brian · 28,1 sn · "Zero Gravity Ball Escape: Which Color Breaks Out? · Color Race #5" · Cyan · OK.
+  - s020 · lastball **8 top** varyantı · noir/ode · Ryan · 25,0 sn · "8 Balls, 1 Spinning Ring: Last One Inside Wins · Color Race #6" · Yellow · OK.
+  - s021 · plinko **jackpot** varyantı (orta kutu 100, yanları 5/2) · ocean/elise · Sonia · 22,3 sn · "Plinko Jackpot Race: 100 Points in the Middle · Color Race #7" · Pink 104 · açılışta "Season wins" tablosu (7. yarış) · OK.
+- **Yeni format: `marblerace`** — 6 zikzak rampa, rampa üstünde fırlatan küçük tümsekler, top-top çarpışmaları, bitiş bayrağı; üstte "LEADER: X" ve lider rengindeki ilerleme çubuğu, altta canlı sıralama (1st…6th). Tohum seçimi: kazanan 16–21 sn'de varsın ve en az 3 lider değişimi olsun. Varış sırası tamamen simülasyondan. `formats/marblerace.py`.
+- **Seri (GROWTH §3) motora eklendi:** `race_no` olan her spec'te 0. saniyeden "COLOR RACE #N" rozeti, son ~2,5 sn'de "TOMORROW: RACE #N+1 · Subscribe to see if your color wins" kartı, `leaderboard` verilirse açılışta sezon tablosu (`formats/common.py → race_overlay`). Açıklamaların ilk satırı "Comment your color BEFORE it starts! New race every day." `state.json → race_wins` dolduruldu (#1–3 geriye dönük: Green, White, Green).
+- **Motor düzeltmesi:** escape skor tablosu 5+ topta ekrandan taşıyordu; genişlik top sayısına göre ayarlanıyor. plinko'ya `want_jackpot` (en yüksek kutu en az bir kez vurulsun) eklendi.
+- **Öğrenilenler:** İllüzyon, renk yarışlarıyla aynı seviyede ve yorum getiren tek tür; GROWTH'taki %20 göz/dikkat payında illüzyona öncelik verilmeli (sonraki göz/dikkat üretimi yeni bir illüzyon türü olmalı). count düşük; oddone/stroop kuyrukta, sonuçları izlenecek. escape'te ort. izlenme %68, engaged %39: başlangıç güçlü.
+- **Sorunlar:** Windsor analytics (engaged_views, average_view_percentage) yeni videolarda hâlâ 0; günde 1 otomatik yükleme limiti sürüyor. Uzun video (izlenme saati kolu) henüz yok.
+
 ## 2026-12-09 (sabah üretimi)
 - **Dün paylaşılan (8 Aralık):** 19:00 s015 count "How Many Squares Do You See? 🔲 Counting Puzzle (It's NOT 9)" (lJOp4lHSNzg).
 - **Veri (06:10, ömür boyu izlenme):** s002 escape **1.240** / 10 beğeni · s007 quiz 76 / 2 · s012 explain 4 (analytics: 3 izlenme, 1 engaged, ort. izlenme %175, yani döngü çalışıyor) · s009 chat 0 · s015 count 0 (yayından ~11 saat sonra; Windsor verisi gecikmeli olabilir, skora katılmadı). Yorum yok, yanıt verilecek yorum yok.

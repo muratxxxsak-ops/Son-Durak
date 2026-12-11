@@ -3,7 +3,7 @@
 scoreboard; highest total wins. Every peg hit plays the next note of a public-domain melody, every
 landing pops with a floating "+N". All landings, totals and the winner come from the simulation.
 spec: hook, hook_sub, hook_say, balls[{name,color}], bins[values], rounds, gravity, ball_r, melody,
-      transpose, round_window [min,max] (settle time per drop), want_comeback, win_text, cta, bonus
+      transpose, round_window [min,max] (settle time per drop), want_comeback, want_jackpot (top bin hit at least once), win_text, cta, bonus
 """
 import math, random
 import numpy as np
@@ -108,6 +108,7 @@ def setup(ctx):
             top = sorted(tot)
             if top[-1] <= top[-2]: continue
             if strict and spec.get('want_comeback') and leaders[-2] == leaders[-1]: continue
+            if strict and spec.get('want_jackpot') and not any(vals[b] == max(vals) for (_, bins) in combo for b in bins): continue
             chosen = [c[0] for c in combo]; break
         if chosen: break
     chosen = chosen or [g[0] for g in good[:R]]

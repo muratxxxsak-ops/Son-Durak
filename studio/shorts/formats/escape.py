@@ -164,11 +164,11 @@ def draw(ctx, t):
     if spec.get('hook_sub') and t < ctx.end:
         d.text((W / 2, 440), spec['hook_sub'], font=font('archivo', 52), fill=pal['acc2'], anchor='mm', stroke_width=5, stroke_fill=(0, 0, 0))
     # scoreboard
-    nb = len(spec['balls']); sw = 200; x0 = W / 2 - sw * nb / 2
+    nb = len(spec['balls']); sw = min(200, (W - 60) / nb); x0 = W / 2 - sw * nb / 2
     for i, (p, score) in enumerate(fr['balls']):
         col = tuple(spec['balls'][i]['color']); x = x0 + sw * i + sw / 2
-        d.ellipse((x - 70, 1580, x - 26, 1624), fill=col, outline=(255, 255, 255), width=3)
-        d.text((x + 20, 1602), str(score), font=font('anton', 72), fill=pal['fg'], anchor='mm')
+        d.ellipse((x - sw * 0.35, 1580, x - sw * 0.35 + 44, 1624), fill=col, outline=(255, 255, 255), width=3)
+        d.text((x + sw * 0.18, 1602), str(score), font=font('anton', 72 if nb <= 4 else 60), fill=pal['fg'], anchor='mm')
     rings_left = sum(1 for a, _, _ in fr['rings'] if a)
     lbl = spec.get('rings_left_label', 'RINGS LEFT: {n}').format(n=rings_left)
     d.text((W / 2, 1700), lbl, font=font('archivo', 46), fill=pal['mut'], anchor='mm')

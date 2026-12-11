@@ -1,0 +1,94 @@
+{
+  "id": "s019",
+  "format": "escape",
+  "lang": "en",
+  "voice": "en-US-BrianNeural",
+  "rate": "+10%",
+  "palette": "neon",
+  "music": "none",
+  "seed": 1907,
+  "race_no": 5,
+  "title": "Zero Gravity Ball Escape: Which Color Breaks Out? · Color Race #5",
+  "description": "Comment your color BEFORE it starts! New race every day.\n\nNo gravity this time: six balls float and ricochet inside ten spinning rings. Each ring a ball slips through counts as a point. The winner comes straight from the simulation.\n\n#satisfying #physicssimulation #colorrace #ballescape",
+  "tags": [
+    "zero gravity",
+    "ball escape",
+    "color race",
+    "physics simulation",
+    "satisfying",
+    "bouncing balls",
+    "which color wins",
+    "shorts"
+  ],
+  "category_id": "24",
+  "hook": "ZERO GRAVITY: WHO BREAKS OUT?",
+  "hook_sub": "10 rings. No gravity. PICK NOW!",
+  "hook_say": "No gravity, ten rings, six balls. Which color breaks out? Pick yours now!",
+  "balls": [
+    {
+      "name": "Orange",
+      "color": [
+        255,
+        150,
+        30
+      ]
+    },
+    {
+      "name": "Cyan",
+      "color": [
+        40,
+        230,
+        240
+      ]
+    },
+    {
+      "name": "Lime",
+      "color": [
+        170,
+        255,
+        60
+      ]
+    },
+    {
+      "name": "Magenta",
+      "color": [
+        255,
+        0,
+        200
+      ]
+    },
+    {
+      "name": "White",
+      "color": [
+        245,
+        245,
+        245
+      ]
+    },
+    {
+      "name": "Yellow",
+      "color": [
+        255,
+        225,
+        40
+      ]
+    }
+  ],
+  "rings": 10,
+  "r0": 130,
+  "ring_step": 38,
+  "gap_deg": 34,
+  "gravity": 0,
+  "ball_r": 18,
+  "spin": 1.1,
+  "melody": "twinkle",
+  "transpose": 12,
+  "hue0": 0.8,
+  "end_window": [
+    19,
+    25
+  ],
+  "win_text": "{name} WINS!",
+  "cta": "Did your color break out first?",
+  "rings_left_label": "RINGS LEFT: {n}"
+}

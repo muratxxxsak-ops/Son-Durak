@@ -1,0 +1,97 @@
+{
+  "id": "s018",
+  "format": "marblerace",
+  "lang": "en",
+  "voice": "en-US-AndrewNeural",
+  "rate": "+10%",
+  "palette": "forest",
+  "music": "none",
+  "seed": 1811,
+  "race_no": 4,
+  "title": "Marble Race Down 6 Ramps: Which Color Crosses First? · Color Race #4",
+  "description": "Comment your color BEFORE it starts! New race every day.\n\nSix marbles, six zig-zag ramps, little bumps that launch them and one finish flag. Every result comes straight from the physics simulation. Tell me where your color finished!\n\n#marblerace #satisfying #physicssimulation #colorrace",
+  "tags": [
+    "marble race",
+    "color race",
+    "marble run",
+    "physics simulation",
+    "satisfying",
+    "which color wins",
+    "ball race",
+    "shorts"
+  ],
+  "category_id": "24",
+  "hook": "WHO CROSSES THE FINISH FIRST?",
+  "hook_sub": "PICK YOUR COLOR NOW!",
+  "hook_say": "Six marbles, six ramps, one finish line. Pick your color now!",
+  "balls": [
+    {
+      "name": "Red",
+      "color": [
+        255,
+        70,
+        70
+      ]
+    },
+    {
+      "name": "Blue",
+      "color": [
+        70,
+        150,
+        255
+      ]
+    },
+    {
+      "name": "White",
+      "color": [
+        245,
+        245,
+        245
+      ]
+    },
+    {
+      "name": "Pink",
+      "color": [
+        255,
+        105,
+        200
+      ]
+    },
+    {
+      "name": "Purple",
+      "color": [
+        170,
+        90,
+        255
+      ]
+    },
+    {
+      "name": "Yellow",
+      "color": [
+        255,
+        225,
+        40
+      ]
+    }
+  ],
+  "gravity": 1500,
+  "ball_r": 22,
+  "slope_px": 60,
+  "fric": 0.0006,
+  "bumps_per_ramp": 3,
+  "track_color": [
+    255,
+    190,
+    70
+  ],
+  "melody": "canon",
+  "transpose": -12,
+  "end_window": [
+    16,
+    21
+  ],
+  "min_lead_changes": 3,
+  "win_text": "{name} WINS!",
+  "cta": "Where did YOUR marble finish?",
+  "bonus": "Bonus: who finishes LAST in the rematch? Comment it!"
+}

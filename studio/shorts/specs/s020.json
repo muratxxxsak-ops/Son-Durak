@@ -1,0 +1,115 @@
+{
+  "id": "s020",
+  "format": "lastball",
+  "lang": "en",
+  "voice": "en-GB-RyanNeural",
+  "rate": "+10%",
+  "palette": "noir",
+  "music": "none",
+  "seed": 2003,
+  "race_no": 6,
+  "title": "8 Balls, 1 Spinning Ring: Last One Inside Wins · Color Race #6",
+  "description": "Comment your color BEFORE it starts! New race every day.\n\nEight balls, one spinning ring and a gap that keeps growing. Fall through and you're out. The last ball inside wins, and every elimination comes from the physics simulation.\n\n#lastballstanding #satisfying #physicssimulation #colorrace",
+  "tags": [
+    "last ball standing",
+    "elimination race",
+    "color race",
+    "physics simulation",
+    "satisfying",
+    "bouncing balls",
+    "which color wins",
+    "shorts"
+  ],
+  "category_id": "24",
+  "hook": "8 BALLS. 1 RING. WHO'S LAST INSIDE?",
+  "hook_sub": "Fall out = OUT. PICK YOUR COLOR!",
+  "hook_say": "Eight balls, one ring, one growing gap. Fall out and you're done. Pick your color!",
+  "balls": [
+    {
+      "name": "Red",
+      "color": [
+        255,
+        70,
+        70
+      ]
+    },
+    {
+      "name": "Orange",
+      "color": [
+        255,
+        150,
+        30
+      ]
+    },
+    {
+      "name": "Yellow",
+      "color": [
+        255,
+        225,
+        40
+      ]
+    },
+    {
+      "name": "Green",
+      "color": [
+        60,
+        220,
+        110
+      ]
+    },
+    {
+      "name": "Cyan",
+      "color": [
+        40,
+        230,
+        240
+      ]
+    },
+    {
+      "name": "Blue",
+      "color": [
+        70,
+        150,
+        255
+      ]
+    },
+    {
+      "name": "Purple",
+      "color": [
+        170,
+        90,
+        255
+      ]
+    },
+    {
+      "name": "Pink",
+      "color": [
+        255,
+        105,
+        200
+      ]
+    }
+  ],
+  "R": 410,
+  "ball_r": 24,
+  "gravity": 950,
+  "spin": 1.15,
+  "gap0_deg": 22,
+  "gap_grow": 1.3,
+  "ring_color": [
+    255,
+    0,
+    200
+  ],
+  "melody": "ode",
+  "transpose": 12,
+  "end_window": [
+    19,
+    27
+  ],
+  "first_out_min": 3.0,
+  "win_text": "{name} SURVIVES!",
+  "cta": "How far did YOUR color get?",
+  "bonus": "Bonus: which color is the FIRST one out next time? Comment it!",
+  "alive_label": "STILL INSIDE: {n}"
+}

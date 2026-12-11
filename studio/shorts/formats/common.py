@@ -69,3 +69,29 @@ def card(im, box, fill, radius=40, shadow=True):
 def handle(d, ctx, text=None, y=1810):
     text = text or ctx.spec.get('handle', '')
     if text: d.text((W / 2, y), text, font=font('inter_semi', 34), fill=ctx.pal['mut'], anchor='mm')
+
+def race_overlay(ctx, im, t):
+    """GROWTH.md §3 Color Race series: '#N' badge from frame 0, season leaderboard strip (every 7th race),
+    and the 'Tomorrow: Race #N+1 · Subscribe' card in the last ~2.4 s before the loop fade."""
+    spec = ctx.spec; n = spec.get('race_no')
+    if not n: return im
+    pal = ctx.pal; d = ImageDraw.Draw(im)
+    lab = f'COLOR RACE #{n}'; f = font('archivo', 34); tw = d.textlength(lab, font=f)
+    x0 = W - 60 - tw - 44; pill(d, (x0, 78, W - 60, 138), fill=(0, 0, 0)); d.text(((x0 + W - 60) / 2, 108), lab, font=f, fill=(255, 214, 10), anchor='mm')
+    lb = spec.get('leaderboard')
+    if lb and t < 2.6:
+        a = 1.0 if t < 2.2 else clamp01((2.6 - t) / 0.4)
+        ov = Image.new('RGBA', (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
+        od.rounded_rectangle((60, 1808, W - 60, 1888), radius=36, fill=(0, 0, 0, int(200 * a)))
+        txt = 'SEASON WINS:  ' + '  '.join(f"{e['name'].upper()} {e['wins']}" for e in lb)
+        od.text((W / 2, 1848), txt, font=font('archivo', 34 if len(txt) < 46 else 30), fill=(255, 255, 255, int(255 * a)), anchor='mm')
+        im = Image.alpha_composite(im.convert('RGBA'), ov).convert('RGB')
+    tot = ctx.total; lf = float(spec.get('loop_fade', 0.4)); s0 = tot - lf - 2.2
+    if t >= s0:
+        a = ease_back((t - s0) / 0.35)
+        sp = Image.new('RGBA', (960, 150), (0, 0, 0, 0)); sd = ImageDraw.Draw(sp)
+        sd.rounded_rectangle((0, 0, 959, 149), radius=36, fill=(255, 30, 60, 240))
+        sd.text((480, 48), f'TOMORROW: RACE #{n + 1}', font=font('anton', 58), fill=(255, 255, 255), anchor='mm')
+        sd.text((480, 112), 'Subscribe to see if your color wins', font=font('archivo', 34), fill=(255, 255, 255), anchor='mm')
+        scaled_paste(im, sp, W / 2, 1838, a, maxw=None)
+    return im

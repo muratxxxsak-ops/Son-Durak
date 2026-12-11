@@ -7,7 +7,7 @@
     "19:00",
     "23:00 (yedek)"
   ],
-  "next_id": 18,
+  "next_id": 22,
   "formats": [
     "quiz",
     "escape",
@@ -21,34 +21,64 @@
     "stroop",
     "count",
     "lastball",
-    "plinko"
+    "plinko",
+    "marblerace"
   ],
   "format_scores": {
-    "_note": "2026-12-09 06:10 TR. Skor = video_view_count (ömür boyu). Windsor analytics sadece s012'de dolu (views 3, engaged 1, avg %175). s015 count 24 saati doldurmadı, hesaba katılmadı.",
+    "_note": "2026-12-11 06:25 TR. Skor = video_view_count (ömür boyu). 24 saati dolmayanlar (s008 illusion, s017 plinko) ön ölçüm olarak işaretli, ortalamaya katılmadı. Analytics yalnızca s002, s007, s012'de dolu.",
     "escape": {
       "videos": 1,
-      "avg_views": 1240,
-      "likes": 10
+      "avg_views": 1303,
+      "likes": 10,
+      "engaged_ratio": 0.39,
+      "avg_view_pct": 67.87
+    },
+    "lastball": {
+      "videos": 1,
+      "avg_views": 1209,
+      "likes": 5
+    },
+    "illusion": {
+      "videos": 1,
+      "avg_views": null,
+      "prelim_views": 1298,
+      "likes": 12,
+      "comments": 4,
+      "note": "<24 saat"
+    },
+    "plinko": {
+      "videos": 1,
+      "avg_views": null,
+      "prelim_views": 167,
+      "likes": 0,
+      "note": "<24 saat, kullanıcı elle yükledi (20:40Z)"
     },
     "quiz": {
       "videos": 1,
-      "avg_views": 76,
-      "likes": 2
+      "avg_views": 78,
+      "likes": 2,
+      "engaged_ratio": 0.29,
+      "avg_view_pct": 62.35
     },
     "explain": {
       "videos": 1,
-      "avg_views": 4,
+      "avg_views": 6,
       "likes": 0,
-      "engaged_ratio": 0.33,
-      "avg_view_pct": 175.21
+      "engaged_ratio": 0.6,
+      "avg_view_pct": 90.07
+    },
+    "count": {
+      "videos": 1,
+      "avg_views": 2,
+      "likes": 0
     },
     "chat": {
       "videos": 1,
-      "avg_views": 0,
+      "avg_views": 2,
       "likes": 0
     }
   },
-  "last_new_format_date": "2026-12-09",
+  "last_new_format_date": "2026-12-11",
   "used": {
     "quiz_questions": [
       "Vücudun en büyük organı (deri)",
@@ -77,7 +107,8 @@
       "afterimage balloons"
     ],
     "escape": [
-      "4 top 9 halka elise"
+      "4 top 9 halka elise",
+      "zero gravity, 6 balls (orange/cyan/lime/magenta/white/yellow), 10 rings gap 34, neon, twinkle, sim seed 1916: Cyan wins @24.9s"
     ],
     "oddone": [
       "O/Q",
@@ -103,10 +134,15 @@
       "squares 2x2=5, rects 1x4=10, squares 3x3=14 (hook 'it's NOT nine'), outro bonus 4x4 squares=30 (answer for comments)"
     ],
     "lastball": [
-      "6 balls (red/orange/yellow/green/pink/white) 1 spinning ring widening gap, ocean, Grieg mountain king, sim seed 1691: out order Orange,Red,Green,Yellow,Pink; White survives @24.0s"
+      "6 balls (red/orange/yellow/green/pink/white) 1 spinning ring widening gap, ocean, Grieg mountain king, sim seed 1691: out order Orange,Red,Green,Yellow,Pink; White survives @24.0s",
+      "8 balls (red/orange/yellow/green/cyan/blue/purple/pink), magenta ring, noir, Ode to Joy, sim seed 2051: out Cyan,Pink,Purple,Red,Orange,Blue,Green; Yellow survives @21.4s"
     ],
     "plinko": [
-      "5 balls (blue/green/purple/cyan/white) 3 drops, 9 bins 50/20/10/5/1/5/10/20/50, lava, Pachelbel canon notes, seeds 17097/17098/17100: totals Green 75, Purple 65, Cyan 65, Blue 60, White 50; Green wins"
+      "5 balls (blue/green/purple/cyan/white) 3 drops, 9 bins 50/20/10/5/1/5/10/20/50, lava, Pachelbel canon notes, seeds 17097/17098/17100: totals Green 75, Purple 65, Cyan 65, Blue 60, White 50; Green wins",
+      "jackpot board 25/10/2/5/100/5/2/10/25, 5 balls (red/yellow/pink/lime/orange), ocean, Für Elise, seeds 21100-21102: Pink 104 (hit 100), Red 35, Yellow 29, Orange 25, Lime 17; Pink wins"
+    ],
+    "marblerace": [
+      "6 marbles (red/blue/white/pink/purple/yellow) 6 zigzag ramps + bumps, forest, canon plucks, sim seed 1819: finish White, Red, Blue, Purple, Yellow, Pink; 4 lead changes"
     ]
   },
   "uploads": [
@@ -159,10 +195,10 @@
       "published_at": "2026-12-06T13:01+03:00",
       "md5": "d5dc1b9429c325117b7cd8ea5ee8a257",
       "stats": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "comments": 0,
-        "measured_at": "2026-12-09T06:10+03:00"
+        "measured_at": "2026-12-11T06:25+03:00"
       }
     },
     {
@@ -178,13 +214,13 @@
       "published_at": "2026-12-06T16:00+03:00",
       "md5": "ec9ee385c8a5723e10d3f550d1146eb2",
       "stats": {
-        "views": 4,
+        "views": 6,
         "likes": 0,
         "comments": 0,
-        "measured_at": "2026-12-09T06:10+03:00",
-        "analytics_views": 3,
-        "engaged_views": 1,
-        "average_view_percentage": 175.21
+        "measured_at": "2026-12-11T06:25+03:00",
+        "analytics_views": 5,
+        "engaged_views": 3,
+        "average_view_percentage": 90.07
       }
     },
     {
@@ -200,10 +236,13 @@
       "md5": "a868f5de0d24bf5d9430093e5710bff2",
       "published_at": "2026-12-07T13:00+03:00",
       "stats": {
-        "views": 1240,
+        "views": 1303,
         "likes": 10,
         "comments": 0,
-        "measured_at": "2026-12-09T06:10+03:00"
+        "measured_at": "2026-12-11T06:25+03:00",
+        "analytics_views": 1244,
+        "engaged_views": 482,
+        "average_view_percentage": 67.87
       }
     },
     {
@@ -219,10 +258,13 @@
       "md5": "7158c0f2b74b6d2aeb9afe0dc3b7c3ab",
       "published_at": "2026-12-07T16:00+03:00",
       "stats": {
-        "views": 76,
+        "views": 78,
         "likes": 2,
         "comments": 0,
-        "measured_at": "2026-12-09T06:10+03:00"
+        "measured_at": "2026-12-11T06:25+03:00",
+        "analytics_views": 76,
+        "engaged_views": 22,
+        "average_view_percentage": 62.35
       }
     },
     {
@@ -238,10 +280,10 @@
       "md5": "fe989f30c6c694682925925de19df50f",
       "published_at": "2026-12-08T19:00+03:00",
       "stats": {
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "comments": 0,
-        "measured_at": "2026-12-09T06:10+03:00"
+        "measured_at": "2026-12-11T06:25+03:00"
       }
     },
     {
@@ -255,7 +297,13 @@
       "music": "none",
       "voice": "en-GB-SoniaNeural",
       "md5": "7c43173ab5d3c213583ac18f7d9c4735",
-      "published_at": "2026-12-09T19:00+03:00"
+      "published_at": "2026-12-09T19:00+03:00",
+      "stats": {
+        "views": 1209,
+        "likes": 5,
+        "comments": 0,
+        "measured_at": "2026-12-11T06:25+03:00"
+      }
     },
     {
       "id": "s008",
@@ -268,7 +316,13 @@
       "music": "mystery",
       "voice": "en-GB-RyanNeural",
       "md5": "caee27d0806010f8f0464071aba7d3d4",
-      "published_at": "2026-12-10T18:59+03:00"
+      "published_at": "2026-12-10T18:59+03:00",
+      "stats": {
+        "views": 1298,
+        "likes": 12,
+        "comments": 4,
+        "measured_at": "2026-12-11T06:25+03:00"
+      }
     },
     {
       "id": "s004",
@@ -339,7 +393,26 @@
       "note_growth": "10 Ara 23:35: kullanıcı elle yükleyecek (günlük elle paket düzeni başladı)",
       "published_at": "2026-12-10T20:39:58Z",
       "uploaded_by": "user_manual",
-      "note_fix": "10 Ara: etiketler eklendi, kategori 24 yapıldı"
+      "note_fix": "10 Ara: etiketler eklendi, kategori 24 yapıldı",
+      "stats": {
+        "views": 167,
+        "likes": 0,
+        "comments": 0,
+        "measured_at": "2026-12-11T06:25+03:00"
+      }
+    },
+    {
+      "id": "s018",
+      "video_id": null,
+      "status": "pending",
+      "format": "marblerace",
+      "lang": "en",
+      "title": "Marble Race Down 6 Ramps: Which Color Crosses First? · Color Race #4",
+      "palette": "forest",
+      "music": "none",
+      "voice": "en-US-AndrewNeural",
+      "race_no": 4,
+      "md5": "18c81e0e3f78ae7a6d2adeb3a529c1be"
     },
     {
       "id": "s006",
@@ -354,6 +427,19 @@
       "md5": "379da68b1fc3cd574838c33489b370df"
     },
     {
+      "id": "s019",
+      "video_id": null,
+      "status": "pending",
+      "format": "escape",
+      "lang": "en",
+      "title": "Zero Gravity Ball Escape: Which Color Breaks Out? · Color Race #5",
+      "palette": "neon",
+      "music": "none",
+      "voice": "en-US-BrianNeural",
+      "race_no": 5,
+      "md5": "87cd06c09788d43f197c5264645c5109"
+    },
+    {
       "id": "s014",
       "video_id": null,
       "status": "pending",
@@ -364,6 +450,32 @@
       "music": "pulse",
       "voice": "en-US-AvaNeural",
       "md5": "ef4559628efd01536287500d64c3204f"
+    },
+    {
+      "id": "s020",
+      "video_id": null,
+      "status": "pending",
+      "format": "lastball",
+      "lang": "en",
+      "title": "8 Balls, 1 Spinning Ring: Last One Inside Wins · Color Race #6",
+      "palette": "noir",
+      "music": "none",
+      "voice": "en-GB-RyanNeural",
+      "race_no": 6,
+      "md5": "accbdc1a69072c4cd4bd55095f335c5e"
+    },
+    {
+      "id": "s021",
+      "video_id": null,
+      "status": "pending",
+      "format": "plinko",
+      "lang": "en",
+      "title": "Plinko Jackpot Race: 100 Points in the Middle · Color Race #7",
+      "palette": "ocean",
+      "music": "none",
+      "voice": "en-GB-SoniaNeural",
+      "race_no": 7,
+      "md5": "11d99ba5888a4c2d7203ab9dedbf83b5"
     }
   ],
   "note": "5 Aralık: kanal sadece İngilizce (kullanıcı). Anlık paylaşım; üretim 06:07, paylaşım 13/16/19/22/01/04.",
@@ -384,8 +496,24 @@
   "note_2026_12_06": "06:40: Kullanıcı kimlik doğrulamasının açıldığını bildirdi ve kuyruk dışı kendi videosunu elle yükledi; kuyruk aynen kaldı. Windsor YouTube API kotası ~11:00 TR'de sıfırlanır, 13:00 slotu s009'u yükler.",
   "note_2026_12_07": "Kullanıcı kanal yönetimini tamamen Claude'a bıraktı (7 Aralık akşam). Windsor ekip limiti: günde 1 YouTube yüklemesi (sıfırlanma 00:00 PT = 11:00 TR). Yayın günde 1 Shorts'a indi (19:00 TR, 23:00 yedek). Kuyruk 'oyna/izle' formatlarına göre sıralandı: ilk veride escape 1.150 izlenme, quiz 49, explain 3, chat 0. Uzun video (haftalık, 8-15 dk) LONGFORM.md planında.",
   "longform": [],
-  "race_no": 4,
-  "race_wins": {},
+  "race_no": 8,
+  "race_wins": {
+    "Green": 2,
+    "White": 2,
+    "Cyan": 1,
+    "Yellow": 1,
+    "Pink": 1,
+    "_log": {
+      "1 s002": "Green",
+      "2 s016": "White",
+      "3 s017": "Green",
+      "4 s018": "White",
+      "5 s019": "Cyan",
+      "6 s020": "Yellow",
+      "7 s021": "Pink"
+    },
+    "_note": "#1-3 numarasız yayınlandı (race_no=4'ten geriye sayıldı). Kazananlar simülasyondan; #4-7 henüz yayında değil, sayaç üretim sırasına göre."
+  },
   "growth": {
     "goal": {
       "subs": 1000,
@@ -398,6 +526,14 @@
       "subs": 1,
       "views": 2565,
       "videos": 7
+    },
+    "progress_2026_12_11": {
+      "subs": 1,
+      "subs_goal": 1000,
+      "long_hours": 0,
+      "long_goal": 4000,
+      "shorts_views_total": 4065,
+      "shorts_goal_90d": 10000000
     }
   }
 }

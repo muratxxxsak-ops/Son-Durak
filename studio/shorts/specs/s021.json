@@ -1,0 +1,115 @@
+{
+  "id": "s021",
+  "format": "plinko",
+  "lang": "en",
+  "voice": "en-GB-SoniaNeural",
+  "rate": "+10%",
+  "palette": "ocean",
+  "music": "none",
+  "seed": 2109,
+  "race_no": 7,
+  "title": "Plinko Jackpot Race: 100 Points in the Middle · Color Race #7",
+  "description": "Comment your color BEFORE it starts! New race every day.\n\nThe jackpot moved: the middle bin now pays 100, but the bins next to it pay almost nothing. Five balls, three drops, highest total wins. Every landing comes from the simulation.\n\n#plinko #satisfying #colorrace #physicssimulation",
+  "tags": [
+    "plinko",
+    "plinko jackpot",
+    "color race",
+    "physics simulation",
+    "satisfying",
+    "ball drop",
+    "which color wins",
+    "shorts"
+  ],
+  "category_id": "24",
+  "hook": "WHO HITS THE 100 JACKPOT?",
+  "hook_sub": "Middle pays 100. PICK YOUR COLOR!",
+  "hook_say": "The middle pays one hundred, the rest pays almost nothing. Pick your color now!",
+  "balls": [
+    {
+      "name": "Red",
+      "color": [
+        255,
+        70,
+        70
+      ]
+    },
+    {
+      "name": "Yellow",
+      "color": [
+        255,
+        225,
+        40
+      ]
+    },
+    {
+      "name": "Pink",
+      "color": [
+        255,
+        105,
+        200
+      ]
+    },
+    {
+      "name": "Lime",
+      "color": [
+        170,
+        255,
+        60
+      ]
+    },
+    {
+      "name": "Orange",
+      "color": [
+        255,
+        150,
+        30
+      ]
+    }
+  ],
+  "bins": [
+    25,
+    10,
+    2,
+    5,
+    100,
+    5,
+    2,
+    10,
+    25
+  ],
+  "rounds": 3,
+  "ball_r": 22,
+  "gravity": 2000,
+  "restitution": 0.5,
+  "melody": "elise",
+  "transpose": 0,
+  "round_window": [
+    3.8,
+    5.0
+  ],
+  "want_comeback": true,
+  "round_label": "DROP {k}/{n}",
+  "win_text": "{name} WINS!",
+  "cta": "Did YOUR color hit the jackpot?",
+  "bonus": "Bonus: how many 100s in the rematch? Comment your guess!",
+  "outro": 4.2,
+  "want_jackpot": true,
+  "leaderboard": [
+    {
+      "name": "Green",
+      "wins": 2
+    },
+    {
+      "name": "White",
+      "wins": 2
+    },
+    {
+      "name": "Cyan",
+      "wins": 1
+    },
+    {
+      "name": "Yellow",
+      "wins": 1
+    }
+  ]
+}
