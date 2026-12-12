@@ -153,6 +153,9 @@
     ],
     "sumo": [
       "6 balls (red/orange/yellow/green/cyan/white) shrinking ring R430->, electric, ode, seed 2331: White wins @19.7s (out: Green, Orange, Red, Cyan, Yellow)"
+    ],
+    "longform": [
+      "L001 Color Ball Tournament S1: 16 renk, gruplar sumo (2 çıkar), QF ring escape, SF stay inside, 3.lük sumo, final bo3; seed 1201; Brown şampiyon, Green 2., Yellow 3."
     ]
   },
   "uploads": [
@@ -546,7 +549,77 @@
   ],
   "note_2026_12_06": "06:40: Kullanıcı kimlik doğrulamasının açıldığını bildirdi ve kuyruk dışı kendi videosunu elle yükledi; kuyruk aynen kaldı. Windsor YouTube API kotası ~11:00 TR'de sıfırlanır, 13:00 slotu s009'u yükler.",
   "note_2026_12_07": "Kullanıcı kanal yönetimini tamamen Claude'a bıraktı (7 Aralık akşam). Windsor ekip limiti: günde 1 YouTube yüklemesi (sıfırlanma 00:00 PT = 11:00 TR). Yayın günde 1 Shorts'a indi (19:00 TR, 23:00 yedek). Kuyruk 'oyna/izle' formatlarına göre sıralandı: ilk veride escape 1.150 izlenme, quiz 49, explain 3, chat 0. Uzun video (haftalık, 8-15 dk) LONGFORM.md planında.",
-  "longform": [],
+  "longform": [
+    {
+      "id": "L001",
+      "title": "Color Ball Tournament · Season 1: 16 Colors, Only 1 Champion 🏆",
+      "status": "ready",
+      "upload": "manual (LONGFORM §4, kullanıcı kararı 10 Aralık)",
+      "file": "media/long/L001.mp4",
+      "thumb": "media/long/L001_thumb.png",
+      "md5": "6de6fb43df0ebb476ee20c491ca4e0e6",
+      "duration_s": 631.7,
+      "video_id": null,
+      "published_at": null,
+      "chapters": [
+        "00:00 Pick your color",
+        "00:18 The Draw",
+        "00:41 Group A",
+        "01:22 Group B",
+        "02:04 Group C",
+        "02:43 Group D",
+        "03:27 Quarterfinals",
+        "03:43 Quarterfinal 1",
+        "04:24 Quarterfinal 2",
+        "05:15 Quarterfinal 3",
+        "06:00 Quarterfinal 4",
+        "06:45 Semifinals",
+        "06:58 Semifinal 1",
+        "07:37 Semifinal 2",
+        "08:14 3rd Place",
+        "08:46 The Final",
+        "08:57 Final · Round 1",
+        "09:39 Final · Round 2",
+        "10:18 The champion"
+      ],
+      "results": {
+        "champion": "Brown",
+        "runner_up": "Green",
+        "third": "Yellow",
+        "semifinalists": [
+          "Purple",
+          "Yellow"
+        ],
+        "groups": {
+          "A": [
+            "Purple",
+            "Gray",
+            "Green",
+            "Orange"
+          ],
+          "B": [
+            "Lime",
+            "White",
+            "Magenta",
+            "Pink"
+          ],
+          "C": [
+            "Brown",
+            "Red",
+            "Blue",
+            "Mint"
+          ],
+          "D": [
+            "Black",
+            "Teal",
+            "Yellow",
+            "Cyan"
+          ]
+        }
+      },
+      "produced_at": "2026-12-12"
+    }
+  ],
   "race_no": 9,
   "race_wins": {
     "Green": 2,

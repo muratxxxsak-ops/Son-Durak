@@ -1,5 +1,19 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2026-12-12 (cumartesi sabah üretimi)
+- **Dün paylaşılan (11 Aralık):** 19:01 s018 marblerace "Marble Race Down 6 Ramps: Which Color Crosses First? · Color Race #4" (1d4WP77aP6A, Windsor). s006 oddone "Find the Odd One Out in 5 Seconds 👀 Level 3 is Evil" kullanıcıya elle paylaşım paketiyle gönderildi (`manual_sent`, kanalda henüz görünmüyor).
+- **Veri (06:15, ömür boyu izlenme):** s008 illusion **1.389** / 15 beğeni / **7 yorum** · s002 escape 1.311 / 11 (engaged %39, ort. izlenme %67) · s016 lastball 1.216 / 6 (engaged %40, ort. izlenme %64) · s018 marblerace **1.211** / 2 (ilk ~12 saatte) · s017 plinko 166 · s007 quiz 82 · s012 explain 9 · s009 chat 4 · s015 count 4.
+- **En iyi:** s008 illusion (en çok izlenme, beğeni ve yorum). **En kötü:** s009 chat ve s015 count (4). Marblerace 12 saatte renk yarışı bandına (~1.200) oturdu.
+- **Yorumlar:** Sadece 2 üst düzey yorum var (s008), ikisi de daha önce yanıtlanmış; yeni yanıt gerekmedi. Yorum sayısındaki artış (7) izleyicilerin mevcut başlıklara yanıtlarından.
+- **Hedefe ilerleme:** abone **1** / 1.000 · uzun video izlenme saati 0 / 4.000 · Shorts toplam izlenme ~5.392 / 10M (90 gün).
+- **Kuyruğa eklenen (2 yeni, kuyruk 6):** sıra = s019 escape (#5) → **s022 illusion** → s020 lastball (#6) → s014 stroop → s021 plinko (#7) → **s023 sumo (#8)**. 4/6 Renk Yarışı, göz/dikkat araya serpildi; ardışık aynı format yok. Hepsi check_unique OK.
+  - s022 · illusion **yeni tür: hareket ardıl etkisi (şelale illüzyonu)** · dönen logaritmik spirale 11 sn bak → durgun dağ resmi akıyormuş gibi görünür · sunset/mountains/chill · Emma · 34,3 sn · "Stare at This Spinning Spiral… Then Watch the Mountains Move 🌀".
+  - s023 · **sumo (YENİ FORMAT)** · electric/ode · Ava · 23,3 sn · "Sumo Ball Battle: Last Color on the Shrinking Ring Wins · Color Race #8" · White kazanıyor (düşüş sırası Green, Orange, Red, Cyan, Yellow).
+- **Yeni format: `sumo`** — kuşbakışı yüzen yuvarlak platform yavaşça küçülür, toplar rastgele zamanlarda rakiplerine hücum edip çarpışır, kenardan düşen elenir ("X FELL OFF!"), son kalan kazanır. Tohum seçimi: bitiş 16–22 sn, ilk düşüş ≥3,5 sn, düşüşler arası ≥1,1 sn. `formats/sumo.py`. Ayrıca `illusion` formatına `mode: "motion"` eklendi.
+- **Uzun video (cumartesi, LONGFORM/GROWTH §4): L001 "Color Ball Tournament · Season 1: 16 Colors, Only 1 Champion 🏆" hazır** (`media/long/L001.mp4`, 10:32, 1280×720, 42 MB, kapak `L001_thumb.png`, `status: ready`, elle yükleme). Yapı: kura → 4 grup sumo (son 2 çıkar) → çeyrek final "Ring Escape" (ilk kaçan geçer) → yarı final "Stay Inside" (ilk düşen elenir) → 3.lük maçı → final (3 turdan 2). Sonuçlar ve anlatım simülasyondan: **Brown şampiyon**, Green 2., Yellow 3. Bölüm zaman damgaları açıklamada. Motor: `long_tournament.py`. Hedef 12–15 dk idi; pilot 10,5 dk'da kaldı (maçlar 20–40 sn, uzatmak tekrar hissi verirdi). s020, s021, s023 açıklamalarına "Full tournament on our channel 🏆" eklendi.
+- **Öğrenilenler:** Renk yarışları istikrarlı ~1.200 izlenme alıyor ama **abone dönüşümü sıfır** (5.000+ izlenmede abone hâlâ 1). Seri rozeti/"Tomorrow: Race #N+1" kartı ilk kez s018'de yayında; etkisi 2–3 gün içinde izlenecek. İllüzyon hem izlenme hem yorumda lider: göz/dikkat payında illüzyon öncelikli kalmalı. Elle yüklenen plinko (23:40) dağıtım almadı; elle yüklemelerin saati önemli.
+- **Sorunlar:** Windsor analytics (engaged_views, ort. izlenme) yeni videolarda hâlâ 0. GitHub repo adresi `Son-Durak.git` olarak taşınmış (push çalışıyor).
+
 ## 2026-12-11 (sabah üretimi)
 - **Dün paylaşılan (10 Aralık):** 18:59 s008 illusion "Stare at the Red Dot… This Black & White Photo Turns Color 👁️" (bzEU7rPaVxM, Windsor) · 23:40 s017 plinko "Plinko Race: Which Color Scores the Most Points? 🔥 Pick Now" (sP-ULgYK-Bc, kullanıcı elle).
 - **Not:** 10 Aralık sabah üretim raporu yok (o gün üretim yapılmamış görünüyor); kuyrukta sadece 2 bekleyen vardı.
