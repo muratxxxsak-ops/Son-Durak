@@ -442,8 +442,8 @@
     },
     {
       "id": "s006",
-      "video_id": null,
-      "status": "manual_sent",
+      "video_id": "y0DcYaNzKAE",
+      "status": "published",
       "format": "oddone",
       "lang": "en",
       "title": "Find the Odd One Out in 5 Seconds 👀 Level 3 is Evil #shorts",
@@ -451,12 +451,14 @@
       "music": "chill",
       "voice": "en-US-AvaNeural",
       "md5": "379da68b1fc3cd574838c33489b370df",
-      "manual_sent_at": "2026-12-11T19:03+03:00"
+      "manual_sent_at": "2026-12-11T19:03+03:00",
+      "published_at": "2026-12-12T07:42+03:00",
+      "via": "manual"
     },
     {
       "id": "s019",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "Ztyu2HynR4s",
+      "status": "published",
       "format": "escape",
       "lang": "en",
       "title": "Zero Gravity Ball Escape: Which Color Breaks Out? · Color Race #5",
@@ -464,19 +466,22 @@
       "music": "none",
       "voice": "en-US-BrianNeural",
       "race_no": 5,
-      "md5": "ce8b5fc913ba6c8bca3535525d3c57c0"
+      "md5": "ce8b5fc913ba6c8bca3535525d3c57c0",
+      "published_at": "2026-12-12T19:03+03:00",
+      "via": "windsor"
     },
     {
       "id": "s022",
       "video_id": null,
-      "status": "pending",
+      "status": "manual_sent",
       "format": "illusion",
       "lang": "en",
       "title": "Stare at This Spinning Spiral… Then Watch the Mountains Move 🌀",
       "palette": "sunset",
       "music": "chill",
       "voice": "en-US-EmmaNeural",
-      "md5": "4004a44b2d615e49883516f8f3772e67"
+      "md5": "4004a44b2d615e49883516f8f3772e67",
+      "manual_sent_at": "2026-12-12T19:05+03:00"
     },
     {
       "id": "s020",
@@ -539,7 +544,14 @@
   "playlists": {},
   "replied": [
     "Ugw_f9ij7DXhVgjR1pB4AaABAg",
-    "Ugx62Xt9XKWccGme8JN4AaABAg"
+    "Ugx62Xt9XKWccGme8JN4AaABAg",
+    "UgyhtsDy1d_DXN5xyCd4AaABAg",
+    "Ugw_0b1xgBxO9pcK0p94AaABAg",
+    "UgzSeWFvwYAnoOvg33Z4AaABAg",
+    "UgyrUizIyrPilc3r0Td4AaABAg",
+    "UgxuCRyoLIx-tLyr__t4AaABAg",
+    "UgyM9uKZWKV2uLzorr14AaABAg",
+    "Ugz0iPK3DHHVv0E4-ml4AaABAg"
   ],
   "content_pillars": [
     "Oyna (quiz, bulmaca, bilmece, tahmin)",
@@ -623,14 +635,14 @@
     {
       "id": "L002",
       "title": "Ball World Cup: 32 Colors, Only 1 Champion 🏆 Pick Your Color",
-      "status": "manual_sent",
+      "status": "published",
       "upload": "manual (kullanıcı 12 Aralık: \"şimdi normal video paylaşalım, 20-30 dk\")",
       "file": "media/long/L002.mp4",
       "thumb": "media/long/L002_thumb.png",
       "md5": "fae10ac3384c2a4b3f917158bf930ad3",
       "duration_s": 1375.4,
-      "video_id": null,
-      "published_at": null,
+      "video_id": "9wqCsi9UuSU",
+      "published_at": "2026-12-12T11:45+03:00",
       "manual_sent_at": "2026-12-12",
       "chapters": [
         "00:00 Pick your color",
