@@ -372,8 +372,8 @@ def render(spec_path, stills=None, out=None):
     ctx.events = list(fmt.sfx(ctx)) if hasattr(fmt, 'sfx') else []
     ctx.reveals = [tt for (tt, name, g) in ctx.events if name in ('ding', 'reveal')]
     ctx.events += [(tt + 0.02, 'crunch', 0.8) for tt in ctx.reveals]
-    from formats.common import race_overlay
-    frame = lambda tt: brand_overlay(ctx, fmt, race_overlay(ctx, fmt.draw(ctx, tt), tt), tt)
+    from formats.common import race_overlay, sub_nudge
+    frame = lambda tt: brand_overlay(ctx, fmt, sub_nudge(ctx, race_overlay(ctx, fmt.draw(ctx, tt), tt), tt), tt)
     sid = spec['id']
     if stills:
         os.makedirs('/tmp/cs', exist_ok=True)

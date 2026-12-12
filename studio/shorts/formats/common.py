@@ -95,3 +95,31 @@ def race_overlay(ctx, im, t):
         sd.text((480, 112), 'Subscribe to see if your color wins', font=font('archivo', 34), fill=(255, 255, 255), anchor='mm')
         scaled_paste(im, sp, W / 2, 1838, a, maxw=None)
     return im
+
+def bell(d, cx, cy, s, fill=(255, 255, 255)):
+    """Simple drawn bell icon (no emoji font needed)."""
+    d.pieslice((cx - s, cy - s, cx + s, cy + s * 1.1), 180, 360, fill=fill)
+    d.rectangle((cx - s, cy, cx + s, cy + s * 0.55), fill=fill)
+    d.polygon([(cx - s * 1.25, cy + s * 0.75), (cx + s * 1.25, cy + s * 0.75), (cx + s, cy + s * 0.45), (cx - s, cy + s * 0.45)], fill=fill)
+    d.ellipse((cx - s * 0.28, cy + s * 0.75, cx + s * 0.28, cy + s * 1.2), fill=fill)
+
+def sub_card(text, sub, w=640, h=130, scale=1.0):
+    sp = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(sp)
+    d.rounded_rectangle((0, 0, w - 1, h - 1), radius=h // 2, fill=(230, 25, 45, 245), outline=(255, 255, 255), width=4)
+    bell(d, h * 0.55, h * 0.42, h * 0.2)
+    d.text((h * 1.0, h * 0.36), text, font=font('anton', int(h * 0.42)), fill=(255, 255, 255), anchor='lm')
+    d.text((h * 1.0, h * 0.74), sub, font=font('archivo', int(h * 0.2)), fill=(255, 235, 235), anchor='lm')
+    return sp
+
+def sub_nudge(ctx, im, t):
+    """Mid-video subscribe card (12 Dec: user asked to invite viewers to subscribe in every video).
+    Pops in at spec 'sub_at' (default 45% of the video) for 2.4 s. spec 'sub' = false disables it."""
+    spec = ctx.spec
+    if spec.get('sub') is False: return im
+    t0 = float(spec.get('sub_at', ctx.total * 0.45)); dt = t - t0
+    if not (0 <= dt < 2.4): return im
+    a = ease_back(dt / 0.35) if dt < 2.0 else clamp01((2.4 - dt) / 0.4)
+    pulse = 1 + 0.06 * math.sin(dt * 10) * (1 if 0.5 < dt < 1.6 else 0)
+    sp = sub_card('SUBSCRIBE', spec.get('sub_text', 'New video every day'))
+    scaled_paste(im, sp, W / 2, float(spec.get('sub_y', 1505)), a * pulse, maxw=None)
+    return im

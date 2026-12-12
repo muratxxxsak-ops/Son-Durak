@@ -9,7 +9,7 @@
   "seed": 2109,
   "race_no": 7,
   "title": "Plinko Jackpot Race: 100 Points in the Middle · Color Race #7",
-  "description": "Comment your color BEFORE it starts! New race every day.\n\nThe jackpot moved: the middle bin now pays 100, but the bins next to it pay almost nothing. Five balls, three drops, highest total wins. Every landing comes from the simulation.\n\nFull tournament on our channel 🏆\n\n#plinko #satisfying #colorrace #physicssimulation",
+  "description": "Comment your color BEFORE it starts! New race every day.\nSubscribe so you never miss a race 🔔\n\nThe jackpot moved: the middle bin now pays 100, but the bins next to it pay almost nothing. Five balls, three drops, highest total wins. Every landing comes from the simulation.\n\nFull tournament on our channel 🏆\n\n#plinko #satisfying #colorrace #physicssimulation",
   "tags": [
     "plinko",
     "plinko jackpot",
@@ -111,5 +111,7 @@
       "name": "Yellow",
       "wins": 1
     }
-  ]
+  ],
+  "sub_text": "New color race every day",
+  "sub_y": 1835
 }

@@ -420,6 +420,11 @@ def render_seg(args):
                           '-c:a', 'aac', '-b:a', '128k', '-ar', '44100', '-t', f'{nf / FPS:.3f}', mp4], stdin=subprocess.PIPE)
     for f_ in range(nf):
         im = frame(s, f_ / FPS, B)
+        tt = f_ / FPS
+        if s['type'] in ('title', 'bracket', 'pairs', 'groups') and 2.0 <= tt < 7.0:   # subscribe invite (12 Dec, user request)
+            from formats.common import sub_card
+            k = ease_back((tt - 2.0) / 0.35) if tt < 6.6 else clamp01((7.0 - tt) / 0.4)
+            scaled_paste(im, sub_card('SUBSCRIBE', 'New ball races every week', 400, 80), W - 225, 60, k, maxw=None)
         a = clamp01(min(f_ / 6, (nf - 1 - f_) / 6))
         if a < 1: im = Image.blend(Image.new('RGB', (W, H)), im, a)
         p.stdin.write(im.tobytes())

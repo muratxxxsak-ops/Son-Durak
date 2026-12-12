@@ -464,7 +464,7 @@
       "music": "none",
       "voice": "en-US-BrianNeural",
       "race_no": 5,
-      "md5": "87cd06c09788d43f197c5264645c5109"
+      "md5": "ce8b5fc913ba6c8bca3535525d3c57c0"
     },
     {
       "id": "s022",
@@ -476,7 +476,7 @@
       "palette": "sunset",
       "music": "chill",
       "voice": "en-US-EmmaNeural",
-      "md5": "9082a359d275202b5d9acb34018a1762"
+      "md5": "4004a44b2d615e49883516f8f3772e67"
     },
     {
       "id": "s020",
@@ -489,7 +489,7 @@
       "music": "none",
       "voice": "en-GB-RyanNeural",
       "race_no": 6,
-      "md5": "accbdc1a69072c4cd4bd55095f335c5e"
+      "md5": "d617c642488c846677c51c40ee58bc5a"
     },
     {
       "id": "s014",
@@ -501,7 +501,7 @@
       "palette": "electric",
       "music": "pulse",
       "voice": "en-US-AvaNeural",
-      "md5": "ef4559628efd01536287500d64c3204f"
+      "md5": "04c956a1dd8d4cfbc8e478079811c8a0"
     },
     {
       "id": "s021",
@@ -514,7 +514,7 @@
       "music": "none",
       "voice": "en-GB-SoniaNeural",
       "race_no": 7,
-      "md5": "11d99ba5888a4c2d7203ab9dedbf83b5"
+      "md5": "e9333810b5d7c2f71b529fdcfc3c44c8"
     },
     {
       "id": "s023",
@@ -526,7 +526,7 @@
       "palette": "electric",
       "music": "none",
       "voice": "en-US-AvaNeural",
-      "md5": "77885487e4bfcd0df2304aad7e2ea1aa",
+      "md5": "79b838415bb5de7d78b048656cb0f88c",
       "race_no": 8
     }
   ],
@@ -558,7 +558,7 @@
       "upload": "manual (LONGFORM §4, kullanıcı kararı 10 Aralık)",
       "file": "media/long/L001.mp4",
       "thumb": "media/long/L001_thumb.png",
-      "md5": "6de6fb43df0ebb476ee20c491ca4e0e6",
+      "md5": "22be62b907d15a0e574ce74f14cd557a",
       "duration_s": 631.7,
       "video_id": null,
       "published_at": null,
@@ -627,7 +627,7 @@
       "upload": "manual (kullanıcı 12 Aralık: \"şimdi normal video paylaşalım, 20-30 dk\")",
       "file": "media/long/L002.mp4",
       "thumb": "media/long/L002_thumb.png",
-      "md5": "87bae6231eaee627a94f1af36ddeccbf",
+      "md5": "fae10ac3384c2a4b3f917158bf930ad3",
       "duration_s": 1375.4,
       "video_id": null,
       "published_at": null,
@@ -777,6 +777,10 @@
       "long_goal": 4000,
       "shorts_views_total": 5392,
       "shorts_goal_90d": 10000000
+    },
+    "progress_2026_12_12_ogle": {
+      "subs": 7,
+      "note": "kullanıcı bildirdi"
     }
   }
 }

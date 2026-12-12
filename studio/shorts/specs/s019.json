@@ -9,7 +9,7 @@
   "seed": 1907,
   "race_no": 5,
   "title": "Zero Gravity Ball Escape: Which Color Breaks Out? · Color Race #5",
-  "description": "Comment your color BEFORE it starts! New race every day.\n\nNo gravity this time: six balls float and ricochet inside ten spinning rings. Each ring a ball slips through counts as a point. The winner comes straight from the simulation.\n\n#satisfying #physicssimulation #colorrace #ballescape",
+  "description": "Comment your color BEFORE it starts! New race every day.\nSubscribe so you never miss a race 🔔\n\nNo gravity this time: six balls float and ricochet inside ten spinning rings. Each ring a ball slips through counts as a point. The winner comes straight from the simulation.\n\n#satisfying #physicssimulation #colorrace #ballescape",
   "tags": [
     "zero gravity",
     "ball escape",
@@ -90,5 +90,6 @@
   ],
   "win_text": "{name} WINS!",
   "cta": "Did your color break out first?",
-  "rings_left_label": "RINGS LEFT: {n}"
+  "rings_left_label": "RINGS LEFT: {n}",
+  "sub_text": "New color race every day"
 }

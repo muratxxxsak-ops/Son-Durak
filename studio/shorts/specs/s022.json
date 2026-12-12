@@ -11,8 +11,19 @@
   "seed": 22,
   "scene": "mountains",
   "stare": 11,
-  "arms": 6, "spin": 2.2, "twist": 9.0,
-  "spiral_c1": [255, 214, 10], "spiral_c2": [25, 15, 40],
+  "arms": 6,
+  "spin": 2.2,
+  "twist": 9.0,
+  "spiral_c1": [
+    255,
+    214,
+    10
+  ],
+  "spiral_c2": [
+    25,
+    15,
+    40
+  ],
   "title": "Stare at This Spinning Spiral… Then Watch the Mountains Move 🌀",
   "intro_text": "STARE AT THE DOT IN THE CENTER",
   "intro_say": "Stare at the red dot in the middle of the spiral. Don't look away.",
@@ -23,7 +34,17 @@
   "reveal_say": "This picture is completely still. The spiral tired out the motion cells in your brain, so a still image seems to flow. It's called the waterfall illusion.",
   "outro_text": "DID THE MOUNTAINS MOVE FOR YOU?",
   "outro_say": "Did it work on you? Tell me in the comments, and follow for a new illusion every week.",
-  "description": "Stare at the spinning spiral, then look at a still photo of mountains. Does it start to move? This is the motion aftereffect, also called the waterfall illusion.\n\nFollow for a new illusion every week.\n\n#opticalillusion #illusion #braintricks #waterfallillusion",
-  "tags": ["optical illusion", "motion aftereffect", "waterfall illusion", "spinning spiral illusion", "brain trick", "eye test", "mind blown"],
-  "category_id": "27"
+  "description": "Stare at the spinning spiral, then look at a still photo of mountains. Does it start to move? This is the motion aftereffect, also called the waterfall illusion.\nSubscribe for a new illusion every week 🔔\n\nFollow for a new illusion every week.\n\n#opticalillusion #illusion #braintricks #waterfallillusion",
+  "tags": [
+    "optical illusion",
+    "motion aftereffect",
+    "waterfall illusion",
+    "spinning spiral illusion",
+    "brain trick",
+    "eye test",
+    "mind blown"
+  ],
+  "category_id": "27",
+  "sub_text": "New illusion every week",
+  "sub_at": 29.0
 }

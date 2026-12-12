@@ -28,6 +28,11 @@ Sonuç: **"izle + renk seç + sonucu bekle"** ve **"gözünü kandıran görsel"
 - Çeşitlilik kuralı aynen geçerli (kullanıcı kuralı): aynı video asla iki kez, aynı mekanik art arda iki gün yok, her videoda farklı seed/palet/arena/müzik. Renk Yarışları günlük olsa da **mekanik ve arena her gün değişir**.
 
 ## 3. Seri ve abone dönüşümü (her Renk Yarışı videosunda)
+- **ABONE DAVETİ HER VİDEODA (kullanıcı, 12 Aralık: "insanları abone olmaya davet etmek lazım"; o gün 7 abone):**
+  - Shorts: motor her videoya ortada (varsayılan %45, `sub_at`/`sub_y` ile ayarlanır) 2,4 sn'lik kırmızı "SUBSCRIBE" kartı koyar (`formats/common.py → sub_nudge`). `sub_text` formata göre: "New color race every day" / "New illusion every week" / "New brain test every day". Kart oyunun önemli yerini (cevap, skor, kazanan) kapatmamalı; stills ile kontrol et. İllüzyonda bakma süresinde değil, açıklamadan sonra.
+  - Açıklamanın 2. satırı: "Subscribe so you never miss a race 🔔" (formata uygun sürümü).
+  - Uzun videolar: her ara ekranda (kura, tur geçişleri) 5 sn'lik "SUBSCRIBE" kartı (`long_tournament.py → render_seg`), açıklamada "🔔 Subscribe for new ball races every week.", sonda abone çağrısı.
+  - Yorum yanıtlarında uygun yerde "Subscribe so you can see if your color wins tomorrow!" gibi davet.
 - **Numaralı seri:** "Color Race #N" (state.json → `race_no`, her yarışta +1). Başlık şablonu: `<merak kancası> · Color Race #N 🔴🔵🟢🟡` (40–70 karakter). Örn: "Only ONE Ball Escapes the Spinning Maze · Color Race #12".
 - **0. saniye:** "PICK YOUR COLOR 👇" + renk sırası büyük yazıyla. Açıklamanın ilk satırı: "Comment your color BEFORE it starts! New race every day."
 - **Son 2 saniye (döngüden hemen önce):** kazananın büyük gösterimi + "Tomorrow: Race #N+1 · Subscribe to see if your color wins" + Snacky. Döngü bozulmaz (son 0,4 sn ilk kareye geçer).

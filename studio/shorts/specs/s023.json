@@ -9,7 +9,7 @@
   "seed": 2301,
   "race_no": 8,
   "title": "Sumo Ball Battle: Last Color on the Shrinking Ring Wins · Color Race #8",
-  "description": "Comment your color BEFORE it starts! New race every day.\n\nSix balls, one floating ring that keeps shrinking. They charge and bump each other off the edge, and the last one standing wins. Every push and every fall comes from the physics simulation.\n\nFull tournament on our channel 🏆\n\n#colorrace #satisfying #physicssimulation #sumo",
+  "description": "Comment your color BEFORE it starts! New race every day.\nSubscribe so you never miss a race 🔔\n\nSix balls, one floating ring that keeps shrinking. They charge and bump each other off the edge, and the last one standing wins. Every push and every fall comes from the physics simulation.\n\nFull tournament on our channel 🏆\n\n#colorrace #satisfying #physicssimulation #sumo",
   "tags": [
     "sumo ball",
     "color race",
@@ -102,5 +102,6 @@
     48,
     30,
     120
-  ]
+  ],
+  "sub_text": "New color race every day"
 }
