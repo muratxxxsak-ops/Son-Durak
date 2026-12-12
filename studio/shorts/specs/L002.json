@@ -1,0 +1,297 @@
+{
+  "id": "L002",
+  "title": "Ball World Cup: 32 Colors, Only 1 Champion 🏆 Pick Your Color",
+  "voice": "en-GB-RyanNeural",
+  "rate": "+0%",
+  "seed": 1312,
+  "balls": [
+    {
+      "name": "Red",
+      "color": [
+        235,
+        45,
+        45
+      ]
+    },
+    {
+      "name": "Crimson",
+      "color": [
+        160,
+        10,
+        40
+      ]
+    },
+    {
+      "name": "Orange",
+      "color": [
+        255,
+        140,
+        20
+      ]
+    },
+    {
+      "name": "Coral",
+      "color": [
+        255,
+        110,
+        90
+      ]
+    },
+    {
+      "name": "Peach",
+      "color": [
+        255,
+        200,
+        160
+      ]
+    },
+    {
+      "name": "Gold",
+      "color": [
+        212,
+        170,
+        40
+      ]
+    },
+    {
+      "name": "Yellow",
+      "color": [
+        255,
+        228,
+        40
+      ]
+    },
+    {
+      "name": "Lemon",
+      "color": [
+        245,
+        250,
+        140
+      ]
+    },
+    {
+      "name": "Lime",
+      "color": [
+        170,
+        240,
+        50
+      ]
+    },
+    {
+      "name": "Green",
+      "color": [
+        30,
+        170,
+        70
+      ]
+    },
+    {
+      "name": "Forest",
+      "color": [
+        20,
+        90,
+        40
+      ]
+    },
+    {
+      "name": "Olive",
+      "color": [
+        120,
+        130,
+        30
+      ]
+    },
+    {
+      "name": "Mint",
+      "color": [
+        150,
+        255,
+        210
+      ]
+    },
+    {
+      "name": "Teal",
+      "color": [
+        0,
+        150,
+        140
+      ]
+    },
+    {
+      "name": "Turquoise",
+      "color": [
+        60,
+        225,
+        200
+      ]
+    },
+    {
+      "name": "Cyan",
+      "color": [
+        40,
+        220,
+        255
+      ]
+    },
+    {
+      "name": "Sky",
+      "color": [
+        130,
+        200,
+        255
+      ]
+    },
+    {
+      "name": "Blue",
+      "color": [
+        40,
+        90,
+        255
+      ]
+    },
+    {
+      "name": "Navy",
+      "color": [
+        20,
+        30,
+        120
+      ]
+    },
+    {
+      "name": "Indigo",
+      "color": [
+        80,
+        50,
+        200
+      ]
+    },
+    {
+      "name": "Purple",
+      "color": [
+        150,
+        50,
+        210
+      ]
+    },
+    {
+      "name": "Violet",
+      "color": [
+        200,
+        120,
+        255
+      ]
+    },
+    {
+      "name": "Lavender",
+      "color": [
+        210,
+        190,
+        250
+      ]
+    },
+    {
+      "name": "Magenta",
+      "color": [
+        225,
+        25,
+        150
+      ]
+    },
+    {
+      "name": "Pink",
+      "color": [
+        255,
+        130,
+        195
+      ]
+    },
+    {
+      "name": "Rose",
+      "color": [
+        240,
+        60,
+        110
+      ]
+    },
+    {
+      "name": "Brown",
+      "color": [
+        140,
+        80,
+        35
+      ]
+    },
+    {
+      "name": "Tan",
+      "color": [
+        210,
+        170,
+        120
+      ]
+    },
+    {
+      "name": "White",
+      "color": [
+        245,
+        245,
+        245
+      ]
+    },
+    {
+      "name": "Silver",
+      "color": [
+        190,
+        195,
+        205
+      ]
+    },
+    {
+      "name": "Gray",
+      "color": [
+        120,
+        120,
+        130
+      ]
+    },
+    {
+      "name": "Black",
+      "color": [
+        22,
+        22,
+        26
+      ]
+    }
+  ],
+  "intro_say": "Thirty-two colors. Eight groups. One champion. Welcome to the Ball World Cup. Pick your color right now and write it in the comments before the first match starts. Every push, every escape and every fall you will see comes straight from the physics simulation. Nothing is decided in advance.",
+  "draw_say": "Here is the draw. Eight groups of four. In every group, the balls fight on a shrinking sumo ring. Two fall off, two go through to the round of sixteen. Find your color and watch its group closely.",
+  "group_lines": [
+    "The ring keeps shrinking. The last two balls on the ring go through.",
+    "Same rules. Two fall, two survive.",
+    "Watch the edge. It gets closer every second.",
+    "Halfway through the groups. Who survives here?",
+    "Group E, and the ring is ready.",
+    "Four more balls, two more places.",
+    "Only two groups left after this one.",
+    "The last group. Two final places in the round of sixteen."
+  ],
+  "mid_cta": "Is your color still alive? Tell me in the comments.",
+  "groups_done_say": "The group stage is over. Sixteen colors are going home, and sixteen are still alive. Is yours one of them?",
+  "r16_say": "The round of sixteen is a new game: ring escape. Two balls inside a spinning ring with a small gap, and the first ball out goes through. The matches:",
+  "qf_say": "Eight colors left. In the quarterfinals the rules flip. No gravity, the gap keeps growing, and the first ball that slips out is eliminated. The matches:",
+  "sf_say": "The semifinals are best of three, and every round is a different game. {A} against {B}, and {C} against {D}.",
+  "final_say": "The final! {A} against {B}. Best of five rounds, rotating through all three games. The first to three round wins lifts the trophy.",
+  "champ_say": "{C} is the champion of the Ball World Cup! {R} fought all the way to the final, and {T} takes the bronze. Did your color win? Tell me in the comments, and subscribe, because the next tournament is coming with new arenas and a rematch for every color.",
+  "description": "32 colors, 8 groups, 1 champion: the Ball World Cup on Neuron Snack. Pick your color and comment it before the first match, because every push, escape and fall comes straight from the physics simulation.\n\n00:00 Pick your color\n00:22 The Draw\n00:38 Group A\n01:19 Group B\n02:00 Group C\n02:43 Group D\n03:28 Group E\n04:08 Group F\n04:51 Group G\n05:30 Group H\n06:11 Group Stage: Results\n06:21 Round of 16\n06:48 Round of 16 1\n07:28 Round of 16 2\n08:13 Round of 16 3\n09:01 Round of 16 4\n09:47 Round of 16 5\n10:26 Round of 16 6\n11:03 Round of 16 7\n11:39 Round of 16 8\n12:21 Quarterfinal\n12:42 Quarterfinal 1\n13:24 Quarterfinal 2\n13:57 Quarterfinal 3\n14:36 Quarterfinal 4\n15:10 Semifinals\n15:19 Semifinal 1, Round 1\n16:01 Semifinal 1, Round 2\n16:54 Semifinal 2, Round 1\n17:39 Semifinal 2, Round 2\n18:22 3rd Place\n18:54 The Final\n19:07 The Final, Round 1\n19:53 The Final, Round 2\n20:32 The Final, Round 3\n21:13 The Final, Round 4\n22:00 The Final, Round 5\n22:38 The champion\n\nWhich color did you pick? Comment below, and subscribe for the next tournament.\n\n#marblerace #colorrace #satisfying",
+  "tags": [
+    "ball world cup",
+    "color ball tournament",
+    "marble race",
+    "color race",
+    "32 colors",
+    "physics simulation",
+    "satisfying",
+    "which color wins"
+  ],
+  "category_id": "24",
+  "made_for_kids": false
+}

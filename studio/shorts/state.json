@@ -155,7 +155,8 @@
       "6 balls (red/orange/yellow/green/cyan/white) shrinking ring R430->, electric, ode, seed 2331: White wins @19.7s (out: Green, Orange, Red, Cyan, Yellow)"
     ],
     "longform": [
-      "L001 Color Ball Tournament S1: 16 renk, gruplar sumo (2 çıkar), QF ring escape, SF stay inside, 3.lük sumo, final bo3; seed 1201; Brown şampiyon, Green 2., Yellow 3."
+      "L001 Color Ball Tournament S1: 16 renk, gruplar sumo (2 çıkar), QF ring escape, SF stay inside, 3.lük sumo, final bo3; seed 1201; Brown şampiyon, Green 2., Yellow 3.",
+      "L002 Ball World Cup: 32 renk, 8 grup sumo, son16 ring escape, QF stay inside, SF bo3, 3.lük sumo, final bo5 (2-2 sonra 5. tur); seed 1312; Tan şampiyon, Lavender 2., Coral 3."
     ]
   },
   "uploads": [
@@ -614,6 +615,115 @@
             "Teal",
             "Yellow",
             "Cyan"
+          ]
+        }
+      },
+      "produced_at": "2026-12-12"
+    },
+    {
+      "id": "L002",
+      "title": "Ball World Cup: 32 Colors, Only 1 Champion 🏆 Pick Your Color",
+      "status": "manual_sent",
+      "upload": "manual (kullanıcı 12 Aralık: \"şimdi normal video paylaşalım, 20-30 dk\")",
+      "file": "media/long/L002.mp4",
+      "thumb": "media/long/L002_thumb.png",
+      "md5": "87bae6231eaee627a94f1af36ddeccbf",
+      "duration_s": 1375.4,
+      "video_id": null,
+      "published_at": null,
+      "manual_sent_at": "2026-12-12",
+      "chapters": [
+        "00:00 Pick your color",
+        "00:22 The Draw",
+        "00:38 Group A",
+        "01:19 Group B",
+        "02:00 Group C",
+        "02:43 Group D",
+        "03:28 Group E",
+        "04:08 Group F",
+        "04:51 Group G",
+        "05:30 Group H",
+        "06:11 Group Stage: Results",
+        "06:21 Round of 16",
+        "06:48 Round of 16 1",
+        "07:28 Round of 16 2",
+        "08:13 Round of 16 3",
+        "09:01 Round of 16 4",
+        "09:47 Round of 16 5",
+        "10:26 Round of 16 6",
+        "11:03 Round of 16 7",
+        "11:39 Round of 16 8",
+        "12:21 Quarterfinal",
+        "12:42 Quarterfinal 1",
+        "13:24 Quarterfinal 2",
+        "13:57 Quarterfinal 3",
+        "14:36 Quarterfinal 4",
+        "15:10 Semifinals",
+        "15:19 Semifinal 1, Round 1",
+        "16:01 Semifinal 1, Round 2",
+        "16:54 Semifinal 2, Round 1",
+        "17:39 Semifinal 2, Round 2",
+        "18:22 3rd Place",
+        "18:54 The Final",
+        "19:07 The Final, Round 1",
+        "19:53 The Final, Round 2",
+        "20:32 The Final, Round 3",
+        "21:13 The Final, Round 4",
+        "22:00 The Final, Round 5",
+        "22:38 The champion"
+      ],
+      "results": {
+        "champion": "Tan",
+        "runner_up": "Lavender",
+        "third": "Coral",
+        "groups": {
+          "A": [
+            "Crimson",
+            "Peach",
+            "Mint",
+            "Navy"
+          ],
+          "B": [
+            "Coral",
+            "Silver",
+            "Green",
+            "Turquoise"
+          ],
+          "C": [
+            "Teal",
+            "Lime",
+            "Violet",
+            "Indigo"
+          ],
+          "D": [
+            "Olive",
+            "Lavender",
+            "Yellow",
+            "Black"
+          ],
+          "E": [
+            "Orange",
+            "White",
+            "Forest",
+            "Cyan"
+          ],
+          "F": [
+            "Red",
+            "Gold",
+            "Tan",
+            "Brown"
+          ],
+          "G": [
+            "Pink",
+            "Purple",
+            "Magenta",
+            "Gray"
+          ],
+          "H": [
+            "Sky",
+            "Lemon",
+            "Rose",
+            "Blue"
           ]
         }
       },
