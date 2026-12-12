@@ -1,4 +1,5 @@
-"""Negative afterimage illusion: stare at the dot on an inverted picture, then a grayscale picture looks coloured.
+"""mode "motion" (12 Dec): motion aftereffect / waterfall illusion — stare at a rotating spiral, then a still picture seems to move.
+Default mode: negative afterimage illusion: stare at the dot on an inverted picture, then a grayscale picture looks coloured.
 spec: scene (beach|mountains|balloons), stare (sec), intro_say, intro_text, stare_text, switch_say, switch_text, reveal_say, reveal_text, outro_say, outro_text
 """
 BRAND_POS = None  # mascot would distract here
@@ -53,7 +54,18 @@ def scene(kind, w=1080, h=1300, seed=1):
             d.ellipse((x - 95, y - 120, x + 95, y + 120), fill=c)
     return im
 
+def spiral(ctx, t):
+    """Rotating logarithmic spiral (motion-aftereffect adapter). Rotation makes it seem to flow inward/outward."""
+    th, lr = ctx.polar; spec = ctx.spec
+    ph = spec.get('arms', 6) * (th + spec.get('spin', 2.2) * t) + spec.get('twist', 9.0) * lr
+    v = np.clip(np.sin(ph) * 3.0, -1, 1)[..., None] * 0.5 + 0.5
+    c1 = np.array(spec.get('spiral_c1', [255, 214, 10]), np.float32); c2 = np.array(spec.get('spiral_c2', [20, 20, 30]), np.float32)
+    return Image.fromarray((c2 + (c1 - c2) * v).astype(np.uint8), 'RGB')
+
 def setup(ctx):
+    if ctx.spec.get('mode') == 'motion':
+        y, x = np.mgrid[0:1300, 0:1080].astype(np.float32); x -= 540; y -= 650
+        ctx.polar = (np.arctan2(y, x), np.log(np.hypot(x, y) + 8.0))
     sc = scene(ctx.spec.get('scene', 'beach'), seed=ctx.spec.get('seed', 1))
     ctx.col = sc; ctx.neg = ImageOps.invert(sc); ctx.gray = ImageOps.grayscale(sc).convert('RGB')
 
@@ -74,7 +86,25 @@ def draw(ctx, t):
     s, lt = seg_at(ctx, t); spec = ctx.spec; pal = ctx.pal
     im = Image.new('RGB', (W, H), (12, 12, 14)); d = ImageDraw.Draw(im)
     top, py = 0, 310
-    if s['kind'] == 'intro':
+    motion = spec.get('mode') == 'motion'
+    if motion and s['kind'] in ('intro', 'stare'):
+        im.paste(spiral(ctx, t), (0, py)); d = ImageDraw.Draw(im)
+        dot(d, W / 2, py + 650)
+        if s['kind'] == 'intro':
+            text_block(d, spec['intro_text'], 'anton', W / 2, 160, 980, 260, (255, 255, 255), start=96, stroke=5)
+            caption(ctx, im, t, cy=1730, size=70, fill=(255, 255, 255), hi=(255, 214, 10))
+        else:
+            T = s['end'] - s['start']; rem = int(math.ceil(T - lt))
+            text_block(d, spec['stare_text'], 'anton', W / 2, 160, 980, 260, (255, 255, 255), start=96, stroke=5)
+            d.text((W / 2, 1760), str(rem), font=font('anton', 150), fill=(255, 214, 10), anchor='mm', stroke_width=6, stroke_fill=(0, 0, 0))
+            bw = 800 * (lt / T); d.rectangle((140, 1640, 140 + bw, 1656), fill=(255, 214, 10))
+    elif motion:
+        im.paste(ctx.col, (0, py)); d = ImageDraw.Draw(im)
+        if s['kind'] == 'switch': dot(d, W / 2, py + 650)
+        txt = {'switch': spec['switch_text'], 'reveal': spec['reveal_text'], 'outro': spec['outro_text']}[s['kind']]
+        text_block(d, txt, 'anton', W / 2, 160, 980, 260, (255, 255, 255), start=96, stroke=5)
+        caption(ctx, im, t, cy=1730, size=70, fill=(255, 255, 255), hi=(255, 214, 10))
+    elif s['kind'] == 'intro':
         im.paste(ctx.neg, (0, py)); d = ImageDraw.Draw(im)
         dot(d, W / 2, py + 650, 16 + 4 * math.sin(t * 6))
         text_block(d, spec['intro_text'], 'anton', W / 2, 160, 980, 260, (255, 255, 255), start=96, stroke=5)

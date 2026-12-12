@@ -50,6 +50,8 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 | `lastball` | escape ailesi, yeni mekanik: tek dönen halka, genişleyen boşluk, düşen top elenir, "son kalan kazanır" (8 Aralık, kazanan formata yatırım) | 25–30 sn | EN |
 | `plinko` | escape ailesi, yeni mekanik: çivili tahta, 5 top × 3 atış, 9 puanlı kutu (kenarlar 50), puan tablosu, en yüksek toplam kazanır; sonuçlar simülasyondan (9 Aralık) | 20–25 sn | EN |
 | `marblerace` | Color Race ailesi, yeni mekanik: 6 zikzak rampa + zıplatan tümsekler + bitiş bayrağı, canlı lider ve sıralama, varış sırası simülasyondan (11 Aralık) | 22–28 sn | EN |
+| `sumo` | Color Race ailesi, yeni mekanik: kuşbakışı küçülen yüzük, toplar birbirine hücum edip kenardan iter, düşen elenir, son kalan kazanır; her şey simülasyondan (12 Aralık) | 20–25 sn | EN |
+| `illusion` mode `motion` | Hareket ardıl etkisi (şelale illüzyonu): dönen spirale bak, sonra durgun resim akıyor gibi görünür (12 Aralık) | 30–35 sn | EN |
 
 **Sıradaki formatlar (her gün en az 1 yeni format ya da büyük varyant eklenecek):**
 - `wyr`: "hangisini seçerdin" oylaması

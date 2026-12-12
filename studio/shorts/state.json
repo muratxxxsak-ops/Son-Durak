@@ -7,7 +7,7 @@
     "19:00",
     "23:00 (yedek)"
   ],
-  "next_id": 22,
+  "next_id": 24,
   "formats": [
     "quiz",
     "escape",
@@ -22,63 +22,69 @@
     "count",
     "lastball",
     "plinko",
-    "marblerace"
+    "marblerace",
+    "sumo"
   ],
   "format_scores": {
-    "_note": "2026-12-11 06:25 TR. Skor = video_view_count (ömür boyu). 24 saati dolmayanlar (s008 illusion, s017 plinko) ön ölçüm olarak işaretli, ortalamaya katılmadı. Analytics yalnızca s002, s007, s012'de dolu.",
+    "_note": "2026-12-12 sabah. Skor = video_view_count (ömür boyu). 24 saati dolmayan s018 marblerace ön ölçüm. Analytics (engaged/avg%) yalnız s002, s016, s007, s012'de dolu.",
+    "illusion": {
+      "videos": 1,
+      "avg_views": 1389,
+      "likes": 15,
+      "comments": 7,
+      "note": "en çok yorum alan tür"
+    },
     "escape": {
       "videos": 1,
-      "avg_views": 1303,
-      "likes": 10,
+      "avg_views": 1311,
+      "likes": 11,
       "engaged_ratio": 0.39,
-      "avg_view_pct": 67.87
+      "avg_view_pct": 67.31
     },
     "lastball": {
       "videos": 1,
-      "avg_views": 1209,
-      "likes": 5
+      "avg_views": 1216,
+      "likes": 6,
+      "engaged_ratio": 0.4,
+      "avg_view_pct": 63.54
     },
-    "illusion": {
+    "marblerace": {
       "videos": 1,
       "avg_views": null,
-      "prelim_views": 1298,
-      "likes": 12,
-      "comments": 4,
-      "note": "<24 saat"
+      "prelim_views": 1211,
+      "likes": 2,
+      "note": "<24 saat (~12 saatte 1.211)"
     },
     "plinko": {
       "videos": 1,
-      "avg_views": null,
-      "prelim_views": 167,
-      "likes": 0,
-      "note": "<24 saat, kullanıcı elle yükledi (20:40Z)"
+      "avg_views": 166,
+      "likes": 1,
+      "note": "kullanıcı elle yükledi 23:40, dağıtım almadı"
     },
     "quiz": {
       "videos": 1,
-      "avg_views": 78,
-      "likes": 2,
+      "avg_views": 82,
+      "likes": 3,
       "engaged_ratio": 0.29,
       "avg_view_pct": 62.35
     },
     "explain": {
       "videos": 1,
-      "avg_views": 6,
-      "likes": 0,
+      "avg_views": 9,
       "engaged_ratio": 0.6,
       "avg_view_pct": 90.07
     },
     "count": {
       "videos": 1,
-      "avg_views": 2,
-      "likes": 0
+      "avg_views": 4,
+      "likes": 1
     },
     "chat": {
       "videos": 1,
-      "avg_views": 2,
-      "likes": 0
+      "avg_views": 4
     }
   },
-  "last_new_format_date": "2026-12-11",
+  "last_new_format_date": "2026-12-12",
   "used": {
     "quiz_questions": [
       "Vücudun en büyük organı (deri)",
@@ -104,7 +110,8 @@
     ],
     "illusions": [
       "afterimage beach",
-      "afterimage balloons"
+      "afterimage balloons",
+      "motion aftereffect (rotating log spiral 6 arms) -> still mountains scene, waterfall illusion"
     ],
     "escape": [
       "4 top 9 halka elise",
@@ -143,6 +150,9 @@
     ],
     "marblerace": [
       "6 marbles (red/blue/white/pink/purple/yellow) 6 zigzag ramps + bumps, forest, canon plucks, sim seed 1819: finish White, Red, Blue, Purple, Yellow, Pink; 4 lead changes"
+    ],
+    "sumo": [
+      "6 balls (red/orange/yellow/green/cyan/white) shrinking ring R430->, electric, ode, seed 2331: White wins @19.7s (out: Green, Orange, Red, Cyan, Yellow)"
     ]
   },
   "uploads": [
@@ -195,10 +205,10 @@
       "published_at": "2026-12-06T13:01+03:00",
       "md5": "d5dc1b9429c325117b7cd8ea5ee8a257",
       "stats": {
-        "views": 2,
+        "views": 4,
         "likes": 0,
         "comments": 0,
-        "measured_at": "2026-12-11T06:25+03:00"
+        "measured_at": "2026-12-12T06:17+03:00"
       }
     },
     {
@@ -214,10 +224,10 @@
       "published_at": "2026-12-06T16:00+03:00",
       "md5": "ec9ee385c8a5723e10d3f550d1146eb2",
       "stats": {
-        "views": 6,
+        "views": 9,
         "likes": 0,
         "comments": 0,
-        "measured_at": "2026-12-11T06:25+03:00",
+        "measured_at": "2026-12-12T06:17+03:00",
         "analytics_views": 5,
         "engaged_views": 3,
         "average_view_percentage": 90.07
@@ -236,13 +246,13 @@
       "md5": "a868f5de0d24bf5d9430093e5710bff2",
       "published_at": "2026-12-07T13:00+03:00",
       "stats": {
-        "views": 1303,
-        "likes": 10,
+        "views": 1311,
+        "likes": 11,
         "comments": 0,
-        "measured_at": "2026-12-11T06:25+03:00",
-        "analytics_views": 1244,
-        "engaged_views": 482,
-        "average_view_percentage": 67.87
+        "measured_at": "2026-12-12T06:17+03:00",
+        "analytics_views": 1272,
+        "engaged_views": 496,
+        "average_view_percentage": 67.31
       }
     },
     {
@@ -258,11 +268,11 @@
       "md5": "7158c0f2b74b6d2aeb9afe0dc3b7c3ab",
       "published_at": "2026-12-07T16:00+03:00",
       "stats": {
-        "views": 78,
-        "likes": 2,
+        "views": 82,
+        "likes": 3,
         "comments": 0,
-        "measured_at": "2026-12-11T06:25+03:00",
-        "analytics_views": 76,
+        "measured_at": "2026-12-12T06:17+03:00",
+        "analytics_views": 77,
         "engaged_views": 22,
         "average_view_percentage": 62.35
       }
@@ -280,10 +290,12 @@
       "md5": "fe989f30c6c694682925925de19df50f",
       "published_at": "2026-12-08T19:00+03:00",
       "stats": {
-        "views": 2,
-        "likes": 0,
+        "views": 4,
+        "likes": 1,
         "comments": 0,
-        "measured_at": "2026-12-11T06:25+03:00"
+        "measured_at": "2026-12-12T06:17+03:00",
+        "analytics_views": 1,
+        "engaged_views": 1
       }
     },
     {
@@ -299,10 +311,13 @@
       "md5": "7c43173ab5d3c213583ac18f7d9c4735",
       "published_at": "2026-12-09T19:00+03:00",
       "stats": {
-        "views": 1209,
-        "likes": 5,
+        "views": 1216,
+        "likes": 6,
         "comments": 0,
-        "measured_at": "2026-12-11T06:25+03:00"
+        "measured_at": "2026-12-12T06:17+03:00",
+        "analytics_views": 1203,
+        "engaged_views": 480,
+        "average_view_percentage": 63.54
       }
     },
     {
@@ -318,10 +333,10 @@
       "md5": "caee27d0806010f8f0464071aba7d3d4",
       "published_at": "2026-12-10T18:59+03:00",
       "stats": {
-        "views": 1298,
-        "likes": 12,
-        "comments": 4,
-        "measured_at": "2026-12-11T06:25+03:00"
+        "views": 1389,
+        "likes": 15,
+        "comments": 7,
+        "measured_at": "2026-12-12T06:17+03:00"
       }
     },
     {
@@ -395,10 +410,10 @@
       "uploaded_by": "user_manual",
       "note_fix": "10 Ara: etiketler eklendi, kategori 24 yapıldı",
       "stats": {
-        "views": 167,
-        "likes": 0,
+        "views": 166,
+        "likes": 1,
         "comments": 0,
-        "measured_at": "2026-12-11T06:25+03:00"
+        "measured_at": "2026-12-12T06:17+03:00"
       }
     },
     {
@@ -413,7 +428,13 @@
       "voice": "en-US-AndrewNeural",
       "race_no": 4,
       "md5": "18c81e0e3f78ae7a6d2adeb3a529c1be",
-      "published_at": "2026-12-11T19:01+03:00"
+      "published_at": "2026-12-11T19:01+03:00",
+      "stats": {
+        "views": 1211,
+        "likes": 2,
+        "comments": 0,
+        "measured_at": "2026-12-12T06:17+03:00"
+      }
     },
     {
       "id": "s006",
@@ -442,16 +463,16 @@
       "md5": "87cd06c09788d43f197c5264645c5109"
     },
     {
-      "id": "s014",
+      "id": "s022",
       "video_id": null,
       "status": "pending",
-      "format": "stroop",
+      "format": "illusion",
       "lang": "en",
-      "title": "Stroop Test: Say the COLOR, Not the Word 🎨 Level 3 Is Brutal",
-      "palette": "electric",
-      "music": "pulse",
-      "voice": "en-US-AvaNeural",
-      "md5": "ef4559628efd01536287500d64c3204f"
+      "title": "Stare at This Spinning Spiral… Then Watch the Mountains Move 🌀",
+      "palette": "sunset",
+      "music": "chill",
+      "voice": "en-US-EmmaNeural",
+      "md5": "9082a359d275202b5d9acb34018a1762"
     },
     {
       "id": "s020",
@@ -467,6 +488,18 @@
       "md5": "accbdc1a69072c4cd4bd55095f335c5e"
     },
     {
+      "id": "s014",
+      "video_id": null,
+      "status": "pending",
+      "format": "stroop",
+      "lang": "en",
+      "title": "Stroop Test: Say the COLOR, Not the Word 🎨 Level 3 Is Brutal",
+      "palette": "electric",
+      "music": "pulse",
+      "voice": "en-US-AvaNeural",
+      "md5": "ef4559628efd01536287500d64c3204f"
+    },
+    {
       "id": "s021",
       "video_id": null,
       "status": "pending",
@@ -478,6 +511,19 @@
       "voice": "en-GB-SoniaNeural",
       "race_no": 7,
       "md5": "11d99ba5888a4c2d7203ab9dedbf83b5"
+    },
+    {
+      "id": "s023",
+      "video_id": null,
+      "status": "pending",
+      "format": "sumo",
+      "lang": "en",
+      "title": "Sumo Ball Battle: Last Color on the Shrinking Ring Wins · Color Race #8",
+      "palette": "electric",
+      "music": "none",
+      "voice": "en-US-AvaNeural",
+      "md5": "77885487e4bfcd0df2304aad7e2ea1aa",
+      "race_no": 8
     }
   ],
   "note": "5 Aralık: kanal sadece İngilizce (kullanıcı). Anlık paylaşım; üretim 06:07, paylaşım 13/16/19/22/01/04.",
@@ -501,10 +547,10 @@
   "note_2026_12_06": "06:40: Kullanıcı kimlik doğrulamasının açıldığını bildirdi ve kuyruk dışı kendi videosunu elle yükledi; kuyruk aynen kaldı. Windsor YouTube API kotası ~11:00 TR'de sıfırlanır, 13:00 slotu s009'u yükler.",
   "note_2026_12_07": "Kullanıcı kanal yönetimini tamamen Claude'a bıraktı (7 Aralık akşam). Windsor ekip limiti: günde 1 YouTube yüklemesi (sıfırlanma 00:00 PT = 11:00 TR). Yayın günde 1 Shorts'a indi (19:00 TR, 23:00 yedek). Kuyruk 'oyna/izle' formatlarına göre sıralandı: ilk veride escape 1.150 izlenme, quiz 49, explain 3, chat 0. Uzun video (haftalık, 8-15 dk) LONGFORM.md planında.",
   "longform": [],
-  "race_no": 8,
+  "race_no": 9,
   "race_wins": {
     "Green": 2,
-    "White": 2,
+    "White": 3,
     "Cyan": 1,
     "Yellow": 1,
     "Pink": 1,
@@ -515,7 +561,8 @@
       "4 s018": "White",
       "5 s019": "Cyan",
       "6 s020": "Yellow",
-      "7 s021": "Pink"
+      "7 s021": "Pink",
+      "8 s023": "White"
     },
     "_note": "#1-3 numarasız yayınlandı (race_no=4'ten geriye sayıldı). Kazananlar simülasyondan; #4-7 henüz yayında değil, sayaç üretim sırasına göre."
   },
@@ -538,6 +585,14 @@
       "long_hours": 0,
       "long_goal": 4000,
       "shorts_views_total": 4065,
+      "shorts_goal_90d": 10000000
+    },
+    "progress_2026_12_12": {
+      "subs": 1,
+      "subs_goal": 1000,
+      "long_hours": 0,
+      "long_goal": 4000,
+      "shorts_views_total": 5392,
       "shorts_goal_90d": 10000000
     }
   }

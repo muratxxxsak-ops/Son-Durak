@@ -1,0 +1,106 @@
+{
+  "id": "s023",
+  "format": "sumo",
+  "lang": "en",
+  "voice": "en-US-AvaNeural",
+  "rate": "+8%",
+  "palette": "electric",
+  "music": "none",
+  "seed": 2301,
+  "race_no": 8,
+  "title": "Sumo Ball Battle: Last Color on the Shrinking Ring Wins \u00b7 Color Race #8",
+  "description": "Comment your color BEFORE it starts! New race every day.\n\nSix balls, one floating ring that keeps shrinking. They charge and bump each other off the edge, and the last one standing wins. Every push and every fall comes from the physics simulation.\n\n#colorrace #satisfying #physicssimulation #sumo",
+  "tags": [
+    "sumo ball",
+    "color race",
+    "last one standing",
+    "physics simulation",
+    "satisfying",
+    "ball battle",
+    "which color wins",
+    "shorts"
+  ],
+  "category_id": "24",
+  "hook": "LAST BALL ON THE RING WINS",
+  "hook_sub": "PICK YOUR COLOR NOW!",
+  "hook_say": "Six balls, one shrinking ring. Last one standing wins. Pick your color now!",
+  "balls": [
+    {
+      "name": "Red",
+      "color": [
+        255,
+        60,
+        60
+      ]
+    },
+    {
+      "name": "Orange",
+      "color": [
+        255,
+        150,
+        30
+      ]
+    },
+    {
+      "name": "Yellow",
+      "color": [
+        255,
+        228,
+        40
+      ]
+    },
+    {
+      "name": "Green",
+      "color": [
+        60,
+        220,
+        90
+      ]
+    },
+    {
+      "name": "Cyan",
+      "color": [
+        40,
+        220,
+        255
+      ]
+    },
+    {
+      "name": "White",
+      "color": [
+        245,
+        245,
+        245
+      ]
+    }
+  ],
+  "R0": 430,
+  "R_min": 170,
+  "shrink": 12,
+  "ball_r": 34,
+  "dash": [
+    380,
+    520
+  ],
+  "dash_gap": [
+    0.7,
+    1.5
+  ],
+  "friction": 1.8,
+  "bounce": 1.0,
+  "melody": "ode",
+  "transpose": 12,
+  "end_window": [
+    16,
+    22
+  ],
+  "first_out_min": 3.5,
+  "win_text": "{name} WINS!",
+  "cta": "Did YOUR color stay on the ring?",
+  "bonus": "Bonus: who falls FIRST in the rematch? Comment your guess!",
+  "platform": [
+    48,
+    30,
+    120
+  ]
+}
