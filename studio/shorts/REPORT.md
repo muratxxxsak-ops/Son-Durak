@@ -1,5 +1,19 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2026-12-13 (pazar sabah üretimi)
+- **Dün paylaşılan (12 Aralık):** 07:42 s006 oddone "Find the Odd One Out in 5 Seconds 👀 Level 3 is Evil" (y0DcYaNzKAE, kullanıcı elle) · 11:45 L002 uzun video "Ball World Cup: 32 Colors, Only 1 Champion 🏆" (9wqCsi9UuSU, kullanıcı elle) · 19:03 s019 escape "Zero Gravity Ball Escape: Which Color Breaks Out? · Color Race #5" (Ztyu2HynR4s, Windsor). s022 illusion (spiral) elle paylaşım paketiyle gönderildi, kanalda henüz görünmüyor.
+- **Veri (06:30, ömür boyu izlenme):** **s006 oddone 2.429 / 21 beğeni / 10 yorum** · s008 illusion 1.418 / 15 / 9 (engaged %53, ort. izlenme %75) · s002 escape 1.312 · s018 marblerace 1.254 · s016 lastball 1.227 · s019 escape 1.117 (ilk ~11 saat) · s017 plinko 482 · s007 quiz 84 · s012 explain 10 · s009 chat 9 · L002 uzun 8 · s015 count 6.
+- **En iyi:** s006 oddone (kanalın en iyisi; ortalamanın ~2,8 katı, yorumlarda izleyiciler skorunu yazıyor: "3", "4"). **En kötü:** s015 count (6). Renk yarışları 1.100–1.300 bandında istikrarlı.
+- **Yorumlar:** Son 7 günün 10 yorumunun hepsi daha önce yanıtlanmış; yeni yanıt yok, spam yok.
+- **Hedefe ilerleme:** abone **7** / 1.000 · uzun video izlenme saati ~0 / 4.000 (L002 8 izlenme) · Shorts toplam izlenme ~9.348 / 10M (90 gün).
+- **Kuyruğa eklenen (2 yeni, kuyruk 6):** sıra = s020 lastball (#6) → **s025 oddone shade** → s021 plinko (#7) → s014 stroop → s023 sumo (#8) → **s024 territory (#9)**. 4/6 Renk Yarışı; yarış numaraları sırayla; ardışık aynı format yok. Hepsi check_unique OK.
+  - s024 · **territory (YENİ FORMAT)** · candy/mountain · Andrew · 22,6 sn · "Color Takeover: Which Color Owns the Board? · Color Race #9" · Green son saniyelerde (18,2 sn) öne geçip kazanıyor (107 karo, %27).
+  - s025 · oddone **yeni mekanik: renk tonu testi** · forest/rays/happy · Emma · 31,0 sn · "Color Vision Test: Can You Spot the Different Shade? 👁️" · 3 seviye, ton farkı küçülüyor (3. seviye farkı kodlamadan sonra da korunuyor, kontrol edildi). Abone kartı sonda (cevaplardan sonra).
+- **Yeni format: `territory`** — 20×20 karo tahta 4 renge bölünür, her rengin 2 topu sadece kendi bölgesinde ilerler; başka renge çarpan top karoyu boyar ve seker. Canlı % çubuğu, "LEADER", geri sayım, kalıcı lider değişimlerinde "X TAKES THE LEAD!". Tohum seçimi: ≥3 kalıcı lider değişimi, fark ≥6 karo, kazanan son %40'ta öne geçsin. `formats/territory.py`. Ayrıca `oddone`'a `mode: "shade"` eklendi.
+- **Karar:** oddone yeni lider → göz/dikkat payında oddone ve illusion öncelikli; s025 kuyrukta 2. sıraya alındı (en iyi skorlu formatın hemen arkası). Sonraki göz/dikkat üretimi farklı mekanikli oddone/illusion olacak.
+- **Öğrenilenler:** Sabah (07:42 TR) elle yüklenen oddone, 19:00 Windsor yüklemelerinden daha iyi yaptı; "kaçını buldun?" sorusu yorum getiriyor (10 yorum). Abone 1 → 7: abone kartı/seri rozetinin ilk etkisi. Uzun video (L002) ilk günde dağıtım almadı.
+- **Sorunlar:** Windsor analytics (engaged_views, ort. izlenme) 11 Aralık sonrası videolarda hâlâ 0.
+
 ## 2026-12-12 (cumartesi sabah üretimi)
 - **Dün paylaşılan (11 Aralık):** 19:01 s018 marblerace "Marble Race Down 6 Ramps: Which Color Crosses First? · Color Race #4" (1d4WP77aP6A, Windsor). s006 oddone "Find the Odd One Out in 5 Seconds 👀 Level 3 is Evil" kullanıcıya elle paylaşım paketiyle gönderildi (`manual_sent`, kanalda henüz görünmüyor).
 - **Veri (06:15, ömür boyu izlenme):** s008 illusion **1.389** / 15 beğeni / **7 yorum** · s002 escape 1.311 / 11 (engaged %39, ort. izlenme %67) · s016 lastball 1.216 / 6 (engaged %40, ort. izlenme %64) · s018 marblerace **1.211** / 2 (ilk ~12 saatte) · s017 plinko 166 · s007 quiz 82 · s012 explain 9 · s009 chat 4 · s015 count 4.

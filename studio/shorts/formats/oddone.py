@@ -38,6 +38,22 @@ def grid(ctx, im, li, reveal_a=0.0, appear=1.0, t=0):
     cw = (gx1 - gx0) / cols; ch = (gy1 - gy0) / rows
     fs = int(min(cw, ch) * lv.get('scale', 0.78)); f = font(ctx.spec.get('grid_font', 'inter_bold'), fs)
     ox, oy = ctx.pos[li]; col = lv.get('ink', (25, 25, 30))
+    if lv.get('mode') == 'shade':
+        # colour-vision variant (13 Dec): every dot is the same colour except one slightly different shade
+        base_c, odd_c = tuple(lv['color']), tuple(lv['odd_color']); rr = min(cw, ch) * lv.get('dot', 0.40)
+        bgc = lv.get('card', (250, 250, 250))
+        for j in range(rows):
+            for i in range(cols):
+                k = (j * cols + i) / (cols * rows)
+                if appear < 1 and k > appear: continue
+                odd = (i, j) == (ox, oy); c = odd_c if odd else base_c
+                if reveal_a > 0 and not odd: c = mix(c, bgc, 0.8 * reveal_a)
+                x, y = gx0 + (i + 0.5) * cw, gy0 + (j + 0.5) * ch
+                d.ellipse((x - rr, y - rr, x + rr, y + rr), fill=c)
+        if reveal_a > 0:
+            cx, cy = gx0 + (ox + 0.5) * cw, gy0 + (oy + 0.5) * ch; R = max(cw, ch) * (0.75 + 2.5 * (1 - ease_out(reveal_a)))
+            d.ellipse((cx - R, cy - R, cx + R, cy + R), outline=lv.get('ring', (20, 20, 20)), width=10)
+        return
     for j in range(rows):
         for i in range(cols):
             k = (j * cols + i) / (cols * rows)

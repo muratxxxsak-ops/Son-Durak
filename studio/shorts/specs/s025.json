@@ -1,0 +1,97 @@
+{
+  "id": "s025",
+  "format": "oddone",
+  "lang": "en",
+  "voice": "en-US-EmmaNeural",
+  "rate": "+12%",
+  "palette": "forest",
+  "music": "happy",
+  "seed": 2502,
+  "bg_style": "rays",
+  "timer": 4,
+  "title": "Color Vision Test: Can You Spot the Different Shade? 👁️",
+  "hook_big": "SPOT THE SHADE",
+  "hook": "One dot is a slightly different color. Level 3 is brutal.",
+  "hook_say": "One dot is a different shade. Find it before the timer ends. Level three is brutal.",
+  "found_say": "There it is!",
+  "levels": [
+    {
+      "mode": "shade",
+      "base": "shade blue 40 110 230",
+      "odd": "shade blue 75 145 252",
+      "color": [
+        40,
+        110,
+        230
+      ],
+      "odd_color": [
+        75,
+        145,
+        252
+      ],
+      "cols": 6,
+      "rows": 9,
+      "label": "LEVEL 1",
+      "task": "Find the odd blue",
+      "say": "Level one. Odd blue."
+    },
+    {
+      "mode": "shade",
+      "base": "shade green 50 170 85",
+      "odd": "shade green 72 192 104",
+      "color": [
+        50,
+        170,
+        85
+      ],
+      "odd_color": [
+        72,
+        192,
+        104
+      ],
+      "cols": 7,
+      "rows": 11,
+      "label": "LEVEL 2",
+      "task": "Find the odd green",
+      "say": "Level two. Odd green."
+    },
+    {
+      "mode": "shade",
+      "base": "shade purple 165 70 200",
+      "odd": "shade purple 180 86 212",
+      "color": [
+        165,
+        70,
+        200
+      ],
+      "odd_color": [
+        180,
+        86,
+        212
+      ],
+      "cols": 8,
+      "rows": 12,
+      "label": "LEVEL 3",
+      "task": "Find the odd purple",
+      "say": "Level three. Odd purple."
+    }
+  ],
+  "outro_big": "?/3",
+  "outro": "How many did you spot? Comment your score!",
+  "outro_say": "How many did you spot? Comment your score!",
+  "sub_text": "New brain test every day",
+  "description": "Three grids of dots, five seconds each. One dot is a slightly different shade. How many did you spot?\nSubscribe for a new brain test every day 🔔\n\n#colortest #eyetest #findtheoddoneout #braintest",
+  "tags": [
+    "color vision test",
+    "color test",
+    "find the odd one out",
+    "eye test",
+    "spot the difference",
+    "brain test",
+    "visual puzzle",
+    "shorts"
+  ],
+  "category_id": "24",
+  "sub_at": 28.3,
+  "sub_y": 1540
+}
