@@ -160,11 +160,52 @@ def decode(path, sr=SR):
     p = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-f', 'f32le', '-ac', '1', '-ar', str(sr), '-'], capture_output=True, check=True)
     return np.frombuffer(p.stdout, np.float32).copy()
 
+# ---- Kokoro (Apache-2.0, ticari kullanım serbest, yerel çalışır) ----
+KOKORO_DIR = '/tmp/kokoro'
+_KOK = None
+def is_kokoro(voice):
+    return bool(voice) and len(voice) > 3 and voice[2] == '_' and voice[:2] in ('af', 'am', 'bf', 'bm')
+
+def _kokoro():
+    global _KOK
+    if _KOK is None:
+        os.makedirs(KOKORO_DIR, exist_ok=True)
+        base = 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/'
+        for f in ('kokoro-v1.0.onnx', 'voices-v1.0.bin'):
+            fp = f'{KOKORO_DIR}/{f}'
+            if not os.path.exists(fp) or os.path.getsize(fp) < 1e6:
+                subprocess.run(['curl', '-sL', '-o', fp, base + f], check=True)
+        try:
+            from kokoro_onnx import Kokoro
+        except ImportError:
+            subprocess.run(['pip', 'install', '--break-system-packages', '-q', 'kokoro-onnx', 'soundfile'], check=True)
+            from kokoro_onnx import Kokoro
+        _KOK = Kokoro(f'{KOKORO_DIR}/kokoro-v1.0.onnx', f'{KOKORO_DIR}/voices-v1.0.bin')
+    return _KOK
+
+def _tts_kokoro(text, voice, rate, out_wav):
+    import soundfile as sf
+    try: speed = 1 + float(str(rate).replace('%', '')) / 100
+    except Exception: speed = 1.0
+    a, sr = _kokoro().create(text, voice=voice, speed=max(.6, min(1.6, speed)), lang='en-gb' if voice[0] == 'b' else 'en-us')
+    sf.write(out_wav, a, sr)
+    # kelime zamanları: sesli bölüme harf sayısına göre dağıt (pop altyazı için)
+    y = np.abs(a); nz = np.where(y > 0.01)[0]
+    s0 = nz[0] / sr if len(nz) else 0; s1 = nz[-1] / sr if len(nz) else len(a) / sr
+    ws = text.split(); L = [len(w) + 2 for w in ws]; tot = sum(L) or 1; t = s0; words = []
+    for w, l in zip(ws, L):
+        d = (s1 - s0) * l / tot; words.append(dict(w=w, s=t, e=t + d * .92)); t += d
+    return words
+
 def tts(text, voice, rate='+0%', pitch='+0Hz', cache_dir='/tmp/shorts_tts'):
     os.makedirs(cache_dir, exist_ok=True)
     import hashlib
     h = hashlib.md5(f'{voice}|{rate}|{pitch}|{text}'.encode()).hexdigest()[:16]
     mp3, js = f'{cache_dir}/{h}.mp3', f'{cache_dir}/{h}.json'
+    if is_kokoro(voice):
+        mp3 = f'{cache_dir}/{h}.wav'
+        if not (os.path.exists(mp3) and os.path.exists(js)):
+            json.dump(_tts_kokoro(text, voice, rate, mp3), open(js, 'w'))
     if not (os.path.exists(mp3) and os.path.exists(js)):
         for attempt in range(4):
             try:
