@@ -41,7 +41,7 @@ Bu dosyayı her gün otomatik çalışan oturum izler. Kanal: "Neuron Snack" (es
   - Bilgiler doğru olmalı. Emin değilsen o bilgiyi kullanma. Uydurma istatistik ("insanların %3'ü...") kullanma.
   - Kan, vahşet, hayvana eziyet ya da gerçek kişi taklidi olmaz.
   - **Özgünlük (kullanıcı kuralı):** Başkasının videosu, görüntüsü, müziği ya da metni asla kullanılmaz. Sadece format mantığı alınır. Neuron Snack imza stili korunur (PLAN.md §6: Snacky maskot, crunch sesi, pop altyazı, döngü, oyuna çağıran ton).
-- Sesler: **VOICES.md'ye bak.** Varsayılan Kokoro (Apache-2.0, ticari serbest, yerel): `af_heart`, `af_bella`, `am_michael`, `am_fenrir`, `am_puck`, `bf_emma`, `af_nicole`, `bm_george` (dönüşümlü). Spec'te `"voice": "af_heart"` yazman yeter. edge-tts (`en-US-AvaNeural` vb.) yalnızca Kokoro çalışmazsa yedek.
+- Sesler: **VOICES.md'ye bak.** Varsayılan Kokoro (Apache-2.0, ticari serbest, yerel). Kullanıcının seçtiği 15 ses, dönüşümlü: `af_alloy`, `af_bella`, `af_jessica`, `af_nicole`, `am_adam`, `am_echo`, `am_liam`, `am_onyx`, `am_santa`, `bf_alice`, `bf_emma`, `bf_isabella`, `bm_daniel`, `bm_fable`, `bm_lewis`. Aynı sesi art arda kullanma. Spec'te `"voice": "af_heart"` yazman yeter. edge-tts (`en-US-AvaNeural` vb.) yalnızca Kokoro çalışmazsa yedek.
 
 ## 3. Üretim
 1. Her video için `specs/sNNN.json` yaz. Numara: `state.json → next_id`. Spec içinde `title`, `description`, `tags` alanları da olmalı. Mevcut spec'leri örnek al.

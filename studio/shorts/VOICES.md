@@ -41,8 +41,9 @@ Kullanıcı isteği (13 Ara 2026): videolarda kullanmak için çok sayıda kalit
 | 27 | bm_george | 🇬🇧 erkek | C | ⭐ belgesel tonu |
 | 28 | bm_lewis | 🇬🇧 erkek | D+ | yedek |
 
-**Dönüşümlü kullanım (varsayılan):** af_heart, af_bella, am_michael, am_fenrir, am_puck, bf_emma, af_nicole, bm_george.
-Kullanıcı katalogdan beğendiği numaraları söylerse bu liste ona göre güncellenir.
+**Dönüşümlü kullanım (KULLANICININ SEÇİMİ, 13 Ara 2026 — katalog no 1 3 5 7 12 13 16 18 20 21 22 23 25 26 28):**
+af_alloy, af_bella, af_jessica, af_nicole, am_adam, am_echo, am_liam, am_onyx, am_santa, bf_alice, bf_emma, bf_isabella, bm_daniel, bm_fable, bm_lewis.
+Sadece bu 15 sesi sırayla kullan; aynı sesi art arda iki videoda kullanma. Listede olmayan seslere (ör. af_heart) kullanıcı istemedikçe geçme.
 
 ## 2. Eski kaynak: edge-tts (Microsoft Edge sesleri) — artık yedek
 - Kod hâlâ destekliyor (`en-US-AvaNeural` gibi adlar).
