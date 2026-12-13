@@ -514,7 +514,8 @@
       "music": "chill",
       "voice": "en-US-EmmaNeural",
       "md5": "4004a44b2d615e49883516f8f3772e67",
-      "manual_sent_at": "2026-12-12T19:05+03:00"
+      "manual_sent_at": "2026-12-12T19:05+03:00",
+      "manual_reminder_at": "2026-12-13T19:04+03:00"
     },
     {
       "id": "s020",
@@ -610,7 +611,8 @@
     "UgxuCRyoLIx-tLyr__t4AaABAg",
     "UgyM9uKZWKV2uLzorr14AaABAg",
     "Ugz0iPK3DHHVv0E4-ml4AaABAg",
-    "UgwTpawDoWXxKycxlB54AaABAg"
+    "UgwTpawDoWXxKycxlB54AaABAg",
+    "UgzeT_D_hG95Z4kslal4AaABAg"
   ],
   "content_pillars": [
     "Oyna (quiz, bulmaca, bilmece, tahmin)",
@@ -625,14 +627,14 @@
     {
       "id": "L001",
       "title": "Color Ball Tournament · Season 1: 16 Colors, Only 1 Champion 🏆",
-      "status": "ready",
-      "upload": "manual (LONGFORM §4, kullanıcı kararı 10 Aralık)",
+      "status": "published",
+      "upload": "windsor (pazar slotu, 13 Aralık)",
       "file": "media/long/L001.mp4",
       "thumb": "media/long/L001_thumb.png",
       "md5": "22be62b907d15a0e574ce74f14cd557a",
       "duration_s": 631.7,
-      "video_id": null,
-      "published_at": null,
+      "video_id": "vdt121HKYTU",
+      "published_at": "2026-12-13T19:02+03:00",
       "chapters": [
         "00:00 Pick your color",
         "00:18 The Draw",
@@ -689,7 +691,8 @@
           ]
         }
       },
-      "produced_at": "2026-12-12"
+      "produced_at": "2026-12-12",
+      "thumb_set": true
     },
     {
       "id": "L002",
