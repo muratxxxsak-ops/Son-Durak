@@ -540,8 +540,8 @@
     },
     {
       "id": "s020",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "5TMYb1n1NN0",
+      "status": "published",
       "format": "lastball",
       "lang": "en",
       "title": "8 Balls, 1 Spinning Ring: Last One Inside Wins · Color Race #6",
@@ -549,19 +549,22 @@
       "music": "none",
       "voice": "en-GB-RyanNeural",
       "race_no": 6,
-      "md5": "d617c642488c846677c51c40ee58bc5a"
+      "md5": "d617c642488c846677c51c40ee58bc5a",
+      "published_at": "2026-12-14T19:01+03:00",
+      "via": "windsor"
     },
     {
       "id": "s025",
       "video_id": null,
-      "status": "pending",
+      "status": "manual_sent",
       "format": "oddone",
       "lang": "en",
       "title": "Color Vision Test: Can You Spot the Different Shade? 👁️",
       "palette": "forest",
       "music": "happy",
       "voice": "en-US-EmmaNeural",
-      "md5": "0d621bce0936999195c3a1c2ae240985"
+      "md5": "0d621bce0936999195c3a1c2ae240985",
+      "manual_sent_at": "2026-12-14T19:03+03:00"
     },
     {
       "id": "s021",
@@ -650,7 +653,8 @@
     "UgyM9uKZWKV2uLzorr14AaABAg",
     "Ugz0iPK3DHHVv0E4-ml4AaABAg",
     "UgwTpawDoWXxKycxlB54AaABAg",
-    "UgzeT_D_hG95Z4kslal4AaABAg"
+    "UgzeT_D_hG95Z4kslal4AaABAg",
+    "UgzvJWEaUqMZ46DIIuB4AaABAg"
   ],
   "content_pillars": [
     "Oyna (quiz, bulmaca, bilmece, tahmin)",
