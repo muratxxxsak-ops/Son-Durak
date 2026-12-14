@@ -524,8 +524,8 @@
     },
     {
       "id": "s022",
-      "video_id": null,
-      "status": "manual_sent",
+      "video_id": "zq-3HGWGGDI",
+      "status": "published",
       "format": "illusion",
       "lang": "en",
       "title": "Stare at This Spinning Spiral… Then Watch the Mountains Move 🌀",
@@ -534,7 +534,9 @@
       "voice": "en-US-EmmaNeural",
       "md5": "4004a44b2d615e49883516f8f3772e67",
       "manual_sent_at": "2026-12-12T19:05+03:00",
-      "manual_reminder_at": "2026-12-13T19:04+03:00"
+      "manual_reminder_at": "2026-12-13T19:04+03:00",
+      "published_at": "2026-12-14T14:10+03:00",
+      "upload": "manual (kullanıcı, 14 Aralık)"
     },
     {
       "id": "s020",
