@@ -290,7 +290,7 @@
       "09:00",
       "21:00"
     ],
-    "next_ep": 22,
+    "next_ep": 23,
     "posts": [
       {
         "ep": 1,
@@ -397,13 +397,13 @@
         "ep": 21,
         "media_id": "18106459184054581",
         "posted_at": "2026-12-13T21:09:23+03:00"
+      },
+      {
+        "ep": 22,
+        "media_id": "18112357154563265",
+        "posted_at": "2026-12-14T21:09:00+03:00"
       }
-    ],
-    "last_error": {
-      "ep": 22,
-      "at": "2026-12-14T09:12:00+03:00",
-      "detail": "create_video_post 2 kez başarısız (Instagram 'unexpected error' / 'Unexpected response'); video URL 200, 8.2 MB. Gönderi görünmedi; sonraki çalışma paylaşmadan önce son gönderilerde '22. Bölüm' kontrol etmeli."
-    }
+    ]
   },
   "youtube_paused": "5 Aralık: kullanıcı Apartman 13'ün YouTube'daki tüm bölümlerini sildi. Yeni YouTube yüklemesi yok."
 }
