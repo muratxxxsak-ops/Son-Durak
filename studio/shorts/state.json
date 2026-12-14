@@ -540,7 +540,7 @@
     },
     {
       "id": "s020",
-      "video_id": "5TMYb1n1NN0",
+      "video_id": "-eaWdLu04_A",
       "status": "published",
       "format": "lastball",
       "lang": "en",
@@ -551,12 +551,14 @@
       "race_no": 6,
       "md5": "d617c642488c846677c51c40ee58bc5a",
       "published_at": "2026-12-14T19:01+03:00",
-      "via": "windsor"
+      "via": "windsor",
+      "windsor_reported_id": "5TMYb1n1NN0",
+      "note": "Kanalda bu başlık -eaWdLu04_A (16:18Z) olarak görünüyor; Windsor yanıtındaki 5TMYb1n1NN0 kanal listesinde yok (14 Ara 23:00 kontrolü)"
     },
     {
       "id": "s025",
-      "video_id": null,
-      "status": "manual_sent",
+      "video_id": "LV54SNKDwk4",
+      "status": "published",
       "format": "oddone",
       "lang": "en",
       "title": "Color Vision Test: Can You Spot the Different Shade? 👁️",
@@ -564,7 +566,9 @@
       "music": "happy",
       "voice": "en-US-EmmaNeural",
       "md5": "0d621bce0936999195c3a1c2ae240985",
-      "manual_sent_at": "2026-12-14T19:03+03:00"
+      "manual_sent_at": "2026-12-14T19:03+03:00",
+      "published_at": "2026-12-14T19:03:16+03:00",
+      "via": "manual"
     },
     {
       "id": "s021",
@@ -654,7 +658,9 @@
     "Ugz0iPK3DHHVv0E4-ml4AaABAg",
     "UgwTpawDoWXxKycxlB54AaABAg",
     "UgzeT_D_hG95Z4kslal4AaABAg",
-    "UgzvJWEaUqMZ46DIIuB4AaABAg"
+    "UgzvJWEaUqMZ46DIIuB4AaABAg",
+    "UgzOSZVpqzPSK5NVxFh4AaABAg",
+    "UgxUHT5Gfdcvv5YdOk94AaABAg"
   ],
   "content_pillars": [
     "Oyna (quiz, bulmaca, bilmece, tahmin)",
