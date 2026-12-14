@@ -7,7 +7,7 @@
     "19:00",
     "23:00 (yedek)"
   ],
-  "next_id": 24,
+  "next_id": 27,
   "formats": [
     "quiz",
     "escape",
@@ -24,78 +24,85 @@
     "plinko",
     "marblerace",
     "sumo",
-    "territory"
+    "territory",
+    "growball"
   ],
   "format_scores": {
-    "_note": "2026-12-13 sabah. Skor = video_view_count (ömür boyu). s019 escape (12 Ara 19:03) <24 saat: ön ölçüm, ortalamaya katılmadı. Analytics yalnız s002, s016, s007, s012, s008, s017'de dolu.",
+    "_note": "2026-12-14 sabah. Skor = video_view_count (ömür boyu); engaged/avg_view_pct Windsor analytics (gecikmeli). Hepsi >24 saat.",
     "oddone": {
       "videos": 1,
-      "avg_views": 2429,
-      "likes": 21,
-      "comments": 10,
-      "note": "YENİ LİDER: kullanıcı elle 07:42'de yükledi; en çok izlenme, beğeni ve yorum (izleyiciler skorunu yazıyor)"
+      "avg_views": 2938,
+      "likes": 27,
+      "comments": 12,
+      "engaged_ratio": 0.41,
+      "avg_view_pct": 69.27,
+      "subs_gained": 5,
+      "note": "lider; abone getiren tek format (5)"
     },
     "illusion": {
       "videos": 1,
-      "avg_views": 1418,
+      "avg_views": 1425,
       "likes": 15,
       "comments": 9,
       "engaged_ratio": 0.53,
-      "avg_view_pct": 75.32
+      "avg_view_pct": 75.4,
+      "subs_gained": 1
     },
     "escape": {
-      "videos": 1,
-      "avg_views": 1312,
-      "likes": 11,
+      "videos": 2,
+      "avg_views": 1229,
+      "likes": 16,
+      "comments": 2,
       "engaged_ratio": 0.39,
-      "avg_view_pct": 67.4,
-      "prelim_s019": 1117
+      "avg_view_pct": 67.42
     },
     "marblerace": {
       "videos": 1,
-      "avg_views": 1254,
+      "avg_views": 1265,
       "likes": 3,
-      "comments": 2
+      "comments": 2,
+      "engaged_ratio": 0.33,
+      "avg_view_pct": 90.33
     },
     "lastball": {
       "videos": 1,
-      "avg_views": 1227,
+      "avg_views": 1226,
       "likes": 6,
       "engaged_ratio": 0.4,
-      "avg_view_pct": 63.57
+      "avg_view_pct": 63.51
     },
     "plinko": {
       "videos": 1,
-      "avg_views": 482,
+      "avg_views": 480,
       "likes": 3,
-      "engaged_ratio": 0.1,
-      "avg_view_pct": 64.98,
-      "note": "elle 23:40 yükleme; geç açıldı"
+      "engaged_ratio": 0.11,
+      "avg_view_pct": 64.52,
+      "note": "elle 23:40 yükleme"
     },
     "quiz": {
       "videos": 1,
       "avg_views": 84,
       "likes": 3,
-      "engaged_ratio": 0.28,
-      "avg_view_pct": 62.35
+      "engaged_ratio": 0.29,
+      "avg_view_pct": 64.95
     },
     "explain": {
       "videos": 1,
-      "avg_views": 10,
-      "engaged_ratio": 0.5,
+      "avg_views": 13,
+      "engaged_ratio": 0.33,
       "avg_view_pct": 90.07
+    },
+    "count": {
+      "videos": 1,
+      "avg_views": 10,
+      "likes": 1
     },
     "chat": {
       "videos": 1,
       "avg_views": 9
-    },
-    "count": {
-      "videos": 1,
-      "avg_views": 6,
-      "likes": 1
     }
   },
-  "last_new_format_date": "2026-12-13",
+  "last_new_format_date": "2026-12-14",
   "used": {
     "quiz_questions": [
       "Vücudun en büyük organı (deri)",
@@ -174,6 +181,9 @@
     ],
     "territory": [
       "4 colors (Red/Blue/Yellow/Green) x2 balls, 20x20 board, candy, mountain, seed 2403: Green wins 107 tiles (27%), stable lead changes Red->Green->Yellow->Red->Green @18.2s"
+    ],
+    "growball": [
+      "Every bounce makes the ball bigger — race to target size (seed 2755, Purple, photo finish 100/98/98/84)"
     ]
   },
   "uploads": [
@@ -229,7 +239,7 @@
         "views": 9,
         "likes": 0,
         "comments": 0,
-        "measured_at": "2026-12-13T06:30+03:00"
+        "measured_at": "2026-12-14T06:30+03:00"
       }
     },
     {
@@ -245,11 +255,11 @@
       "published_at": "2026-12-06T16:00+03:00",
       "md5": "ec9ee385c8a5723e10d3f550d1146eb2",
       "stats": {
-        "views": 10,
-        "likes": 0,
+        "views": 13,
+        "likes": 1,
         "comments": 0,
-        "measured_at": "2026-12-13T06:30+03:00",
-        "analytics_views": 6,
+        "measured_at": "2026-12-14T06:30+03:00",
+        "analytics_views": 9,
         "engaged_views": 3,
         "average_view_percentage": 90.07
       }
@@ -270,10 +280,10 @@
         "views": 1312,
         "likes": 11,
         "comments": 0,
-        "measured_at": "2026-12-13T06:30+03:00",
-        "analytics_views": 1308,
-        "engaged_views": 513,
-        "average_view_percentage": 67.4
+        "measured_at": "2026-12-14T06:30+03:00",
+        "analytics_views": 1312,
+        "engaged_views": 516,
+        "average_view_percentage": 67.42
       }
     },
     {
@@ -292,10 +302,10 @@
         "views": 84,
         "likes": 3,
         "comments": 0,
-        "measured_at": "2026-12-13T06:30+03:00",
-        "analytics_views": 78,
-        "engaged_views": 22,
-        "average_view_percentage": 62.35
+        "measured_at": "2026-12-14T06:30+03:00",
+        "analytics_views": 82,
+        "engaged_views": 24,
+        "average_view_percentage": 64.95
       }
     },
     {
@@ -311,10 +321,13 @@
       "md5": "fe989f30c6c694682925925de19df50f",
       "published_at": "2026-12-08T19:00+03:00",
       "stats": {
-        "views": 6,
+        "views": 10,
         "likes": 1,
         "comments": 0,
-        "measured_at": "2026-12-13T06:30+03:00"
+        "measured_at": "2026-12-14T06:30+03:00",
+        "analytics_views": 4,
+        "engaged_views": 2,
+        "average_view_percentage": 11.77
       }
     },
     {
@@ -330,13 +343,13 @@
       "md5": "7c43173ab5d3c213583ac18f7d9c4735",
       "published_at": "2026-12-09T19:00+03:00",
       "stats": {
-        "views": 1227,
+        "views": 1226,
         "likes": 6,
         "comments": 0,
-        "measured_at": "2026-12-13T06:30+03:00",
-        "analytics_views": 1211,
-        "engaged_views": 484,
-        "average_view_percentage": 63.57
+        "measured_at": "2026-12-14T06:30+03:00",
+        "analytics_views": 1218,
+        "engaged_views": 489,
+        "average_view_percentage": 63.51
       }
     },
     {
@@ -352,13 +365,13 @@
       "md5": "caee27d0806010f8f0464071aba7d3d4",
       "published_at": "2026-12-10T18:59+03:00",
       "stats": {
-        "views": 1418,
+        "views": 1425,
         "likes": 15,
         "comments": 9,
-        "measured_at": "2026-12-13T06:30+03:00",
-        "analytics_views": 1339,
-        "engaged_views": 708,
-        "average_view_percentage": 75.32
+        "measured_at": "2026-12-14T06:30+03:00",
+        "analytics_views": 1398,
+        "engaged_views": 737,
+        "average_view_percentage": 75.4
       }
     },
     {
@@ -432,13 +445,13 @@
       "uploaded_by": "user_manual",
       "note_fix": "10 Ara: etiketler eklendi, kategori 24 yapıldı",
       "stats": {
-        "views": 482,
+        "views": 480,
         "likes": 3,
         "comments": 0,
-        "measured_at": "2026-12-13T06:30+03:00",
-        "analytics_views": 167,
-        "engaged_views": 17,
-        "average_view_percentage": 64.98
+        "measured_at": "2026-12-14T06:30+03:00",
+        "analytics_views": 172,
+        "engaged_views": 19,
+        "average_view_percentage": 64.52
       }
     },
     {
@@ -455,10 +468,13 @@
       "md5": "18c81e0e3f78ae7a6d2adeb3a529c1be",
       "published_at": "2026-12-11T19:01+03:00",
       "stats": {
-        "views": 1254,
+        "views": 1265,
         "likes": 3,
         "comments": 2,
-        "measured_at": "2026-12-13T06:30+03:00"
+        "measured_at": "2026-12-14T06:30+03:00",
+        "analytics_views": 1242,
+        "engaged_views": 406,
+        "average_view_percentage": 90.33
       }
     },
     {
@@ -476,10 +492,13 @@
       "published_at": "2026-12-12T07:42+03:00",
       "via": "manual",
       "stats": {
-        "views": 2429,
-        "likes": 21,
-        "comments": 10,
-        "measured_at": "2026-12-13T06:30+03:00"
+        "views": 2938,
+        "likes": 27,
+        "comments": 12,
+        "measured_at": "2026-12-14T06:30+03:00",
+        "analytics_views": 1273,
+        "engaged_views": 527,
+        "average_view_percentage": 69.27
       }
     },
     {
@@ -497,10 +516,10 @@
       "published_at": "2026-12-12T19:03+03:00",
       "via": "windsor",
       "stats": {
-        "views": 1117,
+        "views": 1146,
         "likes": 5,
         "comments": 2,
-        "measured_at": "2026-12-13T06:30+03:00"
+        "measured_at": "2026-12-14T06:30+03:00"
       }
     },
     {
@@ -592,6 +611,23 @@
       "voice": "en-US-AndrewNeural",
       "race_no": 9,
       "md5": "338bd6e289e1ac0cda6e358c4ee7f825"
+    },
+    {
+      "id": "s026",
+      "video_id": null,
+      "status": "pending",
+      "format": "growball",
+      "lang": "en",
+      "title": "Every Bounce Makes It Bigger: Which Color Wins? · Color Race #10",
+      "palette": "sunset",
+      "music": "none",
+      "voice": "bm_lewis",
+      "race_no": 10,
+      "seed_used": 2755,
+      "winner": "Purple",
+      "duration_s": 19.6,
+      "produced_at": "2026-12-14",
+      "md5": "cb9b6eab26a36baccb3fb6a492c04031"
     }
   ],
   "note": "5 Aralık: kanal sadece İngilizce (kullanıcı). Anlık paylaşım; üretim 06:07, paylaşım 13/16/19/22/01/04.",
@@ -692,7 +728,13 @@
         }
       },
       "produced_at": "2026-12-12",
-      "thumb_set": true
+      "thumb_set": true,
+      "stats": {
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "measured_at": "2026-12-14T06:30+03:00"
+      }
     },
     {
       "id": "L002",
@@ -803,14 +845,14 @@
       },
       "produced_at": "2026-12-12",
       "stats": {
-        "views": 8,
+        "views": 9,
         "likes": 0,
         "comments": 0,
-        "measured_at": "2026-12-13T06:30+03:00"
+        "measured_at": "2026-12-14T06:30+03:00"
       }
     }
   ],
-  "race_no": 10,
+  "race_no": 11,
   "race_wins": {
     "Green": 3,
     "White": 3,
@@ -826,9 +868,11 @@
       "6 s020": "Yellow",
       "7 s021": "Pink",
       "8 s023": "White",
-      "9 s024": "Green"
+      "9 s024": "Green",
+      "10 s026": "Purple"
     },
-    "_note": "#1-3 numarasız yayınlandı (race_no=4'ten geriye sayıldı). Kazananlar simülasyondan; #4-7 henüz yayında değil, sayaç üretim sırasına göre."
+    "_note": "#1-3 numarasız yayınlandı (race_no=4'ten geriye sayıldı). Kazananlar simülasyondan; #4-7 henüz yayında değil, sayaç üretim sırasına göre.",
+    "Purple": 1
   },
   "growth": {
     "goal": {
@@ -869,6 +913,14 @@
       "long_hours": "~0 (L002: 8 izlenme)",
       "long_goal": 4000,
       "shorts_views_total": 9348,
+      "shorts_goal_90d": 10000000
+    },
+    "progress_2026_12_14": {
+      "subs": 7,
+      "subs_goal": 1000,
+      "long_hours": "~0 (L001: 2, L002: 9 izlenme)",
+      "long_goal": 4000,
+      "shorts_views_total": 9908,
       "shorts_goal_90d": 10000000
     }
   }
