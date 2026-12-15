@@ -1,0 +1,64 @@
+{
+  "id": "s028",
+  "format": "oddone",
+  "lang": "en",
+  "voice": "af_jessica",
+  "rate": "+10%",
+  "palette": "candy",
+  "music": "chill",
+  "seed": 2803,
+  "bg_style": "dots",
+  "timer": 5,
+  "title": "Find the Hidden Letter in 5 Seconds 👀 Only Sharp Eyes Get 3/3",
+  "hook_big": "FIND THE F",
+  "hook": "One letter is hiding in plain sight. Level 3 fools almost everyone.",
+  "hook_say": "One letter is hiding in every grid. You get five seconds. Level three fools almost everyone.",
+  "found_say": "Got it!",
+  "levels": [
+    {
+      "base": "E",
+      "odd": "F",
+      "cols": 8,
+      "rows": 11,
+      "label": "LEVEL 1",
+      "task": "Find the F",
+      "say": "Level one. Find the F."
+    },
+    {
+      "base": "6",
+      "odd": "b",
+      "cols": 9,
+      "rows": 13,
+      "label": "LEVEL 2",
+      "task": "Find the b",
+      "say": "Level two. Find the small b."
+    },
+    {
+      "base": "d",
+      "odd": "cl",
+      "cols": 9,
+      "rows": 14,
+      "label": "LEVEL 3",
+      "task": "Find \"cl\"",
+      "say": "Level three. Find the letters c, l.",
+      "scale": 0.7
+    }
+  ],
+  "outro_big": "?/3",
+  "outro": "Be honest: how many did you find? Comment your score!",
+  "outro_say": "Be honest. How many did you find? Comment your score!",
+  "sub_text": "New brain test every day",
+  "description": "Three letter grids, five seconds each. One letter is different in every grid, and Level 3 fools almost everyone. How many did you find?\nSubscribe for a new brain test every day 🔔\n\n#findtheoddoneout #eyetest #braintest #puzzle",
+  "tags": [
+    "find the odd one out",
+    "find the hidden letter",
+    "eye test",
+    "brain test",
+    "visual puzzle",
+    "brain teaser",
+    "shorts"
+  ],
+  "category_id": "24",
+  "sub_y": 1540,
+  "sub_at": 31.0
+}
