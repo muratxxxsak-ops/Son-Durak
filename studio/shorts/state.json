@@ -617,8 +617,8 @@
     },
     {
       "id": "s021",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "EOfPpqXIhrc",
+      "status": "published",
       "format": "plinko",
       "lang": "en",
       "title": "Plinko Jackpot Race: 100 Points in the Middle · Color Race #7",
@@ -626,12 +626,14 @@
       "music": "none",
       "voice": "en-GB-SoniaNeural",
       "race_no": 7,
-      "md5": "e9333810b5d7c2f71b529fdcfc3c44c8"
+      "md5": "e9333810b5d7c2f71b529fdcfc3c44c8",
+      "published_at": "2026-12-15T19:02+03:00",
+      "via": "windsor"
     },
     {
       "id": "s028",
       "video_id": null,
-      "status": "pending",
+      "status": "manual_sent",
       "format": "oddone",
       "lang": "en",
       "title": "Find the Hidden Letter in 5 Seconds 👀 Only Sharp Eyes Get 3/3",
@@ -640,7 +642,8 @@
       "voice": "af_jessica",
       "duration_s": 34.8,
       "produced_at": "2026-12-15",
-      "md5": "6cfe1197bda41d1343191d620ddb4bd6"
+      "md5": "6cfe1197bda41d1343191d620ddb4bd6",
+      "manual_sent_at": "2026-12-15T19:05+03:00"
     },
     {
       "id": "s023",
@@ -736,7 +739,8 @@
     "UgzeT_D_hG95Z4kslal4AaABAg",
     "UgzvJWEaUqMZ46DIIuB4AaABAg",
     "UgzOSZVpqzPSK5NVxFh4AaABAg",
-    "UgxUHT5Gfdcvv5YdOk94AaABAg"
+    "UgxUHT5Gfdcvv5YdOk94AaABAg",
+    "UgxZa-4n7ZRHN4KR6YN4AaABAg"
   ],
   "content_pillars": [
     "Oyna (quiz, bulmaca, bilmece, tahmin)",
