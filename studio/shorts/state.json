@@ -662,8 +662,8 @@
     },
     {
       "id": "s023",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "lC0hppyZ6TU",
+      "status": "published",
       "format": "sumo",
       "lang": "en",
       "title": "Sumo Ball Battle: Last Color on the Shrinking Ring Wins · Color Race #8",
@@ -671,7 +671,9 @@
       "music": "none",
       "voice": "en-US-AvaNeural",
       "md5": "79b838415bb5de7d78b048656cb0f88c",
-      "race_no": 8
+      "race_no": 8,
+      "published_at": "2026-12-16T19:01+03:00",
+      "via": "windsor"
     },
     {
       "id": "s029",
