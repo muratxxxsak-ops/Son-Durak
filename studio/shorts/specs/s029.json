@@ -1,0 +1,69 @@
+{
+  "id": "s029",
+  "format": "spotdiff",
+  "lang": "en",
+  "voice": "am_liam",
+  "rate": "+10%",
+  "palette": "ocean",
+  "music": "mystery",
+  "seed": 2911,
+  "bg_style": "blobs",
+  "title": "Spot the Difference: 3 Changes in 7 Seconds 👀 Round 2 Is Sneaky",
+  "hook_big": "SPOT 3 DIFFERENCES",
+  "hook": "Picture B has 3 changes. You get 7 seconds. Go!",
+  "hook_say": "Picture B has three changes. You get seven seconds. Go!",
+  "found_say": "Here they are!",
+  "rounds": [
+    {
+      "label": "ROUND 1",
+      "task": "EASY",
+      "say": "Round one. Find three.",
+      "cols": 5,
+      "rows": 3,
+      "diffs": [
+        "color",
+        "missing",
+        "shape"
+      ],
+      "time": 7,
+      "found_say": "Did you get all three?"
+    },
+    {
+      "label": "ROUND 2",
+      "task": "SNEAKY",
+      "say": "Round two. Way sneakier.",
+      "cols": 6,
+      "rows": 4,
+      "diffs": [
+        "size",
+        "color",
+        "extra"
+      ],
+      "time": 7,
+      "hard": true,
+      "card": [
+        246,
+        250,
+        255
+      ],
+      "found_say": "The tiny dot fools everyone."
+    }
+  ],
+  "outro_big": "?/6",
+  "outro": "How many did you find out of 6? Comment your score!",
+  "outro_say": "How many did you find out of six? Comment your score!",
+  "sub_text": "New eye test every day",
+  "description": "Two pictures, three differences each, seven seconds per round. Round 2 is way sneakier. How many did you find out of 6?\nSubscribe for a new eye test every day 🔔\n\n#spotthedifference #eyetest #braintest #puzzle",
+  "tags": [
+    "spot the difference",
+    "find the difference",
+    "eye test",
+    "brain test",
+    "visual puzzle",
+    "attention test",
+    "shorts"
+  ],
+  "category_id": "24",
+  "sub_y": 1620,
+  "sub_at": 27.7
+}
