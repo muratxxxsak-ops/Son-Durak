@@ -55,6 +55,7 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 | `territory` | Color Race ailesi, yeni mekanik: "Color Takeover" — 4 renkli karo tahta, her top sadece kendi renginde ilerler, çarptığı karoyu kendi rengine boyayıp geri seker; süre bitince en çok karo kazanır; canlı % çubuğu, lider değişimi, hepsi simülasyondan (13 Aralık) | 20–25 sn | EN |
 | `growball` | Color Race ailesi, yeni mekanik: "Every Bounce Makes It Bigger" — yerçekimli yuvarlak arenada her duvar sekişi topu büyütür, büyük top küçüğü iter; hedef boyuta (%100) ilk ulaşan kazanır; canlı boyut çubukları, lider değişimi, hepsi simülasyondan (14 Aralık) | 18–22 sn | EN |
 | `oddone` mode `shade` | Renk görme testi: aynı renkte noktalar arasında tonu biraz farklı olanı bul, seviye seviye fark küçülür (13 Aralık, en iyi format oddone'a yatırım) | 30–32 sn | EN |
+| `lavarise` | Color Race ailesi, yeni mekanik: "Rising Lava Tower" — taş kulede kırık çıkıntılar arasında seken toplar, alttan hızlanarak yükselen lav; lavın değdiği çıkıntı erir, lava düşen top elenir, son kalan kazanır; her şey simülasyondan (17 Aralık) | 20–24 sn | EN |
 
 **Sıradaki formatlar (her gün en az 1 yeni format ya da büyük varyant eklenecek):**
 - `wyr`: "hangisini seçerdin" oylaması
@@ -66,7 +67,7 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 - `story60`: 60 saniyelik ters köşeli anlatı (illüstrasyonlu)
 - `satisfying2`: farklı fizik simülasyonları (yükselen toplar, domino, sarkaçlar)
 - `timer`: "10.00'da durdur" refleks oyunu
-- (14 Aralık haftalık tarama: misket/düşen top videoları 2026'da da "izlemeden duramama" türü olarak öne çıkıyor) Color Race adayları: `splitball` (her çarpışmada çoğalan toplar, en kalabalık renk kazanır), `lavarise` (yükselen lavdan kaçış kulesi), `gates` (dönen kapılardan geçen eleme hunisi), `maze` (labirentten ilk çıkan)
+- (14 Aralık haftalık tarama: misket/düşen top videoları 2026'da da "izlemeden duramama" türü olarak öne çıkıyor) Color Race adayları: `splitball` (her çarpışmada çoğalan toplar, en kalabalık renk kazanır), `gates` (dönen kapılardan geçen eleme hunisi), `maze` (labirentten ilk çıkan)
 
 ## 3. Çeşitlilik kuralları (her gün)
 - **Kesin kural (kullanıcı, 5 Aralık): her video bir öncekinden farklı olur, aynı video asla iki kez paylaşılmaz.** `check_unique.py` her yüklemeden önce bunu denetler: aynı dosya, aynı başlık, tekrar eden içerik, son 30 videoda kullanılmış stil kombinasyonu ya da önceki videoyla aynı format varsa yüklemeyi engeller.

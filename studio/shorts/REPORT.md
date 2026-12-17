@@ -1,5 +1,19 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2026-12-17 (perşembe sabah üretimi)
+- **Dün paylaşılan (16 Aralık):** 19:01 s023 sumo "Sumo Ball Battle: Last Color on the Shrinking Ring Wins · Color Race #8" (lC0hppyZ6TU, Windsor). s028 oddone harf seti (`manual_sent`, 15 Aralık) kanalda hâlâ görünmüyor.
+- **Veri (06:20, ömür boyu izlenme):** **s006 oddone 3.068 / 30 beğeni / 12 yorum / +5 abone** · s008 illusion 1.427 · s002 escape 1.313 · s022 illusion 1.307 · s025 oddone shade 1.293 · s018 marblerace 1.270 · s019 escape 1.265 · s016 lastball 1.227 · s020 lastball 1.218 · **s023 sumo 957 / 3 yorum (~14 saat)** · s021 plinko 524 · s017 plinko 482 · s007 quiz 86 · s012 explain 17 · s015 count 12 · L002 uzun 12 · s009 chat 10 · L001 uzun 7.
+- **Analytics geri geldi (kısmen):** s022 spiral engaged %39, ort. izlenme %62, +1 abone · s025 shade engaged %27, ort. %60 · s020 lastball engaged %34, ort. %69. s021 ve s023 hâlâ boş.
+- **En iyi:** s006 oddone (lider, artık günde birkaç izlenme). Dünkü s023 sumo ilk 14 saatte 957 ve 3 yorum (renk yarışlarında en çok yorum alan başlangıç). **En kötü:** plinko ailesi (482 · 524) — park edilmeye aday.
+- **Yorumlar:** Son 7 günün 15 üst düzey yorumunun hepsi yanıtlı (s023 "Green" dün gece yanıtlanmış); yeni yanıt gerekmedi, spam yok.
+- **Hedefe ilerleme:** abone **10** / 1.000 · uzun video izlenme saati ~0 / 4.000 · Shorts toplam izlenme ~15.476 / 10M (90 gün).
+- **Kuyruğa eklenen (1 yeni, kuyruk 6 pending + 1 manual_sent):** sıra = s029 spotdiff → s024 territory (#9) → **s030 lavarise (#12)** → s014 stroop → s026 growball (#10) → s027 splitball (#11). check_unique OK.
+  - s030 · **lavarise (YENİ FORMAT)** · lava/mountain(Grieg) · bm_daniel (Kokoro) · 21,2 sn · "The Lava Is Rising! Last Color Above It Wins · Color Race #12" · erime sırası Cyan (8,5 sn), Lime (9,6), Pink (14,8), White (17,6) → **Blue kazanıyor**.
+- **Yeni format: `lavarise`** — taş kule, 6 sıra kırık çıkıntı (her sırada 2 boşluk), 5 top yerçekimiyle seker; alttan lav hızlanarak yükselir, lavın kapladığı çıkıntı kızarıp erir, lava değen top "X MELTED!" ile elenir, son kalan kazanır. Sağda lav seviyesi göstergesi, altta canlı durum (çarpı + sıra), "ABOVE THE LAVA: n". Tohum seçimi: bitiş 16,5–20 sn, ilk erime ≥4 sn, erimeler arası ≥1 sn, son ikili ≥1,5 sn düello. `formats/lavarise.py`.
+- **Karar:** Kuyrukta yalnızca 5 bekleyen vardı → 1 video (günün yeni formatı). GROWTH §5'e göre kuyrukta en az 4 Renk Yarışı olsun diye yeni format Color Race ailesinden; aynı mekanik art arda gelmesin diye territory ile stroop arasına kondu. Yarış numaraları yayın sırasından farklı (#9 → #12 → #10 → #11) — seri numarası rozet amaçlı, izleyici etkisi düşük; sonraki üretimlerde sıraya göre numaralanacak.
+- **Öğrenilenler:** Renk yarışları 1.200–1.300 bandında tavan yapıyor; göz/dikkat (oddone, illusion) hâlâ tek abone kaynağı (+5, +1, +1). Sumo'nun 3 yorumu "renk seç" kancasının yorum getirebildiğini gösteriyor. Plinko iki kez 550'nin altında: 3 gün kuralına göre plinko park edilmeli (bir sonraki göz/dikkat ya da rampa/lav tipi yarış öncelikli).
+- **Sorunlar:** s028 elle paketi 2 gündür yüklenmedi (kullanıcıya hatırlatılabilir). Windsor analytics son 2 videoda boş.
+
 ## 2026-12-16 (çarşamba sabah üretimi)
 - **Dün paylaşılan (15 Aralık):** 19:00 s021 plinko jackpot "Plinko Jackpot Race: 100 Points in the Middle · Color Race #7" (EOfPpqXIhrc, Windsor). s028 oddone harf seti elle paylaşım paketiyle gönderildi (`manual_sent`), kanalda henüz görünmüyor.
 - **Veri (06:20, ömür boyu izlenme):** **s006 oddone 3.065 / 29 beğeni / 12 yorum / +5 abone** · s008 illusion 1.425 · s002 escape 1.312 · s018 marblerace 1.269 (ort. izlenme %89) · s019 escape 1.255 · s016 lastball 1.226 · s022 illusion 1.173 · s025 oddone shade 1.044 · s020 lastball 1.030 · s017 plinko 480 · **s021 plinko 276 (~14 saat)** · s007 quiz 85 · s012 explain 16 · L002 uzun 11 · s015 count 11 · s009 chat 9 · L001 uzun 5.
