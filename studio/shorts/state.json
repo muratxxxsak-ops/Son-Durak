@@ -688,7 +688,7 @@
     {
       "id": "s028",
       "video_id": null,
-      "status": "manual_sent",
+      "status": "pending",
       "format": "oddone",
       "lang": "en",
       "title": "Find the Hidden Letter in 5 Seconds 👀 Only Sharp Eyes Get 3/3",
@@ -698,7 +698,8 @@
       "duration_s": 34.8,
       "produced_at": "2026-12-15",
       "md5": "6cfe1197bda41d1343191d620ddb4bd6",
-      "manual_sent_at": "2026-12-15T19:05+03:00"
+      "manual_sent_at": "2026-12-15T19:05+03:00",
+      "note_reverted": "2026-12-17T23:00+03:00: manual_sent 2 günü geçti, kanalda yok (§13) → pending; yüklemeden önce kanal başlık kontrolü yapılır"
     },
     {
       "id": "s023",
