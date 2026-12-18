@@ -1,0 +1,64 @@
+{
+  "id": "s031",
+  "format": "shellgame",
+  "lang": "en",
+  "voice": "af_heart",
+  "rate": "+10%",
+  "palette": "mint",
+  "music": "happy",
+  "seed": 3107,
+  "bg_style": "dots",
+  "ball_name": "BLUE BALL",
+  "title": "Follow the Ball: Which Cup Is It Under? 👀 Round 3 Is Insane",
+  "hook_big": "FOLLOW THE BALL",
+  "hook": "Keep your eyes on the blue ball. Round 3 swaps two pairs at once!",
+  "hook_say": "Keep your eyes on the blue ball. Round three is insane!",
+  "rounds": [
+    {
+      "label": "ROUND 1",
+      "task": "EASY",
+      "say": "Round one. Watch closely.",
+      "cups": 3,
+      "swaps": 5,
+      "swap_dur": 0.45,
+      "time": 2.5
+    },
+    {
+      "label": "ROUND 2",
+      "task": "FAST",
+      "say": "Round two. Faster!",
+      "cups": 3,
+      "swaps": 7,
+      "swap_dur": 0.36,
+      "time": 2.5
+    },
+    {
+      "label": "ROUND 3",
+      "task": "4 CUPS",
+      "say": "Round three. Four cups!",
+      "cups": 4,
+      "swaps": 8,
+      "swap_dur": 0.3,
+      "double": true,
+      "time": 2.5
+    }
+  ],
+  "outro_big": "?/3",
+  "outro": "How many did you track out of 3? Comment your score!",
+  "outro_say": "How many did you track out of three? Comment your score!",
+  "sub_text": "New eye test every day",
+  "description": "Three rounds of the shell game: one blue ball, the cups shuffle faster every round, and round 3 swaps two pairs at once. How many did you track out of 3?\nSubscribe for a new eye test every day 🔔\n\n#followtheball #shellgame #eyetest #braintest",
+  "tags": [
+    "follow the ball",
+    "shell game",
+    "which cup",
+    "cup game",
+    "eye test",
+    "brain test",
+    "attention test",
+    "shorts"
+  ],
+  "category_id": "24",
+  "sub_y": 1620,
+  "sub_at": 31.5
+}

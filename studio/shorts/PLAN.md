@@ -56,11 +56,11 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 | `growball` | Color Race ailesi, yeni mekanik: "Every Bounce Makes It Bigger" — yerçekimli yuvarlak arenada her duvar sekişi topu büyütür, büyük top küçüğü iter; hedef boyuta (%100) ilk ulaşan kazanır; canlı boyut çubukları, lider değişimi, hepsi simülasyondan (14 Aralık) | 18–22 sn | EN |
 | `oddone` mode `shade` | Renk görme testi: aynı renkte noktalar arasında tonu biraz farklı olanı bul, seviye seviye fark küçülür (13 Aralık, en iyi format oddone'a yatırım) | 30–32 sn | EN |
 | `lavarise` | Color Race ailesi, yeni mekanik: "Rising Lava Tower" — taş kulede kırık çıkıntılar arasında seken toplar, alttan hızlanarak yükselen lav; lavın değdiği çıkıntı erir, lava düşen top elenir, son kalan kazanır; her şey simülasyondan (17 Aralık) | 20–24 sn | EN |
+| `shellgame` | Göz/dikkat ailesi, yeni format: "Follow the Ball" bardak oyunu — top bir bardağın altında gösterilir, bardaklar her turda hızlanarak karışır (3. turda 4 bardak, iki çift aynı anda yer değiştirir), geri sayım, boş bardaklar tek tek kalkar (pop), doğru bardak ding + crunch; cevap tohumdan simüle edilen takas listesinden (18 Aralık) | 30–35 sn | EN |
 
 **Sıradaki formatlar (her gün en az 1 yeni format ya da büyük varyant eklenecek):**
 - `wyr`: "hangisini seçerdin" oylaması
 - `count` varyantı: üçgen sayma (cevap yine koddan hesaplanmalı)
-- `spotdiff`: iki resim arasında 3 farkı bul (7 Aralık haftalık trend taraması)
 - `emoji`: emojilerden film/kelime tahmini (7 Aralık haftalık trend taraması)
 - `flag`: bayrak/harita tahmini
 - `race`: veri yarışı (doğrulanmış veriyle)
