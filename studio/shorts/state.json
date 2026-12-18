@@ -692,7 +692,7 @@
     {
       "id": "s028",
       "video_id": null,
-      "status": "pending",
+      "status": "manual_sent",
       "format": "oddone",
       "lang": "en",
       "title": "Find the Hidden Letter in 5 Seconds 👀 Only Sharp Eyes Get 3/3",
@@ -702,7 +702,7 @@
       "duration_s": 34.8,
       "produced_at": "2026-12-15",
       "md5": "6cfe1197bda41d1343191d620ddb4bd6",
-      "manual_sent_at": "2026-12-15T19:05+03:00",
+      "manual_sent_at": "2026-12-18T19:05+03:00",
       "note_reverted": "2026-12-17T23:00+03:00: manual_sent 2 günü geçti, kanalda yok (§13) → pending; yüklemeden önce kanal başlık kontrolü yapılır"
     },
     {
@@ -748,8 +748,8 @@
     },
     {
       "id": "s024",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "R2h0DvdvwFc",
+      "status": "published",
       "format": "territory",
       "lang": "en",
       "title": "Color Takeover: Which Color Owns the Board? · Color Race #9",
@@ -757,7 +757,9 @@
       "music": "none",
       "voice": "en-US-AndrewNeural",
       "race_no": 9,
-      "md5": "338bd6e289e1ac0cda6e358c4ee7f825"
+      "md5": "338bd6e289e1ac0cda6e358c4ee7f825",
+      "published_at": "2026-12-18T19:02+03:00",
+      "upload": "windsor"
     },
     {
       "id": "s031",
