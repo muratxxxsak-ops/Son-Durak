@@ -57,6 +57,7 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 | `oddone` mode `shade` | Renk görme testi: aynı renkte noktalar arasında tonu biraz farklı olanı bul, seviye seviye fark küçülür (13 Aralık, en iyi format oddone'a yatırım) | 30–32 sn | EN |
 | `lavarise` | Color Race ailesi, yeni mekanik: "Rising Lava Tower" — taş kulede kırık çıkıntılar arasında seken toplar, alttan hızlanarak yükselen lav; lavın değdiği çıkıntı erir, lava düşen top elenir, son kalan kazanır; her şey simülasyondan (17 Aralık) | 20–24 sn | EN |
 | `shellgame` | Göz/dikkat ailesi, yeni format: "Follow the Ball" bardak oyunu — top bir bardağın altında gösterilir, bardaklar her turda hızlanarak karışır (3. turda 4 bardak, iki çift aynı anda yer değiştirir), geri sayım, boş bardaklar tek tek kalkar (pop), doğru bardak ding + crunch; cevap tohumdan simüle edilen takas listesinden (18 Aralık) | 30–35 sn | EN |
+| `maze` | Color Race ailesi, yeni format: "Maze Race" — 15×15 labirent, 4 top köşelerden altın merkeze yarışır; her top kendi başına keşfeder (kavşakta denemediği rastgele yolu seçer, çıkmazda geri döner), güncel rota kalın çizgi, terk edilen çıkmazlar soluk kare; canlı "steps to the center" (gerçek en kısa yol mesafesi), lider değişimi; her şey tohumlu simülasyondan (19 Aralık) | 20–23 sn | EN |
 
 **Sıradaki formatlar (her gün en az 1 yeni format ya da büyük varyant eklenecek):**
 - `wyr`: "hangisini seçerdin" oylaması
@@ -67,7 +68,7 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 - `story60`: 60 saniyelik ters köşeli anlatı (illüstrasyonlu)
 - `satisfying2`: farklı fizik simülasyonları (yükselen toplar, domino, sarkaçlar)
 - `timer`: "10.00'da durdur" refleks oyunu
-- (14 Aralık haftalık tarama: misket/düşen top videoları 2026'da da "izlemeden duramama" türü olarak öne çıkıyor) Color Race adayları: `splitball` (her çarpışmada çoğalan toplar, en kalabalık renk kazanır), `gates` (dönen kapılardan geçen eleme hunisi), `maze` (labirentten ilk çıkan)
+- (14 Aralık haftalık tarama: misket/düşen top videoları 2026'da da "izlemeden duramama" türü olarak öne çıkıyor) Color Race adayları: `gates` (dönen kapılardan geçen eleme hunisi); `splitball` ve `maze` yapıldı
 
 ## 3. Çeşitlilik kuralları (her gün)
 - **Kesin kural (kullanıcı, 5 Aralık): her video bir öncekinden farklı olur, aynı video asla iki kez paylaşılmaz.** `check_unique.py` her yüklemeden önce bunu denetler: aynı dosya, aynı başlık, tekrar eden içerik, son 30 videoda kullanılmış stil kombinasyonu ya da önceki videoyla aynı format varsa yüklemeyi engeller.

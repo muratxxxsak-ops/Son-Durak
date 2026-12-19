@@ -1,0 +1,78 @@
+{
+  "id": "s032",
+  "format": "maze",
+  "lang": "en",
+  "voice": "am_echo",
+  "rate": "+8%",
+  "palette": "paper",
+  "music": "none",
+  "seed": 1580,
+  "race_no": 13,
+  "title": "Maze Race: Which Color Reaches the Center First? · Color Race #13",
+  "description": "Comment your color BEFORE it starts! New race every day.\nSubscribe so you never miss a race 🔔\n\nFour balls start in the four corners of a maze and race to the golden square in the middle. Nobody knows the way: at every junction each ball picks a random path it hasn't tried, and at every dead end it has to turn back. The numbers show how many steps each color really is from the center. Every turn comes from the simulation.\n\nFull tournament on our channel 🏆\n\n#colorrace #mazerace #satisfying #marblerace",
+  "tags": [
+    "maze race",
+    "ball maze",
+    "color race",
+    "which color wins",
+    "maze escape",
+    "satisfying",
+    "ball race",
+    "pick your color",
+    "shorts"
+  ],
+  "category_id": "24",
+  "hook": "MAZE RACE: FIRST TO THE CENTER!",
+  "hook_sub": "PICK YOUR COLOR NOW!",
+  "hook_say": "Four balls, one maze, and nobody knows the way. Every dead end means turning back. First ball to reach the golden center wins. Pick your color!",
+  "balls": [
+    {
+      "name": "Red",
+      "color": [
+        240,
+        50,
+        60
+      ]
+    },
+    {
+      "name": "Green",
+      "color": [
+        40,
+        190,
+        90
+      ]
+    },
+    {
+      "name": "Yellow",
+      "color": [
+        255,
+        200,
+        0
+      ]
+    },
+    {
+      "name": "Blue",
+      "color": [
+        50,
+        110,
+        245
+      ]
+    }
+  ],
+  "grid": 15,
+  "loops": 0.06,
+  "speed": 7,
+  "end_window": [
+    16,
+    21
+  ],
+  "min_lead_changes": 3,
+  "close_finish": 4,
+  "melody": "canon",
+  "transpose": -12,
+  "win_text": "{name} WINS THE MAZE!",
+  "cta": "Did YOUR color find the way first?",
+  "bonus": "Bonus: which color gets lost the longest next time? Comment!",
+  "sub_text": "New color race every day",
+  "sub_y": 445
+}

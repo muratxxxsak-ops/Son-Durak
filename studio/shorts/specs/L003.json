@@ -1,0 +1,337 @@
+{
+ "id": "L003",
+ "title": "30 Optical Illusions That Break Your Brain 🧠 Count How Many Fool You",
+ "voice": "af_nicole",
+ "rate": "+0%",
+ "seed": 1903,
+ "intro_say": "Thirty optical illusions, and every one of them is designed to fool your brain. Here's the game: every time you get fooled, give yourself one point. At the end, write your score in the comments. Ready? Let's go.",
+ "check_say": "Score check! That's {n} illusions. How many fooled you so far? Remember your number. And if you're enjoying this, subscribe for new illusion videos every week.",
+ "outro_say": "That's all thirty! So, what's your score out of thirty? And which illusion got you the hardest? Tell me in the comments. Subscribe for more videos that break your brain. See you next time!",
+ "illusions": [
+  {
+   "fn": "cafe_wall",
+   "title": "The Café Wall",
+   "q": "Are the gray lines tilted?",
+   "say_q": "Look at the gray lines between the rows of tiles. Are they tilted, or straight?",
+   "look": 7,
+   "ans": "All perfectly straight",
+   "say_r": "Every gray line is perfectly straight and parallel. The shifted black and white tiles create tiny wedge shapes at each edge, and your brain adds them up into a tilt. When the tiles line up, the tilt disappears."
+  },
+  {
+   "fn": "ebbinghaus",
+   "title": "Ebbinghaus Circles",
+   "q": "Which orange circle is bigger?",
+   "say_q": "Two orange circles. Which one is bigger, left or right?",
+   "look": 6,
+   "ans": "Exactly the same size",
+   "say_r": "They are exactly the same size. Your brain judges size by comparing with the neighbors. Next to giant circles, the left one looks small. Next to tiny ones, the right one looks big."
+  },
+  {
+   "fn": "scint_grid",
+   "title": "The Scintillating Grid",
+   "q": "Count the black dots.",
+   "say_q": "Try to count the black dots on the white circles.",
+   "look": 7,
+   "ans": "There are ZERO black dots",
+   "say_r": "There are no black dots at all. Every circle is pure white. The dark spots flash only where you are not looking directly, because of how the cells in your eye compare light with their surroundings."
+  },
+  {
+   "fn": "shepard",
+   "title": "Shepard's Tables",
+   "q": "Which tabletop is longer?",
+   "say_q": "Two tables. Which tabletop is longer and thinner?",
+   "look": 7,
+   "ans": "Same shape, just rotated",
+   "say_r": "Here's the shocker: both tabletops are the exact same shape, only rotated. Watch the red outline turn and land perfectly on the other table. The legs make your brain read them as 3D, and it stretches the one pointing away from you."
+  },
+  {
+   "fn": "lilac",
+   "title": "The Lilac Chaser",
+   "q": "Stare at the cross. What do you see?",
+   "say_q": "Stare at the black cross in the middle, and keep your eyes there for fifteen seconds.",
+   "look": 15,
+   "ans": "No green dot exists",
+   "say_r": "Did you see a green dot running around the circle, while the pink dots faded away? There is no green dot. Each pink dot just disappears for a moment. Staring makes the steady pink fade from view, and the empty gap leaves a green afterimage.",
+   "stare": true
+  },
+  {
+   "fn": "muller_lyer",
+   "title": "Müller-Lyer Lines",
+   "q": "Which line is longer?",
+   "say_q": "Which horizontal line is longer, the top one or the bottom one?",
+   "look": 6,
+   "ans": "Exactly the same length",
+   "say_r": "They are exactly the same length. The fins pointing outward make the bottom line feel stretched, and the arrowheads pinch the top one. Scientists still debate exactly why it works, but almost everyone falls for it."
+  },
+  {
+   "fn": "squares",
+   "title": "The Two Grays",
+   "q": "Which gray square is darker?",
+   "say_q": "Which gray square is darker, left or right?",
+   "look": 6,
+   "ans": "Both are the same gray",
+   "say_r": "Both squares are exactly the same gray. On a dark background, gray looks lighter. On a light background, it looks darker. Your brain judges brightness by contrast, not by the real amount of light."
+  },
+  {
+   "fn": "kanizsa",
+   "title": "Kanizsa's Triangle",
+   "q": "How many triangles do you see?",
+   "say_q": "How many white triangles can you see?",
+   "look": 6,
+   "ans": "No triangle is drawn",
+   "say_r": "There is no white triangle drawn here at all. Your brain sees the missing slices lining up and fills in the edges of a shape that is not there. Turn the pieces, and it vanishes."
+  },
+  {
+   "fn": "zollner",
+   "title": "The Zöllner Lines",
+   "q": "Are the long lines parallel?",
+   "say_q": "Are the long black lines parallel to each other?",
+   "look": 7,
+   "ans": "All parallel",
+   "say_r": "Every long line is perfectly parallel. The short crossing marks change the angle your brain sees, so the lines seem to lean toward and away from each other. Remove the marks and they straighten out."
+  },
+  {
+   "fn": "afterimage",
+   "title": "The Ghost Heart",
+   "q": "Stare at the dot. Don't blink.",
+   "say_q": "Stare at the black dot inside the heart. Don't move your eyes until the timer ends.",
+   "look": 15,
+   "ans": "A red heart that isn't there",
+   "say_r": "Did a pink or red heart appear on the white screen? That's a negative afterimage. The color cells in your eyes that were working hard on the cyan got tired, so for a moment you see the opposite color.",
+   "stare": true,
+   "delay": 4
+  },
+  {
+   "fn": "ponzo",
+   "title": "The Ponzo Rails",
+   "q": "Which yellow bar is longer?",
+   "say_q": "Two yellow bars on a railway. Which one is longer?",
+   "look": 6,
+   "ans": "Same length",
+   "say_r": "They are the same length. The rails meeting in the distance tell your brain the top bar is farther away, so it scales it up. Distance cues trick your size sense."
+  },
+  {
+   "fn": "hermann",
+   "title": "The Hermann Grid",
+   "q": "Do you see gray spots?",
+   "say_q": "Look at the white crossings. Do you see gray spots?",
+   "look": 7,
+   "ans": "There are no gray spots",
+   "say_r": "The crossings are pure white. The ghostly gray spots appear in the corners of your vision and vanish wherever you look directly. They come from how your eye compares each spot with the brightness around it."
+  },
+  {
+   "fn": "jastrow",
+   "title": "Jastrow's Curves",
+   "q": "Which shape is bigger, red or blue?",
+   "say_q": "Two curved shapes. Which one is bigger, red or blue?",
+   "look": 6,
+   "ans": "Identical shapes",
+   "say_r": "They are identical. Watch the red one slide down onto the blue one. Your brain compares the short inner edge of one with the long outer edge of the other, and gets fooled."
+  },
+  {
+   "fn": "stepping",
+   "title": "The Stepping Feet",
+   "q": "Watch the yellow and blue blocks.",
+   "say_q": "Watch the yellow and blue blocks. Do they move smoothly, or do they take turns stepping?",
+   "look": 10,
+   "ans": "Constant speed, side by side",
+   "say_r": "They move at exactly the same steady speed, side by side. The stripes change how much contrast each block has at its edges, so their motion seems to speed up and slow down, like feet taking steps. Remove the stripes and they glide."
+  },
+  {
+   "fn": "hering",
+   "title": "The Hering Lines",
+   "q": "Are the red lines straight?",
+   "say_q": "Are the two red lines straight, or do they bend?",
+   "look": 6,
+   "ans": "Perfectly straight",
+   "say_r": "Both red lines are perfectly straight. The burst of lines behind them makes them look bowed outward in the middle. Your brain is wired to read lines like these as depth, and that bends the picture."
+  },
+  {
+   "fn": "necker",
+   "title": "The Necker Cube",
+   "q": "Which face is in front?",
+   "say_q": "Which square face of this cube is in front?",
+   "look": 6,
+   "ans": "Both, it flips!",
+   "say_r": "Both answers are right. The drawing has no depth clues, so your brain keeps switching between two cubes. Once you've seen it flip, you can't unsee it."
+  },
+  {
+   "fn": "whites",
+   "title": "White's Illusion",
+   "q": "Are the gray bars the same?",
+   "say_q": "Are the gray bars on the left the same shade as the ones on the right?",
+   "look": 6,
+   "ans": "Exactly the same gray",
+   "say_r": "They are exactly the same gray. Most people see one group lighter than the other. The stripes around each bar change how your brain groups it, and that changes how bright it looks."
+  },
+  {
+   "fn": "delboeuf",
+   "title": "Delboeuf Dots",
+   "q": "Which black dot is bigger?",
+   "say_q": "Which black dot is bigger, left or right?",
+   "look": 6,
+   "ans": "Same size",
+   "say_r": "Same size. A ring hugging the dot makes it look bigger, a wide ring makes it look smaller. The space around something changes how big it feels."
+  },
+  {
+   "fn": "troxler",
+   "title": "Troxler Fading",
+   "q": "Stare at the cross for 15 seconds.",
+   "say_q": "Stare at the cross and don't move your eyes. Watch the colors around it.",
+   "look": 15,
+   "ans": "Your brain erased them",
+   "say_r": "Did the soft colors fade into the gray? Your brain ignores things that don't change. When blurry shapes sit still in the corners of your vision, it quietly erases them. Move your eyes and they come back.",
+   "stare": true
+  },
+  {
+   "fn": "mae",
+   "title": "The Spinning Spiral",
+   "q": "Stare at the red dot.",
+   "say_q": "Stare at the red dot in the center of the spinning spiral, and keep staring until the timer ends.",
+   "look": 15,
+   "ans": "The picture is perfectly still",
+   "say_r": "Did the still picture seem to move or swirl? It is a single frozen image. After watching motion for a while, the motion cells in your brain get tired, and still things seem to drift the other way. It's called the motion aftereffect.",
+   "stare": true,
+   "delay": 4
+  },
+  {
+   "fn": "vert_horiz",
+   "title": "The Upside-Down T",
+   "q": "Which line is longer?",
+   "say_q": "Which line is longer, the standing one or the lying one?",
+   "look": 6,
+   "ans": "Same length",
+   "say_r": "Same length. Most people see the vertical line as longer. We tend to overestimate vertical lines, and splitting the horizontal line in half makes it look even shorter."
+  },
+  {
+   "fn": "sander",
+   "title": "Sander's Parallelogram",
+   "q": "Which red line is longer?",
+   "say_q": "Which red diagonal is longer, left or right?",
+   "look": 6,
+   "ans": "Same length",
+   "say_r": "They are the same length, exactly. The big shape around the left line makes it look longer, and the small shape squeezes the right one."
+  },
+  {
+   "fn": "mach",
+   "title": "Mach Bands",
+   "q": "Is each stripe one solid gray?",
+   "say_q": "Look at the stripes. Is each one a single solid gray, or does it get lighter at the edges?",
+   "look": 7,
+   "ans": "Each stripe is one solid gray",
+   "say_r": "Each stripe is one flat gray, as the red graph shows. The bright and dark bands you see at the edges are made by your own eyes, which sharpen edges so you can see objects better."
+  },
+  {
+   "fn": "ouchi",
+   "title": "The Ouchi Circle",
+   "q": "Move your eyes. Does the circle float?",
+   "say_q": "Let your eyes wander across the picture. Does the circle in the middle seem to float?",
+   "look": 7,
+   "ans": "Nothing is moving",
+   "say_r": "Nothing in this picture moves. Tiny eye movements shift the two patterns differently, and your brain reads that as the circle sliding on its own layer."
+  },
+  {
+   "fn": "poggendorff",
+   "title": "The Poggendorff Line",
+   "q": "Which line continues the black one, A or B?",
+   "say_q": "The black line goes behind the gray bar. Which line comes out on the other side, A or B?",
+   "look": 7,
+   "ans": "It's A",
+   "say_r": "It's A. The black line continues straight into A. The gray bar distorts the angle, so many people pick the wrong one."
+  },
+  {
+   "fn": "rubin",
+   "title": "Rubin's Vase",
+   "q": "Vase or two faces?",
+   "say_q": "What do you see, a vase, or two faces?",
+   "look": 6,
+   "ans": "Both!",
+   "say_r": "Both! Your brain has to decide which part is the object and which is the background. It can only pick one at a time, so the picture flips between a vase and two faces."
+  },
+  {
+   "fn": "cornsweet",
+   "title": "The Cornsweet Edge",
+   "q": "Which side is darker?",
+   "say_q": "Which side is darker, the left or the right?",
+   "look": 6,
+   "ans": "Both sides are the same gray",
+   "say_r": "Both sides are the same gray. Only the thin edge in the middle is different. Hide the edge, and the two sides match. Your brain spreads the edge's brightness across the whole area."
+  },
+  {
+   "fn": "mib",
+   "title": "Motion-Induced Blindness",
+   "q": "Stare at the green dot.",
+   "say_q": "Stare at the green dot in the middle. Watch the three yellow dots, without moving your eyes.",
+   "look": 15,
+   "ans": "The yellow dots never moved",
+   "say_r": "Did the yellow dots vanish and come back? They were there the whole time. The moving blue pattern makes your brain drop the still yellow dots from your awareness, even though your eyes still see them.",
+   "stare": true
+  },
+  {
+   "fn": "bezold",
+   "title": "The Bezold Effect",
+   "q": "Are the reds the same?",
+   "say_q": "Is the red on the left the same red as the red on the right?",
+   "look": 6,
+   "ans": "Exactly the same red",
+   "say_r": "It's the exact same red. Thin black lines darken the red next to them, and white lines lighten it. Colors blend with their neighbors in your eyes."
+  },
+  {
+   "fn": "sim_gradient",
+   "title": "The Fading Bar",
+   "q": "Does the gray bar change shade?",
+   "say_q": "Does the gray bar get lighter from left to right?",
+   "look": 7,
+   "ans": "One single shade",
+   "say_r": "The bar is one single shade of gray from end to end. The background is what changes. Against dark, it looks light. Against light, it looks dark. Your brain never measures brightness alone."
+  }
+ ],
+ "description": "30 classic optical illusions, all redrawn from scratch: tilting walls, vanishing dots, a heart that changes color and tables that aren't what they seem. Keep score: give yourself one point every time your brain gets fooled, and comment your score out of 30!\n🔔 Subscribe for new illusion videos every week.\n\n00:00 Intro: keep score\n00:22 1. The Café Wall\n00:58 2. Ebbinghaus Circles\n01:29 3. The Scintillating Grid\n01:59 4. Shepard's Tables\n02:37 5. The Lilac Chaser\n03:22 6. Müller-Lyer Lines\n03:56 7. The Two Grays\n04:27 8. Kanizsa's Triangle\n04:54 9. The Zöllner Lines\n05:25 10. The Ghost Heart\n06:29 11. The Ponzo Rails\n06:56 12. The Hermann Grid\n07:28 13. Jastrow's Curves\n07:56 14. The Stepping Feet\n08:40 15. The Hering Lines\n09:10 16. The Necker Cube\n09:35 17. White's Illusion\n10:05 18. Delboeuf Dots\n10:30 19. Troxler Fading\n11:12 20. The Spinning Spiral\n12:20 21. The Upside-Down T\n12:49 22. Sander's Parallelogram\n13:13 23. Mach Bands\n13:48 24. The Ouchi Circle\n14:17 25. The Poggendorff Line\n14:46 26. Rubin's Vase\n15:12 27. The Cornsweet Edge\n15:41 28. Motion-Induced Blindness\n16:23 29. The Bezold Effect\n16:50 30. The Fading Bar\n17:21 Your score\n\nIllusion credits (named after the scientists who described them): Café wall (Gregory & Heard), Ebbinghaus, Scintillating grid (Lingelbach), Shepard tables (Roger Shepard), Lilac chaser (Jeremy Hinton), Müller-Lyer, Kanizsa, Zöllner, Ponzo, Hermann grid, Jastrow, Stepping feet (Stuart Anstis), Hering, Necker cube, White's illusion, Delboeuf, Troxler fading, Sander parallelogram, Mach bands, Ouchi, Poggendorff, Rubin's vase, Cornsweet, Motion-induced blindness (Bonneh, Cooperman & Sagi), Bezold effect. All images, animation and narration are original to Neuron Snack.\n\n#opticalillusions #illusion #braintest",
+ "tags": [
+  "optical illusions",
+  "optical illusion",
+  "brain test",
+  "illusions that break your brain",
+  "mind blowing illusions",
+  "eye test",
+  "visual illusions",
+  "cafe wall illusion",
+  "lilac chaser",
+  "neuron snack"
+ ],
+ "category_id": "27",
+ "chapters": [
+  "00:00 Intro: keep score",
+  "00:22 1. The Café Wall",
+  "00:58 2. Ebbinghaus Circles",
+  "01:29 3. The Scintillating Grid",
+  "01:59 4. Shepard's Tables",
+  "02:37 5. The Lilac Chaser",
+  "03:22 6. Müller-Lyer Lines",
+  "03:56 7. The Two Grays",
+  "04:27 8. Kanizsa's Triangle",
+  "04:54 9. The Zöllner Lines",
+  "05:25 10. The Ghost Heart",
+  "06:29 11. The Ponzo Rails",
+  "06:56 12. The Hermann Grid",
+  "07:28 13. Jastrow's Curves",
+  "07:56 14. The Stepping Feet",
+  "08:40 15. The Hering Lines",
+  "09:10 16. The Necker Cube",
+  "09:35 17. White's Illusion",
+  "10:05 18. Delboeuf Dots",
+  "10:30 19. Troxler Fading",
+  "11:12 20. The Spinning Spiral",
+  "12:20 21. The Upside-Down T",
+  "12:49 22. Sander's Parallelogram",
+  "13:13 23. Mach Bands",
+  "13:48 24. The Ouchi Circle",
+  "14:17 25. The Poggendorff Line",
+  "14:46 26. Rubin's Vase",
+  "15:12 27. The Cornsweet Edge",
+  "15:41 28. Motion-Induced Blindness",
+  "16:23 29. The Bezold Effect",
+  "16:50 30. The Fading Bar",
+  "17:21 Your score"
+ ]
+}
