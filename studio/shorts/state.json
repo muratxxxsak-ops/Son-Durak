@@ -775,7 +775,7 @@
     {
       "id": "s028",
       "video_id": null,
-      "status": "manual_sent",
+      "status": "pending",
       "format": "oddone",
       "lang": "en",
       "title": "Find the Hidden Letter in 5 Seconds 👀 Only Sharp Eyes Get 3/3",
@@ -786,7 +786,8 @@
       "produced_at": "2026-12-15",
       "md5": "6cfe1197bda41d1343191d620ddb4bd6",
       "manual_sent_at": "2026-12-18T19:05+03:00",
-      "note_reverted": "2026-12-17T23:00+03:00: manual_sent 2 günü geçti, kanalda yok (§13) → pending; yüklemeden önce kanal başlık kontrolü yapılır"
+      "note_reverted": "2026-12-17T23:00+03:00: manual_sent 2 günü geçti, kanalda yok (§13) → pending; yüklemeden önce kanal başlık kontrolü yapılır",
+      "manual_note": "18 Aralık elle paket; 20 Aralık 23:00 itibarıyla kanalda yok (2 gün), PUBLISH §13 → pending"
     },
     {
       "id": "s023",
@@ -1017,7 +1018,8 @@
     "UgzgOZ4rOCDrhj-C96J4AaABAg",
     "UgwKD89jDNnQ9XiUT114AaABAg",
     "Ugw3uJQhiDXheaTfDV14AaABAg",
-    "UgyHP5E_77ecP0iEGPh4AaABAg"
+    "UgyHP5E_77ecP0iEGPh4AaABAg",
+    "UgzQG5kJG9MAKZUXaiR4AaABAg"
   ],
   "content_pillars": [
     "Oyna (quiz, bulmaca, bilmece, tahmin)",
@@ -1233,13 +1235,13 @@
     {
       "id": "L003",
       "title": "30 Optical Illusions That Break Your Brain 🧠 Count How Many Fool You",
-      "status": "ready",
+      "status": "published",
       "file": "media/long/L003.mp4",
       "thumb": "media/long/L003_thumb.png",
       "md5": "7f568861e400bb6354537be1fea012aa",
       "duration_s": 1061.2,
-      "video_id": null,
-      "published_at": null,
+      "video_id": "DVyYl67-Hfk",
+      "published_at": "2026-12-20T23:03+03:00",
       "chapters": [
         "00:00 Intro: keep score",
         "00:22 1. The Café Wall",
@@ -1277,7 +1279,9 @@
       "produced_at": "2026-12-19",
       "engine": "long_illusions.py",
       "voice": "af_nicole (Kokoro)",
-      "note": "LONGFORM/GROWTH §4 sırası: 2. uzun video. Pazar 19:00 slotu (PUBLISH §4)."
+      "note": "LONGFORM/GROWTH §4 sırası: 2. uzun video. Pazar 19:00 slotu (PUBLISH §4).",
+      "upload": "windsor (pazar slotu, 23:00 yedek; 19:00 çalışması olmamıştı)",
+      "thumb_set": true
     }
   ],
   "race_no": 14,
