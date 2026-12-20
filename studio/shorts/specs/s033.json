@@ -1,0 +1,30 @@
+{
+  "id": "s033",
+  "format": "shadow",
+  "lang": "en",
+  "voice": "bf_emma",
+  "rate": "+10%",
+  "palette": "forest",
+  "music": "mystery",
+  "seed": 3313,
+  "bg_style": "rays",
+  "title": "Find the Right Shadow in 3 Seconds 👀 Only 1 Matches",
+  "hook_big": "WHICH SHADOW?",
+  "hook": "Only ONE shadow matches the toy. Round 3 is evil!",
+  "hook_say": "Only one of these shadows matches the toy. Can you find it?",
+  "rounds": [
+    {"label": "ROUND 1", "task": "EASY", "say": "Round one.", "cells": 6, "mods": ["remove", "add", "swap"], "thr": 0.09, "time": 3.0},
+    {"label": "ROUND 2", "task": "TRICKY", "say": "Round two. Look closer.", "cells": 7, "mods": ["move", "swap", "remove"], "thr": 0.06, "time": 3.0},
+    {"label": "ROUND 3", "task": "EVIL", "say": "Round three. Good luck!", "cells": 8, "mods": ["mirror", "swap", "move"], "thr": 0.045, "time": 3.0}
+  ],
+  "bonus": {"cells": 8, "mods": ["mirror", "move", "swap"], "thr": 0.05},
+  "outro_big": "BONUS: A, B, C or D?",
+  "outro": "Comment your letter + your score out of 3!",
+  "outro_say": "Bonus round! Which shadow is right? Comment your letter, and your score out of three!",
+  "sub_text": "New eye test every day",
+  "description": "Three rounds: one colorful block toy, four black shadows, only one is the real match. The wrong shadows hide one tiny change each. How many did you get out of 3? And which one is right in the bonus round?\nSubscribe for a new eye test every day 🔔\n\n#findtheshadow #eyetest #braintest #puzzle",
+  "tags": ["find the right shadow", "shadow puzzle", "which shadow", "eye test", "brain test", "visual puzzle", "attention test", "shorts"],
+  "category_id": "24",
+  "sub_y": 1770,
+  "sub_at": 12.2
+}
