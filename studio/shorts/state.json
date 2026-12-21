@@ -7,7 +7,7 @@
     "19:00",
     "23:00 (yedek)"
   ],
-  "next_id": 34,
+  "next_id": 35,
   "formats": [
     "quiz",
     "escape",
@@ -31,10 +31,11 @@
     "lavarise",
     "shellgame",
     "maze",
-    "shadow"
+    "shadow",
+    "tangle"
   ],
   "format_scores": {
-    "_note": "2026-12-20 sabah. Skor = video_view_count (ömür boyu); engaged/avg_view_pct/subs Windsor analytics. Sadece >24 saatlik videolar (s031 shellgame <24 saat: 776/~10 saat, 7 beğeni).",
+    "_note": "2026-12-21 sabah. Skor = video_view_count (ömür boyu); engaged/avg_view_pct/subs Windsor analytics. Sadece >24 saatlik videolar.",
     "oddone": {
       "videos": 2,
       "avg_views": 2184,
@@ -43,7 +44,7 @@
       "engaged_ratio": 0.39,
       "avg_view_pct": 67.98,
       "subs_gained": 5,
-      "note": "s006 3068 · s025 1299"
+      "note": "s006 3070 · s025 1298"
     },
     "illusion": {
       "videos": 2,
@@ -100,20 +101,20 @@
       "avg_views": 1168,
       "likes": 5,
       "comments": 2,
-      "engaged_ratio": 0.27,
-      "avg_view_pct": 73.28,
+      "engaged_ratio": 0.28,
+      "avg_view_pct": 70.65,
       "subs_gained": 1,
       "note": "s029 1168"
     },
     "territory": {
       "videos": 1,
-      "avg_views": 1128,
+      "avg_views": 1348,
       "likes": 6,
       "comments": 2,
-      "engaged_ratio": null,
-      "avg_view_pct": null,
-      "subs_gained": 0,
-      "note": "s024 1128"
+      "engaged_ratio": 0.55,
+      "avg_view_pct": 62.81,
+      "subs_gained": 2,
+      "note": "s024 1348 (analytics 1108 izlenme, 607 engaged)"
     },
     "plinko": {
       "videos": 2,
@@ -164,9 +165,19 @@
       "avg_view_pct": null,
       "subs_gained": 0,
       "note": "s009 10"
+    },
+    "shellgame": {
+      "videos": 1,
+      "avg_views": 1284,
+      "likes": 8,
+      "comments": 3,
+      "engaged_ratio": null,
+      "avg_view_pct": null,
+      "subs_gained": 0,
+      "note": "s031 1284 (~34 saat, 23:00 yüklendi); analytics boş"
     }
   },
-  "last_new_format_date": "2026-12-20",
+  "last_new_format_date": "2026-12-21",
   "used": {
     "quiz_questions": [
       "Vücudun en büyük organı (deri)",
@@ -269,6 +280,9 @@
     ],
     "shadow": [
       "s033: find-the-right-shadow block toy, forest/rays/mystery, seed 3313, R1 6 blocks (answer C), R2 7 blocks (answer A), R3 8 blocks incl. mirror trap (answer D), BONUS 8 blocks (answer B, not shown in video), hook \"WHICH SHADOW?\""
+    ],
+    "tangle": [
+      "s034: tangled lines 'who gets the cookie', electric/grid/tension, seed 3421, R1 3 lines (answer C), R2 4 lines 12 crossings (answer B), R3 5 lines 18 crossings (answer A), BONUS 5 lines (answer B, not shown), hook \"WHO GETS THE COOKIE?\""
     ]
   },
   "uploads": [
@@ -324,12 +338,9 @@
         "views": 10,
         "likes": 1,
         "comments": 0,
-        "measured": "2026-12-18T06:25+03:00",
+        "measured_at": "2026-12-21T06:20+03:00",
         "engaged_views": 1,
-        "analytics_views": 9,
-        "engaged_ratio": 0.1,
-        "measured_at": "2026-12-20T06:15+03:00",
-        "an_views": 10,
+        "analytics_views": 10,
         "avg_view_pct": null,
         "subs_gained": 0
       }
@@ -350,13 +361,10 @@
         "views": 17,
         "likes": 2,
         "comments": 2,
-        "measured": "2026-12-18T06:25+03:00",
+        "measured_at": "2026-12-21T06:20+03:00",
         "engaged_views": 8,
-        "analytics_views": 16,
-        "engaged_ratio": 0.47,
+        "analytics_views": 17,
         "avg_view_pct": 66.81,
-        "measured_at": "2026-12-20T06:15+03:00",
-        "an_views": 17,
         "subs_gained": 0
       }
     },
@@ -376,13 +384,10 @@
         "views": 1314,
         "likes": 11,
         "comments": 0,
-        "measured": "2026-12-18T06:25+03:00",
+        "measured_at": "2026-12-21T06:20+03:00",
         "engaged_views": 516,
-        "analytics_views": 1312,
-        "engaged_ratio": 0.39,
-        "avg_view_pct": 67.42,
-        "measured_at": "2026-12-20T06:15+03:00",
-        "an_views": 1314,
+        "analytics_views": 1314,
+        "avg_view_pct": 67.41,
         "subs_gained": 0
       }
     },
@@ -402,13 +407,10 @@
         "views": 86,
         "likes": 3,
         "comments": 0,
-        "measured": "2026-12-18T06:25+03:00",
+        "measured_at": "2026-12-21T06:20+03:00",
         "engaged_views": 26,
-        "analytics_views": 85,
-        "engaged_ratio": 0.3,
-        "avg_view_pct": 64.21,
-        "measured_at": "2026-12-20T06:15+03:00",
-        "an_views": 86,
+        "analytics_views": 86,
+        "avg_view_pct": 64.2,
         "subs_gained": 0
       }
     },
@@ -428,13 +430,10 @@
         "views": 12,
         "likes": 2,
         "comments": 0,
-        "measured": "2026-12-18T06:25+03:00",
+        "measured_at": "2026-12-21T06:20+03:00",
         "engaged_views": 6,
-        "analytics_views": 11,
-        "engaged_ratio": 0.46,
+        "analytics_views": 12,
         "avg_view_pct": 41.76,
-        "measured_at": "2026-12-20T06:15+03:00",
-        "an_views": 13,
         "subs_gained": 0
       }
     },
@@ -454,13 +453,10 @@
         "views": 1227,
         "likes": 7,
         "comments": 0,
-        "measured": "2026-12-18T06:25+03:00",
+        "measured_at": "2026-12-21T06:20+03:00",
         "engaged_views": 492,
-        "analytics_views": 1226,
-        "engaged_ratio": 0.4,
+        "analytics_views": 1227,
         "avg_view_pct": 63.51,
-        "measured_at": "2026-12-20T06:15+03:00",
-        "an_views": 1228,
         "subs_gained": 0
       }
     },
@@ -480,14 +476,11 @@
         "views": 1436,
         "likes": 15,
         "comments": 9,
-        "measured": "2026-12-18T06:25+03:00",
+        "measured_at": "2026-12-21T06:20+03:00",
         "engaged_views": 748,
-        "analytics_views": 1425,
-        "engaged_ratio": 0.52,
-        "avg_view_pct": 75.59,
-        "subs_gained": 1,
-        "measured_at": "2026-12-20T06:15+03:00",
-        "an_views": 1430
+        "analytics_views": 1431,
+        "avg_view_pct": 76.03,
+        "subs_gained": 1
       }
     },
     {
@@ -564,13 +557,10 @@
         "views": 482,
         "likes": 4,
         "comments": 0,
-        "measured": "2026-12-18T06:25+03:00",
+        "measured_at": "2026-12-21T06:20+03:00",
         "engaged_views": 111,
-        "analytics_views": 481,
-        "engaged_ratio": 0.23,
-        "avg_view_pct": 62.99,
-        "measured_at": "2026-12-20T06:15+03:00",
-        "an_views": 492,
+        "analytics_views": 482,
+        "avg_view_pct": 62.98,
         "subs_gained": 0
       }
     },
@@ -588,16 +578,13 @@
       "md5": "18c81e0e3f78ae7a6d2adeb3a529c1be",
       "published_at": "2026-12-11T19:01+03:00",
       "stats": {
-        "views": 1271,
+        "views": 1272,
         "likes": 4,
         "comments": 2,
-        "measured": "2026-12-18T06:25+03:00",
-        "engaged_views": 424,
-        "analytics_views": 1269,
-        "engaged_ratio": 0.33,
-        "avg_view_pct": 89.07,
-        "measured_at": "2026-12-20T06:15+03:00",
-        "an_views": 1285,
+        "measured_at": "2026-12-21T06:20+03:00",
+        "engaged_views": 421,
+        "analytics_views": 1271,
+        "avg_view_pct": 87.67,
         "subs_gained": 0
       }
     },
@@ -616,17 +603,14 @@
       "published_at": "2026-12-12T07:42+03:00",
       "via": "manual",
       "stats": {
-        "views": 3068,
+        "views": 3070,
         "likes": 30,
         "comments": 12,
-        "measured": "2026-12-18T06:25+03:00",
-        "engaged_views": 1396,
-        "analytics_views": 3071,
-        "engaged_ratio": 0.45,
-        "avg_view_pct": 72.96,
-        "subs_gained": 5,
-        "measured_at": "2026-12-20T06:15+03:00",
-        "an_views": 3105
+        "measured_at": "2026-12-21T06:20+03:00",
+        "engaged_views": 1391,
+        "analytics_views": 3068,
+        "avg_view_pct": 73.05,
+        "subs_gained": 5
       }
     },
     {
@@ -647,13 +631,10 @@
         "views": 1265,
         "likes": 6,
         "comments": 2,
-        "measured": "2026-12-18T06:25+03:00",
-        "engaged_views": 426,
-        "analytics_views": 1266,
-        "engaged_ratio": 0.33,
-        "avg_view_pct": 62.61,
-        "measured_at": "2026-12-20T06:15+03:00",
-        "an_views": 1296,
+        "measured_at": "2026-12-21T06:20+03:00",
+        "engaged_views": 423,
+        "analytics_views": 1265,
+        "avg_view_pct": 62.25,
         "subs_gained": 0
       }
     },
@@ -676,14 +657,11 @@
         "views": 1324,
         "likes": 7,
         "comments": 2,
-        "measured": "2026-12-18T06:25+03:00",
-        "engaged_views": 534,
-        "analytics_views": 1300,
-        "engaged_ratio": 0.4,
-        "avg_view_pct": 64.65,
-        "subs_gained": 1,
-        "measured_at": "2026-12-20T06:15+03:00",
-        "an_views": 1322
+        "measured_at": "2026-12-21T06:20+03:00",
+        "engaged_views": 537,
+        "analytics_views": 1324,
+        "avg_view_pct": 64.62,
+        "subs_gained": 1
       }
     },
     {
@@ -706,13 +684,10 @@
         "views": 1218,
         "likes": 5,
         "comments": 2,
-        "measured": "2026-12-18T06:25+03:00",
+        "measured_at": "2026-12-21T06:20+03:00",
         "engaged_views": 482,
-        "analytics_views": 1040,
-        "engaged_ratio": 0.4,
-        "avg_view_pct": 67.74,
-        "measured_at": "2026-12-20T06:15+03:00",
-        "an_views": 1218,
+        "analytics_views": 1218,
+        "avg_view_pct": 67.73,
         "subs_gained": 0
       }
     },
@@ -731,16 +706,13 @@
       "published_at": "2026-12-14T19:03:16+03:00",
       "via": "manual",
       "stats": {
-        "views": 1299,
+        "views": 1298,
         "likes": 6,
         "comments": 2,
-        "measured": "2026-12-18T06:25+03:00",
-        "engaged_views": 409,
-        "analytics_views": 1293,
-        "engaged_ratio": 0.32,
-        "avg_view_pct": 63.01,
-        "measured_at": "2026-12-20T06:15+03:00",
-        "an_views": 1298,
+        "measured_at": "2026-12-21T06:20+03:00",
+        "engaged_views": 410,
+        "analytics_views": 1298,
+        "avg_view_pct": 62.92,
         "subs_gained": 0
       }
     },
@@ -762,14 +734,11 @@
         "views": 568,
         "likes": 3,
         "comments": 2,
-        "measured": "2026-12-18T06:25+03:00",
+        "measured_at": "2026-12-21T06:20+03:00",
         "engaged_views": 146,
-        "analytics_views": 362,
-        "engaged_ratio": 0.26,
+        "analytics_views": 567,
         "avg_view_pct": 69.34,
-        "subs_gained": 2,
-        "measured_at": "2026-12-20T06:15+03:00",
-        "an_views": 570
+        "subs_gained": 2
       }
     },
     {
@@ -804,16 +773,14 @@
       "published_at": "2026-12-16T19:01+03:00",
       "via": "windsor",
       "stats": {
-        "views": 1196,
+        "views": 1197,
         "likes": 6,
         "comments": 3,
-        "measured": "2026-12-18T06:25+03:00",
-        "measured_at": "2026-12-20T06:15+03:00",
-        "an_views": 968,
-        "engaged_views": 355,
-        "avg_view_pct": 63.86,
-        "subs_gained": 0,
-        "engaged_ratio": 0.37
+        "measured_at": "2026-12-21T06:20+03:00",
+        "engaged_views": 447,
+        "analytics_views": 1197,
+        "avg_view_pct": 62.39,
+        "subs_gained": 0
       }
     },
     {
@@ -833,12 +800,10 @@
         "views": 1168,
         "likes": 5,
         "comments": 2,
-        "measured": "2026-12-18T06:25+03:00",
-        "measured_at": "2026-12-20T06:15+03:00",
-        "an_views": 924,
-        "engaged_views": 245,
-        "engaged_ratio": 0.27,
-        "avg_view_pct": 73.28,
+        "measured_at": "2026-12-21T06:20+03:00",
+        "engaged_views": 325,
+        "analytics_views": 1173,
+        "avg_view_pct": 70.65,
         "subs_gained": 1
       }
     },
@@ -857,10 +822,14 @@
       "published_at": "2026-12-18T19:02+03:00",
       "upload": "windsor",
       "stats": {
-        "views": 1128,
+        "views": 1348,
         "likes": 6,
         "comments": 2,
-        "measured_at": "2026-12-20T06:15+03:00"
+        "measured_at": "2026-12-21T06:20+03:00",
+        "engaged_views": 607,
+        "analytics_views": 1108,
+        "avg_view_pct": 62.81,
+        "subs_gained": 2
       }
     },
     {
@@ -884,10 +853,10 @@
       "md5": "8fb2824afaea2769cf716043bcee42fa",
       "published_at": "2026-12-19T23:02+03:00",
       "stats": {
-        "views": 776,
-        "likes": 7,
-        "comments": 0,
-        "measured_at": "2026-12-20T06:15+03:00"
+        "views": 1284,
+        "likes": 8,
+        "comments": 3,
+        "measured_at": "2026-12-21T06:20+03:00"
       }
     },
     {
@@ -990,6 +959,27 @@
       "duration_s": 21.9,
       "produced_at": "2026-12-19",
       "md5": "8a7b43abade193d5d57631e27c9e9a9e"
+    },
+    {
+      "id": "s034",
+      "video_id": null,
+      "status": "pending",
+      "format": "tangle",
+      "lang": "en",
+      "title": "Which Line Leads to the Cookie? 👀 Eyes Only, No Fingers!",
+      "palette": "electric",
+      "music": "tension",
+      "voice": "bm_fable",
+      "seed_used": 3421,
+      "answers": [
+        "C",
+        "B",
+        "A"
+      ],
+      "bonus_answer": "B",
+      "duration_s": 32.0,
+      "produced_at": "2026-12-21",
+      "md5": "6b3be280680a29a32c5ce19ddf8d71ca"
     }
   ],
   "note": "5 Aralık: kanal sadece İngilizce (kullanıcı). Anlık paylaşım; üretim 06:07, paylaşım 13/16/19/22/01/04.",
@@ -1019,7 +1009,8 @@
     "UgwKD89jDNnQ9XiUT114AaABAg",
     "Ugw3uJQhiDXheaTfDV14AaABAg",
     "UgyHP5E_77ecP0iEGPh4AaABAg",
-    "UgzQG5kJG9MAKZUXaiR4AaABAg"
+    "UgzQG5kJG9MAKZUXaiR4AaABAg",
+    "UgwfOpvhCC9d-JN1rkh4AaABAg"
   ],
   "content_pillars": [
     "Oyna (quiz, bulmaca, bilmece, tahmin)",
@@ -1405,6 +1396,14 @@
       "long_hours": "~0 (L001 10, L002 12 izlenme)",
       "long_goal": 4000,
       "shorts_views_total": 18865,
+      "shorts_goal_90d": 10000000
+    },
+    "progress_2026_12_21": {
+      "subs": "~12",
+      "subs_goal": 1000,
+      "long_hours": "~0 (L001 11, L002 14, L003 1 izlenme)",
+      "long_goal": 4000,
+      "shorts_views_total": 19596,
       "shorts_goal_90d": 10000000
     }
   }

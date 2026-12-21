@@ -59,6 +59,7 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 | `shellgame` | Göz/dikkat ailesi, yeni format: "Follow the Ball" bardak oyunu — top bir bardağın altında gösterilir, bardaklar her turda hızlanarak karışır (3. turda 4 bardak, iki çift aynı anda yer değiştirir), geri sayım, boş bardaklar tek tek kalkar (pop), doğru bardak ding + crunch; cevap tohumdan simüle edilen takas listesinden (18 Aralık) | 30–35 sn | EN |
 | `maze` | Color Race ailesi, yeni format: "Maze Race" — 15×15 labirent, 4 top köşelerden altın merkeze yarışır; her top kendi başına keşfeder (kavşakta denemediği rastgele yolu seçer, çıkmazda geri döner), güncel rota kalın çizgi, terk edilen çıkmazlar soluk kare; canlı "steps to the center" (gerçek en kısa yol mesafesi), lider değişimi; her şey tohumlu simülasyondan (19 Aralık) | 20–23 sn | EN |
 | `shadow` | Göz/dikkat ailesi, yeni format: "Find the Right Shadow" — renkli blok oyuncak + 4 siyah gölge (A–D), yalnızca biri doğru; yanlışlar oyuncaktan TEK değişiklikle üretilir (blok eksik/fazla/yer değiştirmiş, uç bloğun şekli değişmiş, ayna görüntüsü); her seçenek piksel maskesiyle kontrol edilir, cevap tohumdan; açılışta farklı pikseller kırmızı parlar; sonda cevapsız BONUS bulmaca (yorum: A/B/C/D) (20 Aralık) | 28–31 sn | EN |
+| `tangle` | Göz/dikkat ailesi, yeni format: "Who Gets the Cookie?" karışık çizgi bulmacası — üstte harfler (A–E), altta tabaklar, yalnızca birinde kurabiye; çizgiler seviye seviye tohumlu permütasyonla yer değiştirir (her sıra değişimi = tek, temiz X kesişimi, kodla sayılır); cevap permütasyon zincirinden; tur 2'den itibaren "dümdüz aşağı" tuzağı yasak; açılışta doğru çizgi parlayan noktayla izlenir; sonda cevapsız BONUS (21 Aralık) | 30–33 sn | EN |
 
 **Sıradaki formatlar (her gün en az 1 yeni format ya da büyük varyant eklenecek):**
 - `wyr`: "hangisini seçerdin" oylaması
@@ -69,6 +70,7 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 - `story60`: 60 saniyelik ters köşeli anlatı (illüstrasyonlu)
 - `satisfying2`: farklı fizik simülasyonları (yükselen toplar, domino, sarkaçlar)
 - `timer`: "10.00'da durdur" refleks oyunu
+- (21 Aralık haftalık tarama: genel Shorts trend listeleri yeni bir bulmaca türü öne çıkarmadı; "eyes only / no fingers" tarzı takip bulmacaları ve skor yazdıran meydan okumalar sürüyor) Adaylar: `timer` (10.00'da durdur), `count` üçgen varyantı, `gates`; `tangle` yapıldı
 - (14 Aralık haftalık tarama: misket/düşen top videoları 2026'da da "izlemeden duramama" türü olarak öne çıkıyor) Color Race adayları: `gates` (dönen kapılardan geçen eleme hunisi); `splitball` ve `maze` yapıldı
 
 ## 3. Çeşitlilik kuralları (her gün)

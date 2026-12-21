@@ -1,0 +1,67 @@
+{
+  "id": "s034",
+  "format": "tangle",
+  "lang": "en",
+  "voice": "bm_fable",
+  "rate": "+10%",
+  "palette": "electric",
+  "music": "tension",
+  "seed": 3421,
+  "bg_style": "grid",
+  "title": "Which Line Leads to the Cookie? 👀 Eyes Only, No Fingers!",
+  "hook_big": "WHO GETS THE COOKIE?",
+  "hook": "Follow the lines with your EYES only. Round 3 is a mess!",
+  "hook_say": "Only one line leads to the cookie. Eyes only, no fingers!",
+  "rounds": [
+    {
+      "label": "ROUND 1",
+      "task": "EASY",
+      "say": "Round one.",
+      "lines": 3,
+      "levels": 4,
+      "min_cross": 3,
+      "time": 3.0
+    },
+    {
+      "label": "ROUND 2",
+      "task": "TRICKY",
+      "say": "Round two. Four lines.",
+      "lines": 4,
+      "levels": 5,
+      "min_cross": 7,
+      "time": 3.0
+    },
+    {
+      "label": "ROUND 3",
+      "task": "EVIL",
+      "say": "Round three. Focus!",
+      "lines": 5,
+      "levels": 6,
+      "min_cross": 12,
+      "time": 3.5
+    }
+  ],
+  "bonus": {
+    "lines": 5,
+    "levels": 6,
+    "min_cross": 13
+  },
+  "outro_big": "BONUS: WHICH LETTER?",
+  "outro": "Comment your letter + your score out of 3!",
+  "outro_say": "Bonus! Which letter gets the cookie? Comment it, plus your score!",
+  "sub_text": "New eye test every day",
+  "description": "Three tangled puzzles: only one line leads to the cookie. No fingers, just your eyes! How many did you get out of 3? And which letter wins the bonus round?\nSubscribe for a new eye test every day 🔔\n\n#tangledlines #eyetest #braintest #puzzle",
+  "tags": [
+    "tangled lines puzzle",
+    "which line",
+    "follow the line",
+    "eye test",
+    "brain test",
+    "visual puzzle",
+    "attention test",
+    "shorts"
+  ],
+  "category_id": "24",
+  "sub_y": 1790,
+  "sub_at": 12.5
+}
