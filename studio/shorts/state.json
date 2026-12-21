@@ -743,8 +743,8 @@
     },
     {
       "id": "s028",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "Natyo1qnxuQ",
+      "status": "published",
       "format": "oddone",
       "lang": "en",
       "title": "Find the Hidden Letter in 5 Seconds 👀 Only Sharp Eyes Get 3/3",
@@ -756,7 +756,9 @@
       "md5": "6cfe1197bda41d1343191d620ddb4bd6",
       "manual_sent_at": "2026-12-18T19:05+03:00",
       "note_reverted": "2026-12-17T23:00+03:00: manual_sent 2 günü geçti, kanalda yok (§13) → pending; yüklemeden önce kanal başlık kontrolü yapılır",
-      "manual_note": "18 Aralık elle paket; 20 Aralık 23:00 itibarıyla kanalda yok (2 gün), PUBLISH §13 → pending"
+      "manual_note": "18 Aralık elle paket; 20 Aralık 23:00 itibarıyla kanalda yok (2 gün), PUBLISH §13 → pending",
+      "published_at": "2026-12-21T19:03+03:00",
+      "published_by": "windsor"
     },
     {
       "id": "s023",
@@ -862,7 +864,7 @@
     {
       "id": "s030",
       "video_id": null,
-      "status": "pending",
+      "status": "manual_sent",
       "format": "lavarise",
       "lang": "en",
       "title": "The Lava Is Rising! Last Color Above It Wins · Color Race #12",
@@ -874,7 +876,8 @@
       "winner": "Blue",
       "duration_s": 21.2,
       "produced_at": "2026-12-17",
-      "md5": "f516ff43f324d21947e193761a2f5bc4"
+      "md5": "f516ff43f324d21947e193761a2f5bc4",
+      "manual_sent_at": "2026-12-21T19:05+03:00"
     },
     {
       "id": "s014",
@@ -1010,7 +1013,8 @@
     "Ugw3uJQhiDXheaTfDV14AaABAg",
     "UgyHP5E_77ecP0iEGPh4AaABAg",
     "UgzQG5kJG9MAKZUXaiR4AaABAg",
-    "UgwfOpvhCC9d-JN1rkh4AaABAg"
+    "UgwfOpvhCC9d-JN1rkh4AaABAg",
+    "Ugw8g9q3dYy-6YEjOcR4AaABAg"
   ],
   "content_pillars": [
     "Oyna (quiz, bulmaca, bilmece, tahmin)",
