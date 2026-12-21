@@ -1,5 +1,7 @@
 # Neuron Snack · Haftalık UZUN VİDEO talimatı (her cumartesi üretilir, pazar 19:00 yüklenir)
 
+> **DURDURULDU (21 Aralık 2026, kullanıcı onayı, GROWTH.md §D):** Kanal 300 aboneye ulaşana kadar uzun video üretilmez ve yüklenmez.
+
 Karar (7 Aralık, kanal yönetimi Claude'da): Shorts kanalı keşfettirir ama abone ve izlenme süresi uzun videodan gelir. Haftada 1 uzun video eklenir. Günlük yükleme hakkı 1 olduğu için pazar günü Shorts yerine uzun video yüklenir.
 
 ## 1. Neden bu format, bu süre

@@ -86,6 +86,8 @@ def race_overlay(ctx, im, t):
         txt = 'SEASON WINS:  ' + '  '.join(f"{e['name'].upper()} {e['wins']}" for e in lb)
         od.text((W / 2, 1848), txt, font=font('archivo', 34 if len(txt) < 46 else 30), fill=(255, 255, 255, int(255 * a)), anchor='mm')
         im = Image.alpha_composite(im.convert('RGBA'), ov).convert('RGB')
+    # 21 Dec: end card off by default (retention: viewers left in the last ~3 s, broke the loop). GROWTH.md §B
+    if not spec.get('end_card', False): return im
     tot = ctx.total; lf = float(spec.get('loop_fade', 0.4)); s0 = tot - lf - 2.2
     if t >= s0:
         a = ease_back((t - s0) / 0.35)

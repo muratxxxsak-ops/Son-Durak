@@ -1,4 +1,8 @@
-# Tales & Notes · Viral Shorts stüdyosu: günlük ÜRETİM talimatı (her sabah)
+# Neuron Snack (eski adı Tales & Notes) · Viral Shorts stüdyosu: günlük ÜRETİM talimatı (her sabah)
+
+> **21 Aralık 2026 (kullanıcı onayı):** Önce `GROWTH.md` §A–§F'yi oku; bu dosyayla çelişirse GROWTH.md §A–§F geçerli. Özet: %60 göz/dikkat, aksiyon 0. saniyede, kapanış kartı yok, seviye sistemi + "Brain Test Day N" serisi, izleyici anma (`state.json → shoutouts`), bonus cevabı ertesi gün (`bonus_pending`), uzun video yok (cumartesi üretim yok), skorlar sadece 72 saatten eski videolarla. **Bu görev yorumlara cevap YAZMAZ** (yorum görevi yazar).
+> **Tek seferlik (22 Aralık sabahı):** Kuyruktaki `pending` videoları §B'ye göre yeniden üret: spec'te `hook_say`'i en fazla 6 kelimeye indir, aksiyonu 0. saniyeye al (yarışlarda kapanış kartı motor tarafında zaten kapalı), seviye/Brain Test Day başlığını uygula, yeniden render et, `check_unique.py`, `media/shorts`'a koy, push et. Bitince `state.json → note_2026_12_22_rerender: true` yaz.
+
 
 Bu dosyayı her gün otomatik çalışan oturum izler. Kanal: "Neuron Snack" (eski adı Tales & Notes) (Windsor `youtube` hesap id: 148790).
 **Kullanıcı "dur" diyene kadar** her sabah günün videoları üretilir ve hazır bekletilir (`pending`). **Bu görev yükleme yapmaz.** Yayını ayrı "anlık paylaşım" görevi yapar: her slot saatinde sıradaki videoyu hemen herkese açık yükler (`PUBLISH.md`). Sadece YouTube'a yüklenir; Instagram, TikTok ya da başka hesaba hiçbir şey paylaşılmaz. Instagram görevi ayrıdır (`studio/apt13/INSTAGRAM.md`). Apartman 13'e yeni bölüm yüklenmez.
@@ -12,8 +16,8 @@ Bu dosyayı her gün otomatik çalışan oturum izler. Kanal: "Neuron Snack" (es
 ## 1. Analiz (önce bu)
 1. `get_data` (youtube) ile son 14 günün videolarını oku: `video, video_title, video_view_count, video_like_count, video_comment_count, published_at`. Varsa `views, average_view_percentage, engaged_views` de oku.
 2. `state.json → uploads[]` kayıtlarını video id ile eşleştir. `stats` alanını güncelle (izlenme, beğeni, yorum, ölçüm tarihi).
-3. Format bazında ortalama izlenmeyi, `engaged_views/views` oranını ve `average_view_percentage` değerini hesapla ve `state.json → format_scores` alanına yaz. Yayından 24 saat geçmemiş videolar hesaba katılmaz.
-4. Yeni yorumlara kısa, sıcak, videonun dilinde yanıt ver (`reply_to_comment`, günde en fazla 20). Spam ya da hakaret içeren yorumları `moderate_comment` → `heldForReview` yap.
+3. Format bazında ortalama izlenmeyi, abone/1.000 izlenme, `engaged_views/views` oranını ve `average_view_percentage` değerini hesapla ve `state.json → format_scores` alanına yaz. Yayından **72 saat** geçmemiş videolar hesaba katılmaz (YouTube Analytics 2–3 gün geriden gelir; boş gelmesi hata değildir).
+4. ~~Yorum yanıtı~~ (21 Aralık: kaldırıldı, yorumlara sadece yorum görevi cevap verir). Bunun yerine `state.json → shoutouts` içindeki `used:false` kayıt ve `bonus_pending` bugünün ilk göz/dikkat videosunda kullanılır (GROWTH.md §C).
 
 ## 2. Günün planı (günde 1 yayın, 7 Aralık kararı)
 - **ÖNCE `GROWTH.md`'yi oku ve uygula (10 Aralık, kullanıcı hedefi: 1000 abone + izlenme saati).** GROWTH.md ile bu bölüm çelişirse GROWTH.md geçerlidir: içerik karışımı %70 Renk Yarışları / %20 göz-dikkat / %10 deneme; explain, facts, chat, riddle, mindtrick, düz quiz park edildi ("her gün en az 2 öğren/merak videosu" kuralı kaldırıldı); numaralı seri ve abone çağrısı; uzun videoda Color Ball Tournament; raporda hedefe ilerleme.
@@ -21,7 +25,7 @@ Bu dosyayı her gün otomatik çalışan oturum izler. Kanal: "Neuron Snack" (es
 - Windsor ekip limiti **günde 1 YouTube yüklemesi**. Paylaşım görevi her gün 19:00'da (23:00 yedek) 1 video yükler (`PUBLISH.md`). Bu görevin işi kuyrukta **5 bekleyen video** olmasını sağlamak: yeni video sayısı = 5 − `pending` sayısı (en az 0, en fazla 2). Kuyruk 5 ya da daha fazlaysa sadece günün yeni format/varyant videosunu üret ve kuyruğun **başına değil, en iyi skorlu formatların arkasına** koy.
 - **Kuyruk sırası performansa göre:** `format_scores`'a göre en iyi formatlar öne alınır (aynı format art arda gelmeden). İlk veri (7 Aralık): escape 1.150 izlenme / 11 beğeni; quiz 49; explain 3; chat 0. Yani "izle + tahmin et" (escape, count, illusion, oddone, stroop) formatları "dinle" (explain, chat, facts) formatlarından önce gelir, ta ki veri aksini gösterene kadar.
 - **Kazanan formata yatırım:** Bir video kanal ortalamasının 3 katını geçerse, o formatın **farklı mekanikli** yeni varyantı (ör. escape: halka sayısı, yerçekimi, labirent, eliminasyon turnuvası) 2 gün içinde kuyruğa girer. Aynı video tekrar edilmez, mekanik değişir.
-- **Cumartesi:** `LONGFORM.md`'ye göre haftalık uzun videoyu üret (pazar 19:00'da yüklenir, o gün Shorts yüklenmez).
+- ~~Cumartesi uzun video~~ (21 Aralık: durduruldu, GROWTH.md §D). Pazar günü de Short yüklenir.
 - **Kullanıcının kesin kuralı: her video bir öncekinden farklı olacak, aynı video asla iki kez paylaşılmayacak.** Bu yüzden:
   - Bir format günde en fazla 1 kez kullanılır. Aynı format art arda gelmez, önceki günün son formatıyla da başlanmaz.
   - Aynı format tekrar kullanılırken **alt tarzı da değişir**: farklı konu/tema (ör. quiz: bilim → tarih → coğrafya → film), farklı mekanik (ör. escape: halka sayısı, top sayısı, yerçekimi, şekil, melodi), farklı tür (ör. chat: korku → komedi → gizem → romantik), farklı palet, arka plan, müzik, ses ve hız. Format + palet + arka plan + müzik kombinasyonu son 30 videoda kullanılmışsa kullanılmaz.

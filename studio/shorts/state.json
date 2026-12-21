@@ -1,6 +1,6 @@
 {
   "active": true,
-  "channel": "Tales & Notes",
+  "channel": "Neuron Snack",
   "youtube_account": "148790",
   "timezone": "Europe/Istanbul",
   "slots_local": [
@@ -1410,5 +1410,9 @@
       "shorts_views_total": 19596,
       "shorts_goal_90d": 10000000
     }
-  }
+  },
+  "brain_day": 1,
+  "shoutouts": [],
+  "bonus_pending": null,
+  "note_2026_12_21_plan": "Kullanıcı onayı: tek merkez (bu proje), abone odaklı kurallar GROWTH.md §A–§F, uzun video durduruldu, yorumlara sadece yorum görevi cevap verir."
 }

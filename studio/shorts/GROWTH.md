@@ -1,4 +1,44 @@
-# Neuron Snack · BÜYÜME PLANI (10 Aralık 2026, kullanıcı hedefi) — ÜRETİM VE PAYLAŞIM GÖREVLERİ BUNU HER GÜN UYGULAR
+# Neuron Snack · BÜYÜME PLANI — ÜRETİM VE PAYLAŞIM GÖREVLERİ BUNU HER GÜN UYGULAR
+
+> **21 Aralık 2026 güncellemesi (kullanıcı onayı, bu dosyada en üstteki kural geçerli):** Kullanıcı: "abone ve izlenme odaklı olmamız lazım, daha çok ve daha hızlı abone kasmamız gerek." Tüm otomasyon artık tek projeden yönetiliyor (üretim, paylaşım, yorum görevleri). Aşağıdaki **§A–§F** eski bölümlerle çelişirse **§A–§F geçerlidir**. Gerekçe: 21 Aralık kanal incelemesi (retention eğrileri, format bazlı abone kazancı).
+
+## §A. İçerik karışımı (yeni)
+- **%60 · Göz/dikkat (abone getiren aile):** oddone, gizli harf/sayı, spotdiff, illusion, shellgame, shadow, stroop, tangle ve bu aileden yeni varyantlar. 13 abonenin çoğu bu aileden geldi (s006 oddone 3.068 izlenme +5 abone).
+- **%30 · Renk Yarışları:** sadece tutan mekanikler (territory, escape, lastball, marblerace, sumo ve yeni mekanikler). **Plinko park edildi** (≤568 izlenme).
+- **%10 · Deneme:** haftada en fazla 1 yeni tür.
+- Kuyruk sırası: göz/dikkat → göz/dikkat → yarış → … (aynı format art arda gelmez).
+
+## §B. Retention kuralları (her yeni video, zorunlu)
+- **Aksiyon 0. saniyede başlar.** Bulmaca/yarış ilk karede ekranda ve hareket halinde olur. Sesli giriş (`hook_say`) **en fazla 6 kelime / 1,5 sn** ve aksiyonun ÜSTÜNE konuşulur; giriş bitene kadar beklenmez. Neden: yarışlarda izleyicinin ~%30'u 4–7. saniyede, sesli giriş bitip yarış başlarken çıkıyor.
+- **Kapanış kartı yok.** Son 3 saniyedeki "Tomorrow / Subscribe" ekranı kaldırıldı (`race_overlay` artık `end_card: true` verilmedikçe çizmez). Cevap/kazanan gösterildikten en geç **1 sn** sonra video ilk kareye döner. Neden: son ~%12'de izleyicinin üçte biri çıkıyordu ve döngü bozuluyordu.
+- Süre **18–30 sn** (ideal 20–25).
+- Bonus soru kalabilir ama ayrı bir ekran olarak değil, son seviyenin cevabıyla aynı karede, alt şeritte.
+
+## §C. Abone ve bağlılık mekanikleri (her video)
+1. **Seviye sistemi:** göz/dikkat videoları 3–5 seviyeli olur, etiketler büyük: "LEVEL 1 · EASY" → "LEVEL 5 · IMPOSSIBLE". Ekranda sürekli "SCORE ?/N" sayacı. Başlık ve açıklama skor yorumuna çağırır ("Comment your score /5").
+2. **Numaralı günlük seri:** göz/dikkat videoları "Brain Test Day N" serisidir (`state.json → brain_day`, her yayında +1; başlangıç 1). Başlık kalıbı: `<merak kancası> · Brain Test Day N` (40–70 karakter). Yarışlar "Color Race #N" olarak kalır ama başlıkta numara sona gelir, kanca öne.
+3. **Yarına bağ:** son seviyede, alt şeritte küçük yazı: "Day N+1 is harder · Subscribe" (ayrı ekran değil, en fazla 1,5 sn).
+4. **Merak boşluğu:** bonus sorunun cevabı videoda verilmez; ertesi günün videosunda ilk seviyede üst şeritte "Yesterday's bonus: B ✓" olarak gösterilir (`state.json → bonus_pending`).
+5. **İzleyici anma:** yorum görevi her gün en iyi/ilk doğru cevabı veren izleyicinin görünen adını `state.json → shoutouts[]` içine yazar (`{name, video, date, used:false}`). Üretim görevi ertesi videonun 1. seviyesinde 2 sn'lik küçük şerit koyar: "Sharpest eyes yesterday: <name> 👀" ve kaydı `used:true` yapar. Sadece görünen ad; link, e-posta ya da kişisel bilgi yok; uygunsuz ad kullanılmaz.
+6. **Abone kartı:** ortadaki 2,4 sn'lik `sub_nudge` kalır; en heyecanlı ana (son seviyeye giriş / yarışın ortası) konur, oyunun önemli yerini kapatmaz.
+7. **Uydurma istatistik yasak:** "only 3% can find it" gibi oranlar kullanılmaz (doğrulanamaz). Yerine "Level 5 is IMPOSSIBLE", "Can you beat level 5?" gibi iddiasız kancalar.
+8. **Kanal açıklaması ve oynatma listeleri:** Windsor kanal açıklamasını değiştiremiyor ve oynatma listesi oluşturamıyor. Kullanıcı listeleri ("Brain Test Daily", "Color Race") oluşturursa id'leri `state.json → playlists`'e yazılır ve paylaşım görevi her videoyu listesine ekler.
+
+## §D. Uzun videolar şimdilik DURDURULDU
+- L001–L003 toplam ~25 izlenme aldı. Kanal 300 aboneye ulaşana kadar uzun video üretilmez ve yüklenmez. **Pazar günleri de Short yüklenir.** Cumartesi uzun video üretimi yapılmaz.
+- 300 abonede: en iyi Shorts'ların derlemesi ("Brain Test Marathon") olarak yeniden değerlendirilir.
+
+## §E. Ölçüm
+- YouTube Analytics 2–3 gün geriden gelir. **Format skorları ve "en iyi/en kötü" kararları sadece 72 saatten eski videolarla** yapılır; daha yeni videolar için "analytics henüz yok" yazılır, sorun olarak raporlanmaz.
+- Raporda her gün: abone (`subscriber_count`), son 7 gün abone kazancı, formata göre abone/1.000 izlenme. Ana metrik **abone/1.000 izlenme**, ikinci metrik engaged/views.
+
+## §F. Yorumlar
+- Yorumlara **sadece yorum görevi** cevap verir. Üretim ve paylaşım görevleri cevap yazmaz.
+- Abone daveti en fazla her 4 cevapta 1 kez. Diğer cevaplar izleyiciyle sohbet eder (skor sor, seviye sor).
+
+---
+
+## (Eski plan, 10 Aralık — §A–§F ile çelişmeyen kısımları geçerli)
 
 **Kullanıcı (10 Aralık 23:24):** "Kanal senin, nasıl istersen öyle yap. Abone ve izlenme kas; 10 binlerce, yüz binlerce izlenme alacak duruma getir. Hedef 1000 abone ve izlenme saati. Hedefe ulaşana kadar devam et."
 
