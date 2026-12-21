@@ -1,6 +1,6 @@
 # Neuron Snack (eski adı Tales & Notes) · Viral Shorts stüdyosu: günlük ÜRETİM talimatı (her sabah)
 
-> **21 Aralık 2026 (kullanıcı onayı):** Önce `GROWTH.md` §A–§F'yi oku; bu dosyayla çelişirse GROWTH.md §A–§F geçerli. Özet: %60 göz/dikkat, aksiyon 0. saniyede, kapanış kartı yok, seviye sistemi + "Brain Test Day N" serisi, izleyici anma (`state.json → shoutouts`), bonus cevabı ertesi gün (`bonus_pending`), uzun video yok (cumartesi üretim yok), skorlar sadece 72 saatten eski videolarla. **Bu görev yorumlara cevap YAZMAZ** (yorum görevi yazar).
+> **21 Aralık 2026 (kullanıcı onayı):** Önce `GROWTH.md` §A–§F'yi oku; bu dosyayla çelişirse GROWTH.md §A–§F geçerli. Özet: %60 göz/dikkat, aksiyon 0. saniyede, kapanış kartı yok, seviye sistemi + "Brain Test Day N" serisi, Snack Squad (`state.json → squad`), bonus cevabı ertesi gün (`bonus_pending`), uzun video yok (cumartesi üretim yok), skorlar sadece 72 saatten eski videolarla. **Bu görev yorumlara cevap YAZMAZ** (yorum görevi yazar).
 > **Tek seferlik (22 Aralık sabahı):** Kuyruktaki `pending` videoları §B'ye göre yeniden üret: spec'te `hook_say`'i en fazla 6 kelimeye indir, aksiyonu 0. saniyeye al (yarışlarda kapanış kartı motor tarafında zaten kapalı), seviye/Brain Test Day başlığını uygula, yeniden render et, `check_unique.py`, `media/shorts`'a koy, push et. Bitince `state.json → note_2026_12_22_rerender: true` yaz.
 
 
@@ -17,7 +17,7 @@ Bu dosyayı her gün otomatik çalışan oturum izler. Kanal: "Neuron Snack" (es
 1. `get_data` (youtube) ile son 14 günün videolarını oku: `video, video_title, video_view_count, video_like_count, video_comment_count, published_at`. Varsa `views, average_view_percentage, engaged_views` de oku.
 2. `state.json → uploads[]` kayıtlarını video id ile eşleştir. `stats` alanını güncelle (izlenme, beğeni, yorum, ölçüm tarihi).
 3. Format bazında ortalama izlenmeyi, abone/1.000 izlenme, `engaged_views/views` oranını ve `average_view_percentage` değerini hesapla ve `state.json → format_scores` alanına yaz. Yayından **72 saat** geçmemiş videolar hesaba katılmaz (YouTube Analytics 2–3 gün geriden gelir; boş gelmesi hata değildir).
-4. ~~Yorum yanıtı~~ (21 Aralık: kaldırıldı, yorumlara sadece yorum görevi cevap verir). Bunun yerine `state.json → shoutouts` içindeki `used:false` kayıt ve `bonus_pending` bugünün ilk göz/dikkat videosunda kullanılır (GROWTH.md §C).
+4. ~~Yorum yanıtı~~ (21 Aralık: kaldırıldı, yorumlara sadece yorum görevi cevap verir). Bunun yerine `state.json → squad` içindeki `used:false` kayıtlar ve `bonus_pending` bugünün ilk göz/dikkat videosunda kullanılır (GROWTH.md §C).
 
 ## 2. Günün planı (günde 1 yayın, 7 Aralık kararı)
 - **ÖNCE `GROWTH.md`'yi oku ve uygula (10 Aralık, kullanıcı hedefi: 1000 abone + izlenme saati).** GROWTH.md ile bu bölüm çelişirse GROWTH.md geçerlidir: içerik karışımı %70 Renk Yarışları / %20 göz-dikkat / %10 deneme; explain, facts, chat, riddle, mindtrick, düz quiz park edildi ("her gün en az 2 öğren/merak videosu" kuralı kaldırıldı); numaralı seri ve abone çağrısı; uzun videoda Color Ball Tournament; raporda hedefe ilerleme.
