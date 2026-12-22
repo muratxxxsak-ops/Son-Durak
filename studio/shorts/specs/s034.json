@@ -8,49 +8,49 @@
   "music": "tension",
   "seed": 3421,
   "bg_style": "grid",
-  "title": "Which Line Leads to the Cookie? 👀 Eyes Only, No Fingers!",
+  "title": "Which Line Leads to the Cookie? 👀 Eyes Only · Brain Test Day 2",
   "hook_big": "WHO GETS THE COOKIE?",
-  "hook": "Follow the lines with your EYES only. Round 3 is a mess!",
-  "hook_say": "Only one line leads to the cookie. Eyes only, no fingers!",
+  "hook_say": "Eyes only! Who gets the cookie?",
   "rounds": [
     {
-      "label": "ROUND 1",
+      "label": "LEVEL 1",
       "task": "EASY",
-      "say": "Round one.",
+      "say": "",
       "lines": 3,
       "levels": 4,
       "min_cross": 3,
-      "time": 3.0
+      "time": 3.2
     },
     {
-      "label": "ROUND 2",
+      "label": "LEVEL 2",
       "task": "TRICKY",
-      "say": "Round two. Four lines.",
+      "say": "Level two. Four lines.",
       "lines": 4,
       "levels": 5,
       "min_cross": 7,
-      "time": 3.0
+      "time": 3.6
     },
     {
-      "label": "ROUND 3",
-      "task": "EVIL",
-      "say": "Round three. Focus!",
+      "label": "LEVEL 3",
+      "task": "HARD",
+      "say": "Level three. Focus!",
       "lines": 5,
       "levels": 6,
       "min_cross": 12,
-      "time": 3.5
+      "time": 4.2
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "IMPOSSIBLE",
+      "say": "Level four. Good luck!",
+      "lines": 5,
+      "levels": 7,
+      "min_cross": 17,
+      "time": 5.0
     }
   ],
-  "bonus": {
-    "lines": 5,
-    "levels": 6,
-    "min_cross": 13
-  },
-  "outro_big": "BONUS: WHICH LETTER?",
-  "outro": "Comment your letter + your score out of 3!",
-  "outro_say": "Bonus! Which letter gets the cookie? Comment it, plus your score!",
-  "sub_text": "New eye test every day",
-  "description": "Three tangled puzzles: only one line leads to the cookie. No fingers, just your eyes! How many did you get out of 3? And which letter wins the bonus round?\nSubscribe for a new eye test every day 🔔\n\n#tangledlines #eyetest #braintest #puzzle",
+  "sub_text": "New brain test every day",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nFour tangled puzzles, one cookie each. No fingers, just your eyes! Comment your score /4!\nSubscribe so you never miss a brain test 🔔\n\nBONUS: how many times do the lines cross in Level 4? The answer comes in the next Brain Test.\n\n#eyetest #braintest #puzzle #tangledlines",
   "tags": [
     "tangled lines puzzle",
     "which line",
@@ -62,6 +62,10 @@
     "shorts"
   ],
   "category_id": "24",
-  "sub_y": 1790,
-  "sub_at": 12.5
+  "sub_y": 1785,
+  "levels_mode": true,
+  "brain_day": 2,
+  "bonus_text": "BONUS: How many times do the lines cross?",
+  "squad_invite": true,
+  "strip_y": 1785
 }

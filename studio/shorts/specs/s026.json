@@ -6,37 +6,82 @@
   "rate": "+8%",
   "palette": "sunset",
   "music": "none",
-  "seed": 2601,
+  "seed": 2613,
   "race_no": 10,
   "title": "Every Bounce Makes It Bigger: Which Color Wins? · Color Race #10",
-  "description": "Comment your color BEFORE it starts! New race every day.\nSubscribe so you never miss a race 🔔\n\nFour balls, one round arena. Every time a ball hits the wall it grows a little, and bigger balls shove smaller ones around. The first color to reach full size wins. Every bounce and every growth step comes from the physics simulation.\n\nFull tournament on our channel 🏆\n\n#colorrace #satisfying #physicssimulation #bouncingballs",
-  "tags": ["every bounce bigger", "growing ball", "color race", "which color wins", "physics simulation", "satisfying", "bouncing balls", "shorts"],
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nComment your color BEFORE it starts! New race every day.\nSubscribe so you never miss a race 🔔\n\nFour balls, one round arena. Every time a ball hits the wall it grows a little, and bigger balls shove smaller ones around. The first color to reach full size wins. Every bounce and every growth step comes from the physics simulation.\n\nFull tournament on our channel 🏆\n\n#colorrace #satisfying #physicssimulation #bouncingballs",
+  "tags": [
+    "every bounce bigger",
+    "growing ball",
+    "color race",
+    "which color wins",
+    "physics simulation",
+    "satisfying",
+    "bouncing balls",
+    "shorts"
+  ],
   "category_id": "24",
   "hook": "EVERY BOUNCE MAKES IT BIGGER",
   "hook_sub": "PICK YOUR COLOR NOW!",
-  "hook_say": "Every bounce makes the ball bigger. First color to full size wins. Pick your color now!",
+  "hook_say": "Bounce, grow, win! Pick your color!",
   "balls": [
-    {"name": "Pink", "color": [255, 70, 170]},
-    {"name": "Blue", "color": [40, 110, 255]},
-    {"name": "Lime", "color": [150, 230, 40]},
-    {"name": "Purple", "color": [150, 70, 240]}
+    {
+      "name": "Pink",
+      "color": [
+        255,
+        70,
+        170
+      ]
+    },
+    {
+      "name": "Blue",
+      "color": [
+        40,
+        110,
+        255
+      ]
+    },
+    {
+      "name": "Lime",
+      "color": [
+        150,
+        230,
+        40
+      ]
+    },
+    {
+      "name": "Purple",
+      "color": [
+        150,
+        70,
+        240
+      ]
+    }
   ],
   "R": 420,
   "r0": 32,
   "target": 118,
-  "grow": 3.0,
+  "grow": 2.6,
   "gravity": 1400,
   "vmin": 650,
   "vmax": 1500,
-  "arena": [22, 16, 40],
-  "end_window": [16, 22],
+  "arena": [
+    22,
+    16,
+    40
+  ],
+  "end_window": [
+    16.7,
+    22
+  ],
   "min_lead_changes": 2,
   "photo_finish": 2,
   "melody": "elise",
   "transpose": 0,
   "win_text": "{name} WINS!",
-  "cta": "Did YOUR color grow first?",
-  "bonus": "Bonus: which color ends up SMALLEST in the rematch? Comment!",
+  "cta": "Did YOU pick the winner?",
   "sub_text": "New color race every day",
-  "sub_y": 1840
+  "sub_y": 1840,
+  "squad_invite": true,
+  "strip_y": 1850
 }

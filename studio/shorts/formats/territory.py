@@ -11,6 +11,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 from engine import W, H, FPS, font, mix, clamp01, ease_back, text_block, text_sprite, scaled_paste, gradient
 from formats.escape import MELODIES
+from formats.common import win_tail, win_at
 
 BX0, BY0, BS = 60, 470, 960   # board box
 DT = 1 / 240
@@ -100,7 +101,7 @@ def setup(ctx):
             best = s; break
     if best is None: best = spec.get('seed', 1)
     ctx.sim = simulate(spec, best, record=True)
-    ctx.end = ctx.sim['end']; ctx.total_override = ctx.end + 3.6; ctx.seed_used = best
+    ctx.end = ctx.sim['end']; ctx.total_override = ctx.end + win_tail(ctx.spec); ctx.seed_used = best
     names = [b['name'] for b in spec['balls']]
     print('territory seed', best, 'final', dict(zip(names, ctx.sim['final'].tolist())), 'winner', names[ctx.sim['winner']],
           'margin', ctx.sim['margin'], 'stable lead changes', [(round(t, 1), names[l]) for t, l in ctx.sim['stable']])
@@ -172,18 +173,18 @@ def draw(ctx, t):
             sp = text_sprite(f'{names[ld].upper()} TAKES THE LEAD!', 'anton', 74, cols[ld], 8, (0, 0, 0))
             scaled_paste(im, sp, W / 2, BY0 + BS / 2, a)
     if t >= ctx.end:
-        wnr = ctx.sim['winner']; a = ease_back((t - ctx.end) / 0.5)
+        wnr = ctx.sim['winner']; a = ease_back((t - ctx.end) / win_at(spec, 0.5, 0.25))
         ov = Image.new('RGBA', (W, H), (0, 0, 0, 0))
         ImageDraw.Draw(ov).rounded_rectangle((70, BY0 + 170, W - 70, BY0 + 760), radius=40, fill=(0, 0, 0, int(175 * clamp01((t - ctx.end) / 0.3))))
         im = Image.alpha_composite(im.convert('RGBA'), ov).convert('RGB')
         sp = text_sprite(spec.get('win_text', '{name} TAKES THE BOARD!').format(name=names[wnr].upper()), 'anton', 120, cols[wnr], 12, (0, 0, 0))
         scaled_paste(im, sp, W / 2, BY0 + 300, a)
         dd = ImageDraw.Draw(im)
-        if t > ctx.end + 0.6:
+        if t > ctx.end + win_at(spec, 0.6):
             pct = round(100 * ctx.sim['final'][wnr] / tot)
             dd.text((W / 2, BY0 + 420), f'{pct}% OF THE BOARD', font=font('archivo', 54), fill=(255, 255, 255), anchor='mm')
-        if t > ctx.end + 0.9:
+        if t > ctx.end + win_at(spec, 0.9):
             text_block(dd, spec.get('cta', 'Did your color win?'), 'archivo', W / 2, BY0 + 530, 880, 110, pal['fg'], start=54, stroke=5)
-            if spec.get('bonus'):
+            if spec.get('bonus') and win_tail(spec) > 2.5:
                 text_block(dd, spec['bonus'], 'archivo', W / 2, BY0 + 660, 880, 130, pal['acc2'], start=46, stroke=5)
     return im

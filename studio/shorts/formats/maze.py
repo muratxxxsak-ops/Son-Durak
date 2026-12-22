@@ -12,8 +12,9 @@ never written by hand.
 import math, random
 from collections import deque
 from PIL import Image, ImageDraw, ImageFilter
-from engine import W, H, FPS, font, mix, clamp01, ease_back, text_block, text_sprite, scaled_paste, gradient
+from engine import auto_stroke, W, H, FPS, font, mix, clamp01, ease_back, text_block, text_sprite, scaled_paste, gradient
 from formats.escape import MELODIES
+from formats.common import win_tail, win_at
 
 BX0, BY0, BS = 60, 470, 960
 DIRS = [(0, -1), (1, 0), (0, 1), (-1, 0)]   # (dx, dy): N E S W
@@ -96,7 +97,7 @@ def setup(ctx):
             best = s; break
     if best is None: best = spec.get('seed', 1); print('maze: no seed met all rules, using', best)
     ctx.sim = simulate(spec, best, record=True); ctx.seed_used = best
-    ctx.end = ctx.sim['end']; ctx.total_override = ctx.end + 3.6
+    ctx.end = ctx.sim['end']; ctx.total_override = ctx.end + win_tail(ctx.spec)
     names = [x['name'] for x in spec['balls']]
     print('maze seed', best, 'end', round(ctx.end, 2), 'winner', names[ctx.sim['winner']], 'start dist', ctx.sim['d0'],
           'final dist', ctx.sim['final_d'], 'leads', [(round(t, 1), names[l]) for t, l in ctx.sim['stable']])
@@ -170,11 +171,11 @@ def draw(ctx, t):
     # header
     text_block(d, spec['hook'], 'anton', W / 2, 245, 820, 220, pal['fg'], start=104, stroke=6)
     if t < ctx.end:
-        d.text((W / 2, 400), spec.get('hook_sub', 'PICK YOUR COLOR NOW!'), font=font('archivo', 50), fill=pal['acc2'], anchor='mm', stroke_width=5, stroke_fill=(0, 0, 0))
+        d.text((W / 2, 400), spec.get('hook_sub', 'PICK YOUR COLOR NOW!'), font=font('archivo', 50), fill=pal['acc2'], anchor='mm', stroke_width=5, stroke_fill=auto_stroke(pal['acc2']))
     # live distance panel
     dist = sim['dist']; cur = [dist[x['cur']] for x in nxt]; d0 = sim['d0']
     m = min(cur); lead = cur.index(m) if cur.count(m) == 1 else None
-    d.text((W / 2, 1478), 'STEPS TO THE CENTER', font=font('archivo', 36), fill=pal['fg'], anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0))
+    d.text((W / 2, 1478), 'STEPS TO THE CENTER', font=font('archivo', 36), fill=pal['fg'], anchor='mm', stroke_width=4, stroke_fill=auto_stroke(pal['fg']))
     cw = BS / len(cols)
     for i in range(len(cols)):
         cx = BX0 + cw * (i + 0.5)
@@ -183,27 +184,27 @@ def draw(ctx, t):
         bw = cw - 50; fx = clamp01(1 - cur[i] / max(1, max(d0)))
         d.rounded_rectangle((cx - bw / 2, 1615, cx + bw / 2, 1637), radius=11, fill=(0, 0, 0))
         if fx > 0.01: d.rounded_rectangle((cx - bw / 2, 1615, cx - bw / 2 + bw * fx, 1637), radius=11, fill=cols[i])
-        d.text((cx, 1672), names[i].upper(), font=font('archivo', 34), fill=pal['fg'], anchor='mm', stroke_width=3, stroke_fill=(0, 0, 0))
+        d.text((cx, 1672), names[i].upper(), font=font('archivo', 34), fill=pal['fg'], anchor='mm', stroke_width=3, stroke_fill=auto_stroke(pal['fg']))
     if t < ctx.end:
         lab = f'CLOSEST: {names[lead].upper()}' if lead is not None else 'NECK AND NECK!'
-        d.text((W / 2, 1740), lab, font=font('archivo', 46), fill=cols[lead] if lead is not None else pal['fg'], anchor='mm', stroke_width=5, stroke_fill=(0, 0, 0))
+        d.text((W / 2, 1740), lab, font=font('archivo', 46), fill=cols[lead] if lead is not None else pal['fg'], anchor='mm', stroke_width=5, stroke_fill=(0, 0, 0) if lead is not None else auto_stroke(pal['fg']))
     for (t0, ld) in sim['stable'][1:]:
         if 0 <= t - t0 < 0.9 and t < ctx.end:
             a = ease_back((t - t0) / 0.3) * (1 if t - t0 < 0.7 else clamp01((0.9 - (t - t0)) / 0.2))
             sp = text_sprite(f'{names[ld].upper()} TAKES THE LEAD!', 'anton', 74, cols[ld], 8, (0, 0, 0))
             scaled_paste(im, sp, W / 2, BY0 + BS / 2, a)
     if t >= ctx.end:
-        wnr = sim['winner']; a = ease_back((t - ctx.end) / 0.5)
+        wnr = sim['winner']; a = ease_back((t - ctx.end) / win_at(spec, 0.5, 0.25))
         ov = Image.new('RGBA', (W, H), (0, 0, 0, 0))
         ImageDraw.Draw(ov).rounded_rectangle((70, BY0 + 170, W - 70, BY0 + 760), radius=40, fill=(0, 0, 0, int(180 * clamp01((t - ctx.end) / 0.3))))
         im = Image.alpha_composite(im.convert('RGBA'), ov).convert('RGB')
         sp = text_sprite(spec.get('win_text', '{name} ESCAPES!').format(name=names[wnr].upper()), 'anton', 116, cols[wnr], 12, (0, 0, 0))
         scaled_paste(im, sp, W / 2, BY0 + 300, a)
         dd = ImageDraw.Draw(im)
-        if t > ctx.end + 0.6:
+        if t > ctx.end + win_at(spec, 0.6):
             dd.text((W / 2, BY0 + 420), f'CENTER IN {ctx.end:.1f} SECONDS', font=font('archivo', 54), fill=(255, 255, 255), anchor='mm')
-        if t > ctx.end + 0.9:
+        if t > ctx.end + win_at(spec, 0.9):
             text_block(dd, spec.get('cta', 'Did your color win?'), 'archivo', W / 2, BY0 + 530, 880, 110, pal['fg'], start=54, stroke=5)
-            if spec.get('bonus'):
+            if spec.get('bonus') and win_tail(spec) > 2.5:
                 text_block(dd, spec['bonus'], 'archivo', W / 2, BY0 + 660, 880, 130, pal['acc2'], start=46, stroke=5)
     return im

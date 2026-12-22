@@ -1,0 +1,115 @@
+{
+  "id": "s035",
+  "format": "ghost",
+  "lang": "en",
+  "voice": "bf_isabella",
+  "rate": "+10%",
+  "palette": "neon",
+  "music": "chill",
+  "seed": 3501,
+  "bg_style": "dots",
+  "hook_big": "PAUSE = IT VANISHES",
+  "hook_say": "Pause, and the number disappears!",
+  "category_id": "24",
+  "tags": [
+    "optical illusion",
+    "hidden number",
+    "pause the video",
+    "brain test",
+    "eye test",
+    "motion illusion",
+    "can you see it",
+    "shorts"
+  ],
+  "rounds": [
+    {
+      "label": "LEVEL 1",
+      "task": "EASY",
+      "say": "",
+      "digits": 1,
+      "move": [
+        0,
+        1
+      ],
+      "bg": [
+        0,
+        0
+      ],
+      "snow": 0,
+      "time": 3.2
+    },
+    {
+      "label": "LEVEL 2",
+      "task": "TRICKY",
+      "say": "Level two.",
+      "digits": 2,
+      "move": [
+        0,
+        1
+      ],
+      "bg": [
+        0,
+        0
+      ],
+      "snow": 0.08,
+      "time": 2.8
+    },
+    {
+      "label": "LEVEL 3",
+      "task": "HARD",
+      "say": "Level three.",
+      "digits": 2,
+      "move": [
+        1,
+        0
+      ],
+      "bg": [
+        0,
+        1
+      ],
+      "snow": 0.1,
+      "time": 3.0
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "EVIL",
+      "say": "Level four.",
+      "digits": 3,
+      "move": [
+        0,
+        -1
+      ],
+      "bg": [
+        1,
+        0
+      ],
+      "snow": 0.14,
+      "time": 3.4
+    },
+    {
+      "label": "LEVEL 5",
+      "task": "IMPOSSIBLE",
+      "say": "Level five. Good luck!",
+      "digits": 3,
+      "move": [
+        1,
+        0
+      ],
+      "bg": [
+        0,
+        0
+      ],
+      "snow": 0.3,
+      "time": 4.0
+    }
+  ],
+  "levels_mode": true,
+  "brain_day": 3,
+  "title": "Pause and the Number Disappears 🤯 Can You See It? · Brain Test Day 3",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nFive hidden numbers made of pure noise. You can only see them while the video is moving: pause it and they vanish. Comment your score /5!\nSubscribe so you never miss a brain test 🔔\n\nBONUS: add up all five numbers! The answer comes in the next Brain Test.\n\n#opticalillusion #eyetest #braintest #hiddennumber",
+  "bonus_text": "BONUS: Add up all 5 numbers!",
+  "squad_invite": true,
+  "sub_text": "New brain test every day",
+  "sub_y": 1785,
+  "strip_y": 1785
+}

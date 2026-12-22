@@ -1,7 +1,7 @@
 # Neuron Snack (eski adı Tales & Notes) · Viral Shorts stüdyosu: günlük ÜRETİM talimatı (her sabah)
 
 > **21 Aralık 2026 (kullanıcı onayı):** Önce `GROWTH.md` §A–§F'yi oku; bu dosyayla çelişirse GROWTH.md §A–§F geçerli. Özet: %60 göz/dikkat, aksiyon 0. saniyede, kapanış kartı yok, seviye sistemi + "Brain Test Day N" serisi, Snack Squad (`state.json → squad`), bonus cevabı ertesi gün (`bonus_pending`), uzun video yok (cumartesi üretim yok), skorlar sadece 72 saatten eski videolarla. **Bu görev yorumlara cevap YAZMAZ** (yorum görevi yazar).
-> **Tek seferlik (22 Aralık sabahı):** Kuyruktaki `pending` videoları §B'ye göre yeniden üret: spec'te `hook_say`'i en fazla 6 kelimeye indir, aksiyonu 0. saniyeye al (yarışlarda kapanış kartı motor tarafında zaten kapalı), seviye/Brain Test Day başlığını uygula, yeniden render et, `check_unique.py`, `media/shorts`'a koy, push et. Bitince `state.json → note_2026_12_22_rerender: true` yaz.
+> **Teknik (22 Aralık):** Göz/dikkat spec'lerinde `levels_mode: true` (giriş/kapanış ekranı yok, sayaç 0. saniyede başlar; `stroop`, `shadow`, `tangle`, `ghost` destekler, diğer göz formatları yeniden kullanılmadan önce eklenmeli). Ortak alanlar (`formats/common.py → series_overlay`): `brain_day`, `bonus_text`, `squad_invite: true` (şerit iki kez), `strip_y`, `prev_bonus` ("Yesterday's bonus" şeridi; örn. "9 blocks"), `squad_names: [..]` (karşılama şeridi). `brain_day` videoya gömülüdür: kuyruk sırası değişirse numara için yeniden render gerekir. Yarışlar kazanandan 1,5 sn sonra biter (`win_tail`). Windsor kotası doluysa istatistik için `python3 yt_api.py stats` / `check` çalışır.
 
 
 Bu dosyayı her gün otomatik çalışan oturum izler. Kanal: "Neuron Snack" (eski adı Tales & Notes) (Windsor `youtube` hesap id: 148790).

@@ -1,5 +1,17 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2026-12-22 (salı sabah üretimi)
+- **Dün paylaşılan (21 Aralık):** 19:00 s028 oddone "Find the Hidden Letter in 5 Seconds 👀" (Natyo1qnxuQ, Windsor): ~11 saatte 1.219 izlenme, 10 beğeni, 4 yorum. s030 Race #12 elle paket, kanalda henüz yok.
+- **Abone:** 14 / 1.000. Son 7 gün (15–21 Aralık) +7 / −3; analytics şimdilik 19 Aralık'a kadar geliyor. Shorts toplam ~20.848 izlenme.
+- **Abone/1.000 izlenme (sadece 72 saatten eski):** plinko 1,90 (az izlenme, 2 abone) · territory 1,48 · oddone 1,15 · spotdiff 0,85 · illusion 0,72 · escape, marblerace, lastball, sumo 0. s031 shellgame 72 saati doldurmadı; ilk veri iyi görünüyor (+2 abone, %83 izlenme), skora girmedi.
+- **En iyi:** s006 oddone 3.073. **En kötü (72s+):** chat 11, count 12.
+- **Yeniden üretilen 6 video (GROWTH §B–§C):** aksiyon 0. saniyede, giriş en fazla 6 kelime, bonus alt şeritte, kazanandan 1,5 sn sonra döngü, Snack Squad şeridi 2 kez, açıklamada ilk satır davet. s026'da toplar daha yavaş büyüyor (süre 18 sn üstünde kalsın diye), yeni simülasyonda kazanan Purple değil **Lime**.
+- **Yeni video ve yeni format:** s035 `ghost` "Pause and the Number Disappears 🤯" (5 seviye, 23,8 sn, bf_isabella). Tek karede sayı görünmüyor, hareket analizinde 5 seviye de okunuyor.
+- **Kuyruk (7):** s033 shadow (Day 1) → s034 tangle (Day 2) → s026 yarış #10 → s035 ghost (Day 3) → s014 stroop (Day 4) → s027 yarış #11 → s032 yarış #13. Hepsi check_unique OK.
+- **Bonus cevapları:** s033 9 blok · s034 22 kesişim · s035 1228 · s014 green.
+- **Snack Squad:** listede ad yok, karşılama şeridi konmadı. `bonus_pending` boş, dünün bonus cevabı yok.
+- **Sorunlar:** Windsor'un günlük YouTube kotası sabah dolmuştu; analiz kendi YouTube API'mizle yapıldı. Kuyrukta sonda iki yarış art arda, yarınki göz/dikkat videosu araya girmeli.
+
 ## 2026-12-21 (pazartesi sabah üretimi)
 - **Dün paylaşılan (20 Aralık, pazar):** 23:01 L003 uzun video "30 Optical Illusions That Break Your Brain 🧠 Count How Many Fool You" (DVyYl67-Hfk, Windsor, 23:00 yedek slot; kapak yüklendi). Pazar olduğu için Shorts yok. s028 oddone harf seti kanalda hâlâ yok → `pending` (kuyrukta ilk).
 - **Veri (06:20, ömür boyu izlenme):** **s006 oddone 3.070 / 30 beğeni / 12 yorum / +5 abone** · s008 illusion 1.436 · **s024 territory 1.348 (+2 abone, engaged %55)** · s022 illusion 1.324 · s002 escape 1.314 · s025 oddone shade 1.298 · **s031 shellgame 1.284 / 8 beğeni / 3 yorum (~34 saat)** · s018 marblerace 1.272 · s019 escape 1.265 · s016 lastball 1.227 · s020 lastball 1.218 · s023 sumo 1.197 · s029 spotdiff 1.168 · s021 plinko 568 · s017 plinko 482 · s007 quiz 86 · s012 explain 17 · L002 uzun 14 · s015 count 12 · L001 uzun 11 · s009 chat 10 · L003 uzun 1 (~10 saat).
