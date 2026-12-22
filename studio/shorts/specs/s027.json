@@ -9,7 +9,7 @@
   "seed": 2701,
   "race_no": 11,
   "title": "Every x2 Pad Clones the Ball: Which Color Wins? · Color Race #11",
-  "description": "Comment your color BEFORE it starts! New race every day.\nSubscribe so you never miss a race 🔔\n\nEvery color starts with just ONE ball. Touch a glowing x2 pad and the ball clones itself, then the pad needs a moment to recharge. Hit a red spike and one ball pops. First color to 20 balls wins. Every clone and every bounce comes from the physics simulation.\n\nFull tournament on our channel 🏆\n\n#colorrace #satisfying #physicssimulation #marblerace",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nComment your color BEFORE it starts! New race every day.\nSubscribe so you never miss a race 🔔\n\nEvery color starts with just ONE ball. Touch a glowing x2 pad and the ball clones itself, then the pad needs a moment to recharge. Hit a red spike and one ball pops. First color to 20 balls wins. Every clone and every bounce comes from the physics simulation.\n\nFull tournament on our channel 🏆\n\n#colorrace #satisfying #physicssimulation #marblerace",
   "tags": [
     "x2 ball clone",
     "multiplying balls",
@@ -23,7 +23,7 @@
   "category_id": "24",
   "hook": "ONE BALL. EVERY x2 PAD CLONES IT",
   "hook_sub": "FIRST TO 20 WINS · PICK NOW!",
-  "hook_say": "Every color starts with one ball. Hit an x2 pad and it clones, hit a red spike and it pops. First color to twenty balls wins. Pick your color!",
+  "hook_say": "Pads clone balls! Pick your color!",
   "balls": [
     {
       "name": "Cyan",
@@ -84,11 +84,12 @@
   "melody": "twinkle",
   "transpose": 12,
   "win_text": "{name} WINS!",
-  "cta": "Did YOUR color multiply first?",
-  "bonus": "Bonus: which color gets the FEWEST balls in the rematch? Comment!",
+  "cta": "Did YOU pick the winner?",
   "sub_text": "New color race every day",
   "sub_y": 1840,
   "spikes": 3,
   "spike_r": 26,
-  "spike_recharge": 1.2
+  "spike_recharge": 1.2,
+  "squad_invite": true,
+  "strip_y": 1850
 }

@@ -4,7 +4,7 @@ Words/inks are generated from the seed (ink never matches the word, no repeats b
 import math, random
 from PIL import ImageDraw
 from engine import auto_stroke, W, H, font, mix, clamp01, ease_out, ease_back, text_block, text_sprite, scaled_paste, caption, pill
-from formats.common import bg, progress, card, shake
+from formats.common import bg, progress, card, shake, strip_on
 
 INKS = {
     'RED': (255, 59, 59), 'BLUE': (60, 140, 255), 'GREEN': (40, 210, 90),
@@ -12,7 +12,16 @@ INKS = {
 }
 CARD = (18, 16, 28)
 
+def build_levels(spec):
+    """21 Dec rules (GROWTH §B): words flash from frame 0 with the voice on top, no intro/outro screens."""
+    segs = []; n = len(spec['rounds'])
+    for i, rd in enumerate(spec['rounds']):
+        segs.append(dict(kind='play', ri=i, say=spec['hook_say'] if i == 0 else rd['say'], min=rd['n'] * rd['interval'], pad=0))
+        segs.append(dict(kind='reveal', ri=i, say=rd['reveal_say'], min=1.9 if i == n - 1 else 1.4, pad=0.1))
+    return segs
+
 def build(spec):
+    if spec.get('levels_mode'): return build_levels(spec)
     segs = [dict(kind='hook', say=spec['hook_say'], min=2.6, pad=0.25)]
     for i, rd in enumerate(spec['rounds']):
         segs.append(dict(kind='intro', ri=i, say=rd['say'], min=1.3, pad=0.15))
@@ -51,7 +60,7 @@ def word_sprite(word, ink, size=210):
 def header(d, ctx, ri):
     pal = ctx.pal; rd = ctx.spec['rounds'][ri]; n = len(ctx.spec['rounds'])
     progress(d, ctx, ri, n, y=140)
-    d.text((W / 2, 235), rd['label'], font=font('anton', 80), fill=pal['acc'], anchor='mm', stroke_width=5, stroke_fill=(0, 0, 0))
+    d.text((W / 2, 235), rd['label'], font=font('anton', 66 if ctx.spec.get('levels_mode') else 80), fill=pal['acc'], anchor='mm', stroke_width=5, stroke_fill=(0, 0, 0))
     d.text((W / 2, 335), 'SAY THE COLOR, NOT THE WORD', font=font('archivo', 50), fill=pal['fg'], anchor='mm', stroke_width=5, stroke_fill=(0, 0, 0))
 
 def draw(ctx, t):
@@ -98,7 +107,7 @@ def draw(ctx, t):
         frac = clamp01(lt / (n * rd['interval']))
         pill(d, (140, 1460, W - 140, 1500), fill=mix(pal['bg1'], (0, 0, 0), 0.45))
         pill(d, (140, 1460, 140 + (W - 280) * max(0.04, 1 - frac), 1500), fill=pal['acc'])
-        d.text((W / 2, 1590), 'SAY IT OUT LOUD!', font=font('anton', 70), fill=pal['fg'], anchor='mm', stroke_width=5, stroke_fill=(0, 0, 0))
+        if not strip_on(ctx, t): d.text((W / 2, 1590), 'SAY IT OUT LOUD!', font=font('anton', 70), fill=pal['fg'], anchor='mm', stroke_width=5, stroke_fill=(0, 0, 0))
         return im
     # reveal: every word with its correct answer
     n = len(seq); cols = 3; rows = math.ceil(n / cols)
@@ -110,5 +119,5 @@ def draw(ctx, t):
         cx = gx0 + (j % cols + 0.5) * cw; cy = gy0 + (j // cols) * chh + chh * 0.42
         scaled_paste(im, word_sprite(w, INKS[ink], 120), cx, cy, 1.0, maxw=cw - 30)
         ImageDraw.Draw(im).text((cx, cy + chh * 0.36), ink.lower(), font=font('inter_bold', 44), fill=(235, 235, 240), anchor='mm')
-    caption(ctx, im, t, cy=1650, size=80, fill=pal['fg'], hi=pal['acc'])
+    if not strip_on(ctx, t): caption(ctx, im, t, cy=1650, size=80, fill=pal['fg'], hi=pal['acc'])
     return im

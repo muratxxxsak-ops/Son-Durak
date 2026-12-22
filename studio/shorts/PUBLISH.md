@@ -1,6 +1,6 @@
 # Neuron Snack (Tales & Notes) · Shorts ANLIK PAYLAŞIM talimatı
 
-> **21 Aralık 2026 (kullanıcı onayı):** Önce `GROWTH.md` §A–§F. Bu görev **yorumlara cevap YAZMAZ** (9. adım kaldırıldı; yorum görevi yazar). **Uzun video yüklenmez, pazar günü de Short yüklenir** (4. adım durduruldu). Göz/dikkat videosu yüklenince `state.json → brain_day` +1 yapılır; videonun bonus cevabı varsa `bonus_pending` alanına yazılır. `state.json → playlists` doluysa video listesine eklenir.
+> **21 Aralık 2026 (kullanıcı onayı):** Önce `GROWTH.md` §A–§F. Bu görev **yorumlara cevap YAZMAZ** (9. adım kaldırıldı; yorum görevi yazar). **Uzun video yüklenmez, pazar günü de Short yüklenir** (4. adım durduruldu). Göz/dikkat videosu yüklenince `state.json → brain_day` +1 yapılır; videonun bonus cevabı varsa `bonus_pending` alanına yazılır. (cevap: yüklenen kaydın `bonus_answer` alanı) `state.json → playlists` doluysa video listesine eklenir.
 
 **Günde 1 Shorts** (7 Aralık kararı: Windsor ekip limiti günde 1 YouTube yüklemesi, sıfırlanma 00:00 PT = 11:00 TR).
 Görev her gün **19:00** (ana slot, ABD doğu 11:00 / İngiltere 16:00) ve **23:00** (yedek slot) Europe/Istanbul'da çalışır. Videoyu **hemen herkese açık** yükler, zamanlama kullanmaz. Sadece YouTube kanalına yükler (Windsor `youtube`, hesap 148790). Instagram, TikTok ya da başka hesaba hiçbir şey paylaşmaz.

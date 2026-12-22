@@ -1,0 +1,105 @@
+"""Ghost numbers (22 Dec 2026, new eye/attention format): "Pause the video and the number disappears".
+The whole board is random black/white-ish grain. The number is made of the SAME grain; only its grain moves.
+Every single frame is therefore plain random noise (cells, mask and movement are all locked to one cell grid), so a
+paused video or a screenshot shows nothing, while the moving video shows the number clearly (form from motion).
+Levels get harder: more digits, moving background, more "snow" (cells redrawn at random on every step).
+Reveal: the number's cells light up in color (ding + crunch). Digits come from the seed; no digit repeats in a number.
+spec (levels_mode only): hook_big, hook_say, rounds[{label, task, say, digits, move[dx,dy], bg[dx,dy], snow, time}],
+      grain{dark,light,hot_dark,hot_light}, bonus_text, seed. `{sum}` style answers: see answers()."""
+import math, random
+import numpy as np
+from PIL import Image, ImageDraw
+from engine import auto_stroke, W, H, FPS, font, mix, clamp01, ease_back, text_sprite, scaled_paste, caption
+from formats.common import bg, ring_timer, progress, card, level_headline, level_pop, strip_on
+
+N, CELL = 96, 10
+BX, BY = 60, 420
+STEP = 2                 # frames per grain step
+
+def answers(spec):
+    r = random.Random(spec.get('seed', 1)); out = []
+    for rd in spec['rounds']:
+        while True:
+            ds = r.sample('123456789', int(rd['digits'])); v = int(''.join(ds))
+            if v not in out: break
+        out.append(v)
+    return out
+
+def build(spec):
+    A = answers(spec); segs = []; n = len(A)
+    for i, rd in enumerate(spec['rounds']):
+        segs.append(dict(kind='timer', ri=i, say=spec['hook_say'] if i == 0 else rd['say'], min=float(rd.get('time', 3.0)), pad=0))
+        segs.append(dict(kind='reveal', ri=i, say=f'{A[i]}!', delay=0.05, min=2.0 if i == n - 1 else 1.15, pad=0.15))
+    return segs
+
+def digit_mask(v):
+    """boolean N x N mask of the number, drawn directly on the cell grid."""
+    txt = str(v); s = 90
+    d0 = ImageDraw.Draw(Image.new('L', (1, 1)))
+    while True:
+        bb = d0.textbbox((0, 0), txt, font=font('archivo', s))
+        if bb[2] - bb[0] <= N - 12 and bb[3] - bb[1] <= N - 26: break
+        s -= 1
+    im = Image.new('L', (N, N), 0)
+    ImageDraw.Draw(im).text(((N - bb[2] - bb[0]) / 2, (N - bb[3] - bb[1]) / 2), txt, font=font('archivo', s), fill=255)
+    return np.asarray(im) > 127
+
+def setup(ctx):
+    ctx.ans = answers(ctx.spec); ctx.masks = [digit_mask(v) for v in ctx.ans]; ctx.grains = []
+    for i, rd in enumerate(ctx.spec['rounds']):
+        r = np.random.RandomState(ctx.spec.get('seed', 1) * 7 + i)
+        ctx.grains.append((r.rand(N, N) < 0.5, r.rand(N, N) < 0.5))
+    print('ghost answers', ctx.ans, 'sum', sum(ctx.ans))
+
+def grain(ctx, ri, k):
+    """boolean cell field of level ri at grain step k."""
+    rd = ctx.spec['rounds'][ri]; B, D = ctx.grains[ri]
+    mx, my = rd.get('move', [0, 1]); bx, by = rd.get('bg', [0, 0])
+    f = np.where(ctx.masks[ri], np.roll(D, (my * k, mx * k), (0, 1)), np.roll(B, (by * k, bx * k), (0, 1)))
+    sn = float(rd.get('snow', 0))
+    if sn:
+        r = np.random.RandomState(ctx.spec.get('seed', 1) * 1000 + ri * 5000 + k)
+        f = np.where(r.rand(N, N) < sn, r.rand(N, N) < 0.5, f)
+    return f
+
+def sfx(ctx):
+    out = [(0.0, 'boom', 0.6)]
+    for s in ctx.tl:
+        if s['kind'] == 'timer':
+            if s['ri']: out.append((s['start'], 'whoosh', 0.6))
+            for j in range(int(math.ceil(s['end'] - s['start'] - 0.01))): out.append((s['start'] + j, 'tick' if j % 2 == 0 else 'tock', 0.9))
+        else: out.append((s['start'], 'ding', 0.9))
+    return out
+
+def draw(ctx, t):
+    from engine import seg_at
+    s, lt = seg_at(ctx, t); spec = ctx.spec; pal = ctx.pal; ri = s['ri']; rd = spec['rounds'][ri]
+    im = bg(ctx, t, spec.get('bg_style', 'dots')); d = ImageDraw.Draw(im)
+    g = spec.get('grain', {}); dark = g.get('dark', [58, 48, 96]); light = g.get('light', [206, 200, 232])
+    lv0 = next(x['start'] for x in ctx.tl if x.get('ri') == ri)
+    f = grain(ctx, ri, int(round((t - lv0) * FPS)) // STEP)
+    px = np.where(f[..., None], np.array(light, np.uint8), np.array(dark, np.uint8)).astype(np.uint8)
+    if s['kind'] == 'reveal':
+        a = clamp01(lt / 0.12); m = ctx.masks[ri]
+        hot = np.where(f[..., None], np.array(g.get('hot_light', [255, 236, 90])), np.array(g.get('hot_dark', [255, 120, 30])))
+        px = np.where(m[..., None], px * (1 - a) + hot * a, px * (1 - 0.55 * a)).astype(np.uint8)
+    S = N * CELL
+    d.rounded_rectangle((BX - 12, BY - 12, BX + S + 12, BY + S + 12), radius=20, fill=(255, 255, 255))
+    im.paste(Image.fromarray(px).resize((S, S), Image.NEAREST), (BX, BY)); d = ImageDraw.Draw(im)
+    progress(d, ctx, ri, len(spec['rounds']), y=150, w=520)
+    d.text((W / 2 + 10, 222), f"{rd['label']} · {rd['task']}", font=font('anton', 60), fill=pal['fg'], anchor='mm', stroke_width=5, stroke_fill=auto_stroke(pal['fg']))
+    def headline(text, size, sc):
+        sp = text_sprite(text, 'anton', size, pal['acc'], 12, auto_stroke(pal['acc'])); scaled_paste(im, sp, W / 2, 335, sc, maxw=780)
+    cy = BY + S + 105
+    if s['kind'] == 'timer':
+        headline(level_headline(spec, ri, 'WHAT NUMBER?'), 96, level_pop(spec, lt)); d = ImageDraw.Draw(im)
+        T = s['end'] - s['start']; rem = T - lt
+        d.ellipse((W / 2 - 88, cy - 88, W / 2 + 88, cy + 88), fill=mix(pal['bg1'], (0, 0, 0), 0.35))
+        ring_timer(d, W / 2, cy, 74, rem / T, pal['acc'] if rem > 1.2 else (255, 60, 60), mix(pal['bg1'], (0, 0, 0), 0.1), 16, int(math.ceil(rem)), fill=(255, 255, 255))
+        if not strip_on(ctx, t):
+            d.text((W / 2, 1700), 'Pause = it disappears!', font=font('archivo', 52), fill=pal['fg'], anchor='mm', stroke_width=5, stroke_fill=auto_stroke(pal['fg']))
+    else:
+        headline(f"IT'S {ctx.ans[ri]}!", 110, 1.0 + 0.18 * math.exp(-lt * 7))
+        d = ImageDraw.Draw(im)
+        d.text((W / 2, cy), 'DID YOU SEE IT?', font=font('anton', 84), fill=pal['fg'], anchor='mm', stroke_width=6, stroke_fill=auto_stroke(pal['fg']))
+    return im

@@ -8,23 +8,80 @@
   "music": "mystery",
   "seed": 3313,
   "bg_style": "rays",
-  "title": "Find the Right Shadow in 3 Seconds 👀 Only 1 Matches",
+  "title": "Only 1 Shadow Matches the Toy 👀 Level 4 Is Evil · Brain Test Day 1",
   "hook_big": "WHICH SHADOW?",
-  "hook": "Only ONE shadow matches the toy. Round 3 is evil!",
-  "hook_say": "Only one of these shadows matches the toy. Can you find it?",
+  "hook_say": "Only one shadow matches this toy!",
   "rounds": [
-    {"label": "ROUND 1", "task": "EASY", "say": "Round one.", "cells": 6, "mods": ["remove", "add", "swap"], "thr": 0.09, "time": 3.0},
-    {"label": "ROUND 2", "task": "TRICKY", "say": "Round two. Look closer.", "cells": 7, "mods": ["move", "swap", "remove"], "thr": 0.06, "time": 3.0},
-    {"label": "ROUND 3", "task": "EVIL", "say": "Round three. Good luck!", "cells": 8, "mods": ["mirror", "swap", "move"], "thr": 0.045, "time": 3.0}
+    {
+      "label": "LEVEL 1",
+      "task": "EASY",
+      "say": "",
+      "cells": 6,
+      "mods": [
+        "remove",
+        "add",
+        "swap"
+      ],
+      "thr": 0.09,
+      "time": 3.4
+    },
+    {
+      "label": "LEVEL 2",
+      "task": "TRICKY",
+      "say": "Level two. Look closer.",
+      "cells": 7,
+      "mods": [
+        "move",
+        "swap",
+        "remove"
+      ],
+      "thr": 0.06,
+      "time": 3.2
+    },
+    {
+      "label": "LEVEL 3",
+      "task": "HARD",
+      "say": "Level three.",
+      "cells": 8,
+      "mods": [
+        "mirror",
+        "swap",
+        "move"
+      ],
+      "thr": 0.045,
+      "time": 3.4
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "EVIL",
+      "say": "Level four. Good luck!",
+      "cells": 9,
+      "mods": [
+        "mirror",
+        "swap",
+        "move"
+      ],
+      "thr": 0.035,
+      "time": 4.0
+    }
   ],
-  "bonus": {"cells": 8, "mods": ["mirror", "move", "swap"], "thr": 0.05},
-  "outro_big": "BONUS: A, B, C or D?",
-  "outro": "Comment your letter + your score out of 3!",
-  "outro_say": "Bonus round! Which shadow is right? Comment your letter, and your score out of three!",
-  "sub_text": "New eye test every day",
-  "description": "Three rounds: one colorful block toy, four black shadows, only one is the real match. The wrong shadows hide one tiny change each. How many did you get out of 3? And which one is right in the bonus round?\nSubscribe for a new eye test every day 🔔\n\n#findtheshadow #eyetest #braintest #puzzle",
-  "tags": ["find the right shadow", "shadow puzzle", "which shadow", "eye test", "brain test", "visual puzzle", "attention test", "shorts"],
+  "sub_text": "New brain test every day",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nFour levels: one colorful block toy, four black shadows, only one is the real match. Comment your score /4!\nSubscribe so you never miss a brain test 🔔\n\nBONUS: how many blocks were in the Level 4 toy? The answer comes in the next Brain Test.\n\n#eyetest #braintest #puzzle #shadowpuzzle",
+  "tags": [
+    "find the right shadow",
+    "shadow puzzle",
+    "which shadow",
+    "eye test",
+    "brain test",
+    "visual puzzle",
+    "attention test",
+    "shorts"
+  ],
   "category_id": "24",
-  "sub_y": 1770,
-  "sub_at": 12.2
+  "sub_y": 1785,
+  "levels_mode": true,
+  "brain_day": 1,
+  "bonus_text": "BONUS: How many blocks in this toy?",
+  "squad_invite": true,
+  "strip_y": 1785
 }

@@ -11,6 +11,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageChops
 from engine import W, H, FPS, font, mix, clamp01, ease_back, text_block, text_sprite, scaled_paste, gradient
 from formats.escape import MELODIES
+from formats.common import win_tail, win_at
 
 CX, CY = W / 2, 1010
 DT = 1 / 240
@@ -85,7 +86,7 @@ def setup(ctx):
     if best is None: best = spec.get('seed', 1)
     ctx.sim = simulate(spec, best, record=True, tmax=hi + 4)
     ctx.end = ctx.sim['end'] or hi
-    ctx.total_override = ctx.end + 3.6
+    ctx.total_override = ctx.end + win_tail(ctx.spec)
     names = [spec['balls'][i]['name'] for i in ctx.sim['order']]
     print('lastball seed', best, 'end', round(ctx.end, 2), 'out order', names,
           'winner', spec['balls'][ctx.sim['winner']]['name'] if ctx.sim['winner'] is not None else None)
@@ -180,15 +181,15 @@ def draw(ctx, t):
     d.text((W / 2, 1735), spec.get('alive_label', 'STILL IN: {n}').format(n=alive), font=font('archivo', 50), fill=pal['fg'], anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0))
     # winner + CTA + bonus
     if t >= ctx.end and ctx.sim['winner'] is not None:
-        b = spec['balls'][ctx.sim['winner']]; a = ease_back((t - ctx.end) / 0.5)
+        b = spec['balls'][ctx.sim['winner']]; a = ease_back((t - ctx.end) / win_at(spec, 0.5, 0.25))
         ov = Image.new('RGBA', (W, H), (0, 0, 0, 0))
         ImageDraw.Draw(ov).rounded_rectangle((70, CY - 170, W - 70, CY + 340), radius=40, fill=(0, 0, 0, int(150 * clamp01((t - ctx.end) / 0.3))))
         im = Image.alpha_composite(im.convert('RGBA'), ov).convert('RGB')
         sp = text_sprite(spec.get('win_text', '{name} SURVIVES!').format(name=b['name'].upper()), 'anton', 140, tuple(b['color']), 12, (0, 0, 0))
         scaled_paste(im, sp, W / 2, CY - 40, a)
-        if t > ctx.end + 0.9:
+        if t > ctx.end + win_at(spec, 0.9):
             dd = ImageDraw.Draw(im)
             text_block(dd, spec.get('cta', 'Did your color survive?'), 'archivo', W / 2, CY + 110, 900, 120, pal['fg'], start=58, stroke=5)
-            if spec.get('bonus'):
+            if spec.get('bonus') and win_tail(spec) > 2.5:
                 text_block(dd, spec['bonus'], 'archivo', W / 2, CY + 250, 900, 140, pal['acc2'], start=50, stroke=5)
     return im

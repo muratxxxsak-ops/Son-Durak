@@ -11,6 +11,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageChops
 from engine import W, H, FPS, font, mix, clamp01, ease_back, text_block, text_sprite, scaled_paste, gradient
 from formats.escape import MELODIES
+from formats.common import win_tail, win_at
 
 DT = 1 / 240
 XL, XR = 60, 1020            # walls
@@ -133,7 +134,7 @@ def setup(ctx):
     best = best or fallback or spec.get('seed', 1)
     ctx.sim = simulate(spec, best, record=True, tmax=hi + 9)
     ctx.end = ctx.sim['end'] or hi
-    ctx.total_override = ctx.end + 3.6
+    ctx.total_override = ctx.end + win_tail(ctx.spec)
     names = sorted(ctx.sim['places'], key=lambda i: ctx.sim['places'][i] or 99)
     print('marblerace seed', best, 'win_t', round(ctx.sim['win_t'] or 0, 2), 'end', round(ctx.end, 2),
           'order', [spec['balls'][i]['name'] for i in names],
@@ -226,15 +227,15 @@ def draw(ctx, t):
         scaled_paste(im, sp, W / 2, 1500, a)
     # final card
     if t >= ctx.end and ctx.sim['winner'] is not None:
-        b = spec['balls'][ctx.sim['winner']]; a = ease_back((t - ctx.end) / 0.5); cy = 960
+        b = spec['balls'][ctx.sim['winner']]; a = ease_back((t - ctx.end) / win_at(spec, 0.5, 0.25)); cy = 960
         ov = Image.new('RGBA', (W, H), (0, 0, 0, 0))
         ImageDraw.Draw(ov).rounded_rectangle((70, cy - 190, W - 70, cy + 340), radius=40, fill=(0, 0, 0, int(165 * clamp01((t - ctx.end) / 0.3))))
         im = Image.alpha_composite(im.convert('RGBA'), ov).convert('RGB')
         sp = text_sprite(spec.get('win_text', '{name} WINS!').format(name=b['name'].upper()), 'anton', 140, tuple(b['color']), 12, (0, 0, 0))
         scaled_paste(im, sp, W / 2, cy - 70, a)
-        if t > ctx.end + 0.9:
+        if t > ctx.end + win_at(spec, 0.9):
             dd = ImageDraw.Draw(im)
             text_block(dd, spec.get('cta', 'Did your color win?'), 'archivo', W / 2, cy + 90, 900, 120, pal['fg'], start=58, stroke=5)
-            if spec.get('bonus'):
+            if spec.get('bonus') and win_tail(spec) > 2.5:
                 text_block(dd, spec['bonus'], 'archivo', W / 2, cy + 240, 900, 150, pal['acc2'], start=50, stroke=5)
     return im

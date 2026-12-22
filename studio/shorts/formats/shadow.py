@@ -12,7 +12,7 @@ import math, random
 import numpy as np
 from PIL import Image, ImageDraw
 from engine import auto_stroke, W, H, font, mix, clamp01, ease_out, ease_back, text_block, text_sprite, scaled_paste, caption
-from formats.common import bg, ring_timer, progress, card
+from formats.common import bg, ring_timer, progress, card, level_headline, level_pop, strip_on
 
 G = 6                     # generation grid
 INK = (22, 22, 30)
@@ -166,10 +166,21 @@ def plans(spec):
     bonus = plan_puzzle(spec.get('seed', 1), 9, spec['bonus'], prev) if spec.get('bonus') else None
     return out, bonus
 
-def reveal_offsets():
+def reveal_offsets(spec=None):
+    if spec and spec.get('levels_mode'): return [0.12 + 0.3 * k for k in range(3)], 1.12
     return [0.3 + 0.45 * k for k in range(3)], 0.3 + 0.45 * 3 + 0.1
 
+def build_levels(spec):
+    """21 Dec rules (GROWTH §B): the puzzle and the timer run from frame 0, the voice talks over them,
+    no intro/outro screens; the loop starts 1 s after the last answer."""
+    P, _ = plans(spec); segs = []; n = len(spec['rounds']); _, tc = reveal_offsets(spec)
+    for i, rd in enumerate(spec['rounds']):
+        segs.append(dict(kind='timer', ri=i, say=spec['hook_say'] if i == 0 else rd['say'], min=float(rd.get('time', 3.0)), pad=0))
+        segs.append(dict(kind='reveal', ri=i, say=f"It's {LET[P[i]['answer']]}!", delay=tc, min=tc + (1.4 if i == n - 1 else 0.95), pad=0.1))
+    return segs
+
 def build(spec):
+    if spec.get('levels_mode'): return build_levels(spec)
     segs = [dict(kind='hook', say=spec['hook_say'], min=2.6, pad=0.25)]
     P, _ = plans(spec)
     for i, rd in enumerate(spec['rounds']):
@@ -244,14 +255,14 @@ def sfx(ctx):
         if k == 'timer':
             for j in range(int(math.ceil(s['end'] - s['start'] - 0.01))): out.append((s['start'] + j, 'tick' if j % 2 == 0 else 'tock', 0.9))
         if k == 'reveal':
-            offs, tc = reveal_offsets()
+            offs, tc = reveal_offsets(ctx.spec)
             for o in offs: out.append((s['start'] + o, 'pop', 0.8))
             out.append((s['start'] + tc, 'ding', 0.9))
         if k == 'outro': out.append((s['start'], 'reveal', 0.7))
     return out
 
-def reveal_states(p):
-    offs, tc = reveal_offsets(); st = [None] * 4; j = 0
+def reveal_states(p, spec=None):
+    offs, tc = reveal_offsets(spec); st = [None] * 4; j = 0
     for k in range(4):
         if k == p['answer']: st[k] = ('right', tc)
         else: st[k] = ('wrong', offs[j]); j += 1
@@ -286,18 +297,18 @@ def draw(ctx, t):
         caption(ctx, im, t, cy=1765, size=66, fill=pal['fg'], hi=pal['acc'])
     elif s['kind'] == 'timer':
         draw_options(ctx, im, p)
-        headline(ctx, im, 'WHICH ONE?', 320, 1.0, 96)
+        headline(ctx, im, level_headline(spec, ri, 'WHICH ONE?'), 320, level_pop(spec, lt), 96)
         d = ImageDraw.Draw(im)
         T = s['end'] - s['start']; rem = T - lt
         d.ellipse((540 - 92, 1280 - 92, 540 + 92, 1280 + 92), fill=mix(pal['bg1'], (0, 0, 0), 0.35))
         ring_timer(d, 540, 1280, 78, rem / T, pal['acc'] if rem > 1.2 else (255, 60, 60), mix(pal['bg1'], (0, 0, 0), 0.1), 16, int(math.ceil(rem)), fill=(255, 255, 255))
-        d.text((W / 2, 1765), 'Decide before the timer ends!', font=font('archivo', 50), fill=pal['fg'], anchor='mm', stroke_width=5, stroke_fill=auto_stroke(pal['fg']))
+        if not strip_on(ctx, t): d.text((W / 2, 1765), 'Decide before the timer ends!', font=font('archivo', 50), fill=pal['fg'], anchor='mm', stroke_width=5, stroke_fill=auto_stroke(pal['fg']))
     else:
-        st = reveal_states(p); _, tc = reveal_offsets()
+        st = reveal_states(p, spec); _, tc = reveal_offsets(spec)
         draw_options(ctx, im, p, st, lt)
         if lt >= tc:
             headline(ctx, im, f"IT'S {LET[p['answer']]}!", 320, 1.0 + 0.18 * math.exp(-(lt - tc) * 7), 120)
         else:
             headline(ctx, im, 'WHICH ONE?', 320, 1.0, 96)
-        caption(ctx, im, t, cy=1765, size=70, fill=pal['fg'], hi=pal['acc'])
+        if not strip_on(ctx, t): caption(ctx, im, t, cy=1765, size=70, fill=pal['fg'], hi=pal['acc'])
     return im

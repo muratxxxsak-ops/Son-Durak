@@ -11,6 +11,7 @@ import math, random
 from PIL import Image, ImageDraw, ImageFilter
 from engine import W, H, FPS, font, mix, clamp01, ease_back, text_block, text_sprite, scaled_paste, gradient
 from formats.escape import MELODIES
+from formats.common import win_tail, win_at
 
 CX, CY = W / 2, 1000
 DT = 1 / 240
@@ -102,7 +103,7 @@ def setup(ctx):
             best = s; break
     if best is None: best = spec.get('seed', 1)
     ctx.sim = simulate(spec, best, record=True)
-    ctx.end = ctx.sim['end'] or 20.0; ctx.total_override = ctx.end + 3.6; ctx.seed_used = best
+    ctx.end = ctx.sim['end'] or 20.0; ctx.total_override = ctx.end + win_tail(ctx.spec); ctx.seed_used = best
     names = [b['name'] for b in spec['balls']]
     pct = lambda x: round(100 * (x - r0) / (target - r0))
     print('growball seed', best, 'end', round(ctx.end, 2), 'winner', names[ctx.sim['winner']] if ctx.sim['winner'] is not None else None,
@@ -173,17 +174,17 @@ def draw(ctx, t):
             sp = text_sprite(f'{names[ld].upper()} TAKES THE LEAD!', 'anton', 74, cols[ld], 8, (0, 0, 0))
             scaled_paste(im, sp, W / 2, CY - R + 90, a)
     if t >= ctx.end:
-        wnr = ctx.sim['winner']; a = ease_back((t - ctx.end) / 0.5)
+        wnr = ctx.sim['winner']; a = ease_back((t - ctx.end) / win_at(spec, 0.5, 0.25))
         ov = Image.new('RGBA', (W, H), (0, 0, 0, 0))
         ImageDraw.Draw(ov).rounded_rectangle((70, CY - 330, W - 70, CY + 330), radius=40, fill=(0, 0, 0, int(180 * clamp01((t - ctx.end) / 0.3))))
         im = Image.alpha_composite(im.convert('RGBA'), ov).convert('RGB')
         sp = text_sprite(spec.get('win_text', '{name} WINS!').format(name=names[wnr].upper()), 'anton', 120, cols[wnr], 12, (0, 0, 0))
         scaled_paste(im, sp, W / 2, CY - 200, a)
         dd = ImageDraw.Draw(im)
-        if t > ctx.end + 0.6:
+        if t > ctx.end + win_at(spec, 0.6):
             dd.text((W / 2, CY - 80), 'FIRST TO 100%', font=font('archivo', 54), fill=(255, 255, 255), anchor='mm')
-        if t > ctx.end + 0.9:
+        if t > ctx.end + win_at(spec, 0.9):
             text_block(dd, spec.get('cta', 'Did your color win?'), 'archivo', W / 2, CY + 40, 880, 110, pal['fg'], start=54, stroke=5)
-            if spec.get('bonus'):
+            if spec.get('bonus') and win_tail(spec) > 2.5:
                 text_block(dd, spec['bonus'], 'archivo', W / 2, CY + 190, 880, 130, pal['acc'], start=46, stroke=5)
     return im

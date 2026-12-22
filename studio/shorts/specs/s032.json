@@ -6,10 +6,10 @@
   "rate": "+8%",
   "palette": "paper",
   "music": "none",
-  "seed": 1580,
+  "seed": 1591,
   "race_no": 13,
   "title": "Maze Race: Which Color Reaches the Center First? · Color Race #13",
-  "description": "Comment your color BEFORE it starts! New race every day.\nSubscribe so you never miss a race 🔔\n\nFour balls start in the four corners of a maze and race to the golden square in the middle. Nobody knows the way: at every junction each ball picks a random path it hasn't tried, and at every dead end it has to turn back. The numbers show how many steps each color really is from the center. Every turn comes from the simulation.\n\nFull tournament on our channel 🏆\n\n#colorrace #mazerace #satisfying #marblerace",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nComment your color BEFORE it starts! New race every day.\nSubscribe so you never miss a race 🔔\n\nFour balls start in the four corners of a maze and race to the golden square in the middle. Nobody knows the way: at every junction each ball picks a random path it hasn't tried, and at every dead end it has to turn back. The numbers show how many steps each color really is from the center. Every turn comes from the simulation.\n\nFull tournament on our channel 🏆\n\n#colorrace #mazerace #satisfying #marblerace",
   "tags": [
     "maze race",
     "ball maze",
@@ -24,7 +24,7 @@
   "category_id": "24",
   "hook": "MAZE RACE: FIRST TO THE CENTER!",
   "hook_sub": "PICK YOUR COLOR NOW!",
-  "hook_say": "Four balls, one maze, and nobody knows the way. Every dead end means turning back. First ball to reach the golden center wins. Pick your color!",
+  "hook_say": "First to the center! Pick now!",
   "balls": [
     {
       "name": "Red",
@@ -71,8 +71,9 @@
   "melody": "canon",
   "transpose": -12,
   "win_text": "{name} WINS THE MAZE!",
-  "cta": "Did YOUR color find the way first?",
-  "bonus": "Bonus: which color gets lost the longest next time? Comment!",
+  "cta": "Did YOU pick the winner?",
   "sub_text": "New color race every day",
-  "sub_y": 445
+  "sub_y": 445,
+  "squad_invite": true,
+  "strip_y": 1850
 }

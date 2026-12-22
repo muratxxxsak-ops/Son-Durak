@@ -118,10 +118,115 @@ def sub_nudge(ctx, im, t):
     Pops in at spec 'sub_at' (default 45% of the video) for 2.4 s. spec 'sub' = false disables it."""
     spec = ctx.spec
     if spec.get('sub') is False: return im
-    t0 = float(spec.get('sub_at', ctx.total * 0.45)); dt = t - t0
+    t0 = sub_time(ctx); dt = t - t0
     if not (0 <= dt < 2.4): return im
     a = ease_back(dt / 0.35) if dt < 2.0 else clamp01((2.4 - dt) / 0.4)
     pulse = 1 + 0.06 * math.sin(dt * 10) * (1 if 0.5 < dt < 1.6 else 0)
     sp = sub_card('SUBSCRIBE', spec.get('sub_text', 'New video every day'))
     scaled_paste(im, sp, W / 2, float(spec.get('sub_y', 1505)), a * pulse, maxw=None)
+    return im
+
+# ---------------------------------------------------------------- 21 Dec 2026 rules (GROWTH.md §B-§C)
+def win_tail(spec):
+    """seconds from the win to the end of a race. Default 1.5: winner on screen at once, then straight into the loop."""
+    return float(spec.get('win_tail', 1.5))
+
+def win_at(spec, slow, quick=0.1):
+    return slow if win_tail(spec) > 2.5 else quick
+
+def level_headline(spec, ri, default):
+    """level 1 carries the hook question (it is the first frame of the video)."""
+    return spec.get('hook_big', default) if ri == 0 and spec.get('levels_mode') else default
+
+def level_pop(spec, lt):
+    if not spec.get('levels_mode'): return 1.0
+    return 1.0 + 0.16 * math.exp(-lt * 7)
+
+_emo = {}
+def wave(size, ang=0):
+    """waving hand (Noto Color Emoji, OFL), pre-rendered in brand/wave.png."""
+    import os
+    k = (size, round(ang))
+    if k not in _emo:
+        p = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'brand', 'wave.png')
+        _emo[k] = Image.open(p).convert('RGBA').rotate(k[1], resample=Image.BICUBIC).resize((size, size), Image.LANCZOS)
+    return _emo[k]
+
+STRIP_LEN = 2.5
+def squad_times(ctx):
+    """the Snack Squad invite is shown twice: in the first 3 s and in the last level (races: at 70 %)."""
+    if ctx.spec.get('squad_invite') is not True: return []
+    if ctx.spec.get('squad_at'): return [float(x) for x in ctx.spec['squad_at']]
+    t2 = ctx.total * 0.70
+    if ctx.spec.get('levels_mode'):
+        t2 = [s['start'] for s in ctx.tl if s.get('ri') == len(ctx.spec['rounds']) - 1][0] + 0.3
+    return [0.0, t2]
+
+def last_reveal(ctx):
+    """start of the last answer of a level video (bonus question lives in that same frame)."""
+    if not ctx.spec.get('levels_mode'): return None
+    s = ctx.tl[-1]; return s['start'] if s['kind'] == 'reveal' else None
+
+def strip_on(ctx, t):
+    """True while the bottom strip is used, so formats skip their own bottom text."""
+    if any(t0 <= t < t0 + STRIP_LEN for t0 in squad_times(ctx)): return True
+    lr = last_reveal(ctx)
+    if lr is not None and t >= lr and ctx.spec.get('bonus_text'): return True
+    n0 = sub_time(ctx)
+    return bool(ctx.spec.get('levels_mode')) and n0 <= t < n0 + 2.4
+
+def sub_time(ctx):
+    spec = ctx.spec
+    if 'sub_at' in spec: return float(spec['sub_at'])
+    if spec.get('levels_mode'):       # entering the second to last level: the squad strip owns the last one
+        return [s['start'] for s in ctx.tl if s.get('ri') == len(spec['rounds']) - 2][0] + 0.2
+    return ctx.total * 0.45
+
+def strip_sprite(line1, line2=None, w=980, h=124, fill=(18, 14, 34, 238), edge=(255, 214, 10), hand=False, t=0.0):
+    sp = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(sp)
+    d.rounded_rectangle((2, 2, w - 3, h - 3), radius=min(44, h // 2), fill=fill, outline=edge, width=5)
+    def line(txt, y, size, col, maxw):
+        f = font('archivo', size)
+        while d.textlength(txt, font=f) > maxw: size -= 1; f = font('archivo', size)
+        d.text(((w + (110 if hand else 0)) / 2, y), txt, font=f, fill=col, anchor='mm')
+    mw = w - (170 if hand else 60)
+    if line2:
+        line(line1, h * 0.33, 42, (255, 255, 255), mw); line(line2, h * 0.71, 36, edge, mw)
+    else: line(line1, h * 0.5, 44, (255, 255, 255), mw)
+    if hand:
+        hd = wave(92, 14 * math.sin(t * 11)); sp.paste(hd, (26, (h - 92) // 2), hd)
+    return sp
+
+def series_overlay(ctx, im, t):
+    """Brain Test Day badge + score counter + Snack Squad / bonus / tomorrow strips (GROWTH.md §C)."""
+    spec = ctx.spec; day = spec.get('brain_day'); d = ImageDraw.Draw(im)
+    if day:
+        lab = f'BRAIN TEST · DAY {day}'; f = font('archivo', 32); tw = d.textlength(lab, font=f)
+        x0 = W - 44 - tw - 44; pill(d, (x0, 58, W - 44, 116), fill=(0, 0, 0)); d.text(((x0 + W - 44) / 2, 87), lab, font=f, fill=(255, 214, 10), anchor='mm')
+        n = len(spec['rounds'])
+        pill(d, (W - 44 - 168, 186, W - 44, 262), fill=(255, 255, 255), outline=(0, 0, 0), width=4)
+        d.text((W - 44 - 84, 204), 'YOUR SCORE', font=font('archivo', 18), fill=(90, 90, 100), anchor='mm')
+        d.text((W - 44 - 84, 236), f'? / {n}', font=font('anton', 40), fill=(20, 20, 30), anchor='mm')
+    y = float(spec.get('strip_y', 1785))
+    def show(sp, dt, dur, yy, first=False):
+        a = 1.0 if (first and dt < 0.3) else ease_back(dt / 0.3)
+        if dur - dt < 0.25: a = max(0.0, (dur - dt) / 0.25)
+        scaled_paste(im, sp, W / 2, yy, a, maxw=None)
+    for t0 in squad_times(ctx):
+        if t0 <= t < t0 + STRIP_LEN:
+            show(strip_sprite('Comment this to join the Snack Squad', "Your name in tomorrow's video!", hand=True, t=t), t - t0, STRIP_LEN, y, first=t0 == 0)
+    # yesterday's bonus answer / new Snack Squad members: right after the first invite, on level 1
+    top = [x for x in (spec.get('prev_bonus') and ("Yesterday's bonus: " + spec['prev_bonus'], None),
+                       spec.get('squad_names') and ('Welcome to the Snack Squad:', ' · '.join(spec['squad_names']))) if x]
+    for k, (l1, l2) in enumerate(top):
+        t0 = STRIP_LEN + 0.05 + 2.55 * k
+        if t0 <= t < t0 + 2.5: show(strip_sprite(l1, l2, edge=(120, 255, 170)), t - t0, 2.5, y)
+    lr = last_reveal(ctx)
+    if lr is not None and t >= lr:
+        if spec.get('bonus_text'):
+            show(strip_sprite(spec['bonus_text'], 'Comment it · answer in the next Brain Test', edge=(120, 255, 170)), t - lr, 99, y - 6)
+        if day and t >= ctx.total - 1.7:
+            f = font('archivo', 34); txt = f'Day {day + 1} is harder · Subscribe'
+            tw = d.textlength(txt, font=f); pill(d, (W / 2 - tw / 2 - 34, y + 66, W / 2 + tw / 2 + 34, y + 120), fill=(230, 25, 45))
+            d.text((W / 2, y + 93), txt, font=f, fill=(255, 255, 255), anchor='mm')
     return im

@@ -14,7 +14,7 @@ spec: hook_big, hook, hook_say, rounds[{label, task, say, lines, levels, min_cro
 import math, random
 from PIL import Image, ImageDraw, ImageFilter
 from engine import auto_stroke, W, H, font, mix, clamp01, ease_out, ease_in_out, ease_back, text_block, text_sprite, scaled_paste, caption
-from formats.common import bg, ring_timer, progress, card
+from formats.common import bg, ring_timer, progress, card, level_headline, level_pop, strip_on
 
 LET = 'ABCDE'
 CARD = (50, 380, 1030, 1690)
@@ -168,14 +168,25 @@ def board(ctx, im, p, key, trace=None, lt=0.0):
         x = p['xs'][-1][p['prize']]
         d = ImageDraw.Draw(im); d.ellipse((x - 74, Y_END - 54, x + 74, Y_END + 50), outline=(20, 190, 80), width=10)
 
-def headline(ctx, im, text, y, a=1.0, size=110, col=None):
+def headline(ctx, im, text, y, a=1.0, size=110, col=None, cx=W / 2, maxw=980):
     col = col or ctx.pal['acc']
-    sp = text_sprite(text, 'anton', size, col, 12, auto_stroke(col)); scaled_paste(im, sp, W / 2, y, a, maxw=980)
+    sp = text_sprite(text, 'anton', size, col, 12, auto_stroke(col)); scaled_paste(im, sp, cx, y, min(a, maxw / sp.size[0]), maxw=maxw)
 
 # ------------------------------------------------------------------ timeline
 TRACE = 1.7     # seconds of the tracing animation in the reveal
 
+def trace_t(spec): return 1.15 if spec.get('levels_mode') else TRACE
+
+def build_levels(spec):
+    """21 Dec rules (GROWTH §B): puzzle + timer from frame 0 with the voice on top, no intro/outro screens."""
+    P, _ = plans(spec); segs = []; n = len(spec['rounds']); tr = trace_t(spec)
+    for i, rd in enumerate(spec['rounds']):
+        segs.append(dict(kind='timer', ri=i, say=spec['hook_say'] if i == 0 else rd['say'], min=float(rd.get('time', 3.0)), pad=0))
+        segs.append(dict(kind='reveal', ri=i, say=f"It's {LET[P[i]['answer']]}!", delay=tr + 0.02, min=tr + (1.4 if i == n - 1 else 0.95), pad=0.1))
+    return segs
+
 def build(spec):
+    if spec.get('levels_mode'): return build_levels(spec)
     segs = [dict(kind='hook', say=spec['hook_say'], min=2.6, pad=0.25)]
     P, _ = plans(spec)
     for i, rd in enumerate(spec['rounds']):
@@ -198,8 +209,8 @@ def sfx(ctx):
             for j in range(int(math.ceil(s['end'] - s['start'] - 0.01))): out.append((s['start'] + j, 'tick' if j % 2 == 0 else 'tock', 0.9))
         if k == 'reveal':
             p = ctx.P[s['ri']]
-            for j in range(1, p['L']): out.append((s['start'] + TRACE * j / p['L'], 'pop', 0.55))
-            out.append((s['start'] + TRACE, 'ding', 0.9))
+            for j in range(1, p['L']): out.append((s['start'] + trace_t(ctx.spec) * j / p['L'], 'pop', 0.55))
+            out.append((s['start'] + trace_t(ctx.spec), 'ding', 0.9))
         if k == 'outro': out.append((s['start'], 'reveal', 0.7))
     return out
 
@@ -229,19 +240,19 @@ def draw(ctx, t):
         caption(ctx, im, t, cy=1790, size=66, fill=pal['fg'], hi=pal['acc'])
     elif s['kind'] == 'timer':
         board(ctx, im, p, f'r{ri}')
-        headline(ctx, im, 'WHICH LETTER?', 320, 1.0, 96)
+        headline(ctx, im, level_headline(spec, ri, 'WHICH LETTER?'), 320, level_pop(spec, lt), 84 if spec.get('levels_mode') else 96, cx=W / 2 + (45 if spec.get('levels_mode') else 0), maxw=780 if spec.get('levels_mode') else 980)
         d = ImageDraw.Draw(im)
         T = s['end'] - s['start']; rem = T - lt
-        cx, cy = 150, 1790
+        cx, cy = (112, 318) if spec.get('levels_mode') else (150, 1790)
         d.ellipse((cx - 70, cy - 70, cx + 70, cy + 70), fill=mix(pal['bg1'], (0, 0, 0), 0.35))
         ring_timer(d, cx, cy, 58, rem / T, pal['acc'] if rem > 1.2 else (255, 60, 60), mix(pal['bg1'], (0, 0, 0), 0.1), 13, int(math.ceil(rem)), fill=(255, 255, 255))
-        d.text((W / 2 + 70, 1790), 'No fingers. Just your eyes!', font=font('archivo', 50), fill=pal['fg'], anchor='mm', stroke_width=5, stroke_fill=auto_stroke(pal['fg']))
+        if not strip_on(ctx, t): d.text((W / 2 + (0 if spec.get('levels_mode') else 70), 1790), 'No fingers. Just your eyes!', font=font('archivo', 50), fill=pal['fg'], anchor='mm', stroke_width=5, stroke_fill=auto_stroke(pal['fg']))
     else:
-        pr = clamp01(lt / TRACE); pr = ease_in_out(pr) if pr < 1 else 1.0
-        board(ctx, im, p, f'r{ri}', trace=(p['answer'], pr), lt=max(0.0, lt - TRACE))
-        if lt >= TRACE:
-            headline(ctx, im, f"IT'S {LET[p['answer']]}!", 320, 1.0 + 0.18 * math.exp(-(lt - TRACE) * 7), 120)
+        tr = trace_t(spec); pr = clamp01(lt / tr); pr = ease_in_out(pr) if pr < 1 else 1.0
+        board(ctx, im, p, f'r{ri}', trace=(p['answer'], pr), lt=max(0.0, lt - tr))
+        if lt >= tr:
+            headline(ctx, im, f"IT'S {LET[p['answer']]}!", 320, 1.0 + 0.18 * math.exp(-(lt - tr) * 7), 120)
         else:
             headline(ctx, im, 'FOLLOW IT...', 320, 1.0, 96)
-        caption(ctx, im, t, cy=1790, size=70, fill=pal['fg'], hi=pal['acc'])
+        if not strip_on(ctx, t): caption(ctx, im, t, cy=1790, size=70, fill=pal['fg'], hi=pal['acc'])
     return im

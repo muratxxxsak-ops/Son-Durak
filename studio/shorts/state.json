@@ -7,7 +7,7 @@
     "19:00",
     "23:00 (yedek)"
   ],
-  "next_id": 35,
+  "next_id": 36,
   "formats": [
     "quiz",
     "escape",
@@ -32,29 +32,65 @@
     "shellgame",
     "maze",
     "shadow",
-    "tangle"
+    "tangle",
+    "ghost"
   ],
   "format_scores": {
-    "_note": "2026-12-21 sabah. Skor = video_view_count (ömür boyu); engaged/avg_view_pct/subs Windsor analytics. Sadece >24 saatlik videolar.",
+    "_note": "2026-12-22 sabah. Sadece 72 saatten eski videolar (GROWTH §E). Kaynak: yt_api.py stats (Windsor kotası doluydu). subs_per_1000 = ana metrik.",
+    "plinko": {
+      "videos": 2,
+      "avg_views": 525,
+      "likes": 7,
+      "comments": 2,
+      "engaged_ratio": 0.24,
+      "avg_view_pct": 66.4,
+      "subs_gained": 2,
+      "subs_per_1000": 1.9,
+      "note": "s017 482 · s021 568"
+    },
+    "territory": {
+      "videos": 1,
+      "avg_views": 1354,
+      "likes": 6,
+      "comments": 4,
+      "engaged_ratio": 0.54,
+      "avg_view_pct": 63.2,
+      "subs_gained": 2,
+      "subs_per_1000": 1.48,
+      "note": "s024 1354"
+    },
     "oddone": {
       "videos": 2,
-      "avg_views": 2184,
+      "avg_views": 2186,
       "likes": 36,
       "comments": 14,
-      "engaged_ratio": 0.39,
-      "avg_view_pct": 67.98,
+      "engaged_ratio": 0.41,
+      "avg_view_pct": 70.0,
       "subs_gained": 5,
-      "note": "s006 3070 · s025 1298"
+      "subs_per_1000": 1.15,
+      "note": "s006 3073 · s025 1300"
+    },
+    "spotdiff": {
+      "videos": 1,
+      "avg_views": 1169,
+      "likes": 5,
+      "comments": 2,
+      "engaged_ratio": 0.28,
+      "avg_view_pct": 70.7,
+      "subs_gained": 1,
+      "subs_per_1000": 0.85,
+      "note": "s029 1169"
     },
     "illusion": {
       "videos": 2,
-      "avg_views": 1380,
+      "avg_views": 1381,
       "likes": 22,
       "comments": 11,
-      "engaged_ratio": 0.46,
-      "avg_view_pct": 70.12,
+      "engaged_ratio": 0.47,
+      "avg_view_pct": 70.6,
       "subs_gained": 2,
-      "note": "s008 1436 · s022 1324"
+      "subs_per_1000": 0.72,
+      "note": "s008 1437 · s022 1325"
     },
     "escape": {
       "videos": 2,
@@ -62,79 +98,54 @@
       "likes": 17,
       "comments": 2,
       "engaged_ratio": 0.36,
-      "avg_view_pct": 65.02,
+      "avg_view_pct": 64.9,
       "subs_gained": 0,
-      "note": "s002 1314 · s019 1265"
+      "subs_per_1000": 0.0,
+      "note": "s002 1315 · s019 1266"
     },
     "marblerace": {
       "videos": 1,
-      "avg_views": 1271,
+      "avg_views": 1273,
       "likes": 4,
       "comments": 2,
       "engaged_ratio": 0.33,
-      "avg_view_pct": 89.07,
+      "avg_view_pct": 87.7,
       "subs_gained": 0,
-      "note": "s018 1271"
+      "subs_per_1000": 0.0,
+      "note": "s018 1273"
     },
     "lastball": {
       "videos": 2,
-      "avg_views": 1222,
+      "avg_views": 1223,
       "likes": 12,
       "comments": 2,
       "engaged_ratio": 0.4,
-      "avg_view_pct": 65.62,
+      "avg_view_pct": 65.6,
       "subs_gained": 0,
-      "note": "s016 1227 · s020 1218"
+      "subs_per_1000": 0.0,
+      "note": "s016 1227 · s020 1219"
     },
     "sumo": {
       "videos": 1,
-      "avg_views": 1196,
+      "avg_views": 1198,
       "likes": 6,
       "comments": 3,
       "engaged_ratio": 0.37,
-      "avg_view_pct": 63.86,
+      "avg_view_pct": 62.4,
       "subs_gained": 0,
-      "note": "s023 1196"
-    },
-    "spotdiff": {
-      "videos": 1,
-      "avg_views": 1168,
-      "likes": 5,
-      "comments": 2,
-      "engaged_ratio": 0.28,
-      "avg_view_pct": 70.65,
-      "subs_gained": 1,
-      "note": "s029 1168"
-    },
-    "territory": {
-      "videos": 1,
-      "avg_views": 1348,
-      "likes": 6,
-      "comments": 2,
-      "engaged_ratio": 0.55,
-      "avg_view_pct": 62.81,
-      "subs_gained": 2,
-      "note": "s024 1348 (analytics 1108 izlenme, 607 engaged)"
-    },
-    "plinko": {
-      "videos": 2,
-      "avg_views": 525,
-      "likes": 7,
-      "comments": 2,
-      "engaged_ratio": 0.24,
-      "avg_view_pct": 66.17,
-      "subs_gained": 2,
-      "note": "s017 482 · s021 568"
+      "subs_per_1000": 0.0,
+      "note": "s023 1198"
     },
     "quiz": {
       "videos": 1,
-      "avg_views": 86,
+      "avg_views": 87,
       "likes": 3,
       "comments": 0,
       "engaged_ratio": 0.3,
-      "avg_view_pct": 64.21,
+      "avg_view_pct": 64.2,
       "subs_gained": 0,
-      "note": "s007 86"
+      "subs_per_1000": 0.0,
+      "note": "s007 87"
     },
     "explain": {
       "videos": 1,
@@ -142,8 +153,9 @@
       "likes": 2,
       "comments": 2,
       "engaged_ratio": 0.47,
-      "avg_view_pct": 66.81,
+      "avg_view_pct": 66.8,
       "subs_gained": 0,
+      "subs_per_1000": 0.0,
       "note": "s012 17"
     },
     "count": {
@@ -151,33 +163,25 @@
       "avg_views": 12,
       "likes": 2,
       "comments": 0,
-      "engaged_ratio": 0.46,
-      "avg_view_pct": 41.76,
+      "engaged_ratio": 0.5,
+      "avg_view_pct": 41.8,
       "subs_gained": 0,
+      "subs_per_1000": 0.0,
       "note": "s015 12"
     },
     "chat": {
       "videos": 1,
-      "avg_views": 10,
+      "avg_views": 11,
       "likes": 1,
       "comments": 0,
       "engaged_ratio": 0.1,
-      "avg_view_pct": null,
+      "avg_view_pct": 659.3,
       "subs_gained": 0,
-      "note": "s009 10"
-    },
-    "shellgame": {
-      "videos": 1,
-      "avg_views": 1284,
-      "likes": 8,
-      "comments": 3,
-      "engaged_ratio": null,
-      "avg_view_pct": null,
-      "subs_gained": 0,
-      "note": "s031 1284 (~34 saat, 23:00 yüklendi); analytics boş"
+      "subs_per_1000": 0.0,
+      "note": "s009 11"
     }
   },
-  "last_new_format_date": "2026-12-21",
+  "last_new_format_date": "2026-12-22",
   "used": {
     "quiz_questions": [
       "Vücudun en büyük organı (deri)",
@@ -234,7 +238,8 @@
       "Wow! signal 1977"
     ],
     "stroop": [
-      "say the color not the word, 3 levels 4/7/9 words, 1.0/0.7/0.5s, seed 1406 (demo BLUE/red, outro GREEN/purple)"
+      "say the color not the word, 3 levels 4/7/9 words, 1.0/0.7/0.5s, seed 1406 (demo BLUE/red, outro GREEN/purple)",
+      "s014 yeniden: 4 seviye 4/6/8/10 kelime, seed 1407; bonus: green"
     ],
     "count": [
       "squares 2x2=5, rects 1x4=10, squares 3x3=14 (hook 'it's NOT nine'), outro bonus 4x4 squares=30 (answer for comments)"
@@ -261,7 +266,8 @@
       "4 colors (Red/Blue/Yellow/Green) x2 balls, 20x20 board, candy, mountain, seed 2403: Green wins 107 tiles (27%), stable lead changes Red->Green->Yellow->Red->Green @18.2s"
     ],
     "growball": [
-      "Every bounce makes the ball bigger — race to target size (seed 2755, Purple, photo finish 100/98/98/84)"
+      "Every bounce makes the ball bigger — race to target size (seed 2755, Purple, photo finish 100/98/98/84)",
+      "s026 yeniden: grow 2.6, sim seed 2613, Lime wins @17.05s (yayınlanan sürüm)"
     ],
     "splitball": [
       "x2 pads clone the ball, red -1 spikes pop one, first to 20 balls (seed 2701, Orange 20 vs Cyan 18, Cyan led 15.0-17.7 s)"
@@ -279,10 +285,15 @@
       "maze 15x15 loops .06 speed 7 seed 1591, corners->center, Yellow wins 18.3s (Red 2 steps away), paper/canon"
     ],
     "shadow": [
-      "s033: find-the-right-shadow block toy, forest/rays/mystery, seed 3313, R1 6 blocks (answer C), R2 7 blocks (answer A), R3 8 blocks incl. mirror trap (answer D), BONUS 8 blocks (answer B, not shown in video), hook \"WHICH SHADOW?\""
+      "s033: find-the-right-shadow block toy, forest/rays/mystery, seed 3313, R1 6 blocks (answer C), R2 7 blocks (answer A), R3 8 blocks incl. mirror trap (answer D), BONUS 8 blocks (answer B, not shown in video), hook \"WHICH SHADOW?\"",
+      "s033 yeniden: 4 seviye C,A,D,C; bonus 9 blok"
     ],
     "tangle": [
-      "s034: tangled lines 'who gets the cookie', electric/grid/tension, seed 3421, R1 3 lines (answer C), R2 4 lines 12 crossings (answer B), R3 5 lines 18 crossings (answer A), BONUS 5 lines (answer B, not shown), hook \"WHO GETS THE COOKIE?\""
+      "s034: tangled lines 'who gets the cookie', electric/grid/tension, seed 3421, R1 3 lines (answer C), R2 4 lines 12 crossings (answer B), R3 5 lines 18 crossings (answer A), BONUS 5 lines (answer B, not shown), hook \"WHO GETS THE COOKIE?\"",
+      "s034 yeniden: 4 seviye C,B,A,B; bonus 22 kesişim"
+    ],
+    "ghost": [
+      "numbers 4, 46, 37, 593, 548 (seed 3501, sum 1228), hook \"Pause = it vanishes\""
     ]
   },
   "uploads": [
@@ -335,13 +346,13 @@
       "published_at": "2026-12-06T13:01+03:00",
       "md5": "d5dc1b9429c325117b7cd8ea5ee8a257",
       "stats": {
-        "views": 10,
+        "views": 11,
         "likes": 1,
         "comments": 0,
-        "measured_at": "2026-12-21T06:20+03:00",
+        "measured_at": "2026-12-22T06:35+03:00",
         "engaged_views": 1,
         "analytics_views": 10,
-        "avg_view_pct": null,
+        "avg_view_pct": 659.31,
         "subs_gained": 0
       }
     },
@@ -361,7 +372,7 @@
         "views": 17,
         "likes": 2,
         "comments": 2,
-        "measured_at": "2026-12-21T06:20+03:00",
+        "measured_at": "2026-12-22T06:35+03:00",
         "engaged_views": 8,
         "analytics_views": 17,
         "avg_view_pct": 66.81,
@@ -381,10 +392,10 @@
       "md5": "a868f5de0d24bf5d9430093e5710bff2",
       "published_at": "2026-12-07T13:00+03:00",
       "stats": {
-        "views": 1314,
+        "views": 1315,
         "likes": 11,
         "comments": 0,
-        "measured_at": "2026-12-21T06:20+03:00",
+        "measured_at": "2026-12-22T06:35+03:00",
         "engaged_views": 516,
         "analytics_views": 1314,
         "avg_view_pct": 67.41,
@@ -404,10 +415,10 @@
       "md5": "7158c0f2b74b6d2aeb9afe0dc3b7c3ab",
       "published_at": "2026-12-07T16:00+03:00",
       "stats": {
-        "views": 86,
+        "views": 87,
         "likes": 3,
         "comments": 0,
-        "measured_at": "2026-12-21T06:20+03:00",
+        "measured_at": "2026-12-22T06:35+03:00",
         "engaged_views": 26,
         "analytics_views": 86,
         "avg_view_pct": 64.2,
@@ -430,7 +441,7 @@
         "views": 12,
         "likes": 2,
         "comments": 0,
-        "measured_at": "2026-12-21T06:20+03:00",
+        "measured_at": "2026-12-22T06:35+03:00",
         "engaged_views": 6,
         "analytics_views": 12,
         "avg_view_pct": 41.76,
@@ -453,7 +464,7 @@
         "views": 1227,
         "likes": 7,
         "comments": 0,
-        "measured_at": "2026-12-21T06:20+03:00",
+        "measured_at": "2026-12-22T06:35+03:00",
         "engaged_views": 492,
         "analytics_views": 1227,
         "avg_view_pct": 63.51,
@@ -473,13 +484,13 @@
       "md5": "caee27d0806010f8f0464071aba7d3d4",
       "published_at": "2026-12-10T18:59+03:00",
       "stats": {
-        "views": 1436,
+        "views": 1437,
         "likes": 15,
         "comments": 9,
-        "measured_at": "2026-12-21T06:20+03:00",
-        "engaged_views": 748,
-        "analytics_views": 1431,
-        "avg_view_pct": 76.03,
+        "measured_at": "2026-12-22T06:35+03:00",
+        "engaged_views": 750,
+        "analytics_views": 1436,
+        "avg_view_pct": 76.04,
         "subs_gained": 1
       }
     },
@@ -557,7 +568,7 @@
         "views": 482,
         "likes": 4,
         "comments": 0,
-        "measured_at": "2026-12-21T06:20+03:00",
+        "measured_at": "2026-12-22T06:35+03:00",
         "engaged_views": 111,
         "analytics_views": 482,
         "avg_view_pct": 62.98,
@@ -578,12 +589,12 @@
       "md5": "18c81e0e3f78ae7a6d2adeb3a529c1be",
       "published_at": "2026-12-11T19:01+03:00",
       "stats": {
-        "views": 1272,
+        "views": 1273,
         "likes": 4,
         "comments": 2,
-        "measured_at": "2026-12-21T06:20+03:00",
+        "measured_at": "2026-12-22T06:35+03:00",
         "engaged_views": 421,
-        "analytics_views": 1271,
+        "analytics_views": 1272,
         "avg_view_pct": 87.67,
         "subs_gained": 0
       }
@@ -603,10 +614,10 @@
       "published_at": "2026-12-12T07:42+03:00",
       "via": "manual",
       "stats": {
-        "views": 3070,
+        "views": 3073,
         "likes": 30,
         "comments": 12,
-        "measured_at": "2026-12-21T06:20+03:00",
+        "measured_at": "2026-12-22T06:35+03:00",
         "engaged_views": 1391,
         "analytics_views": 3068,
         "avg_view_pct": 73.05,
@@ -628,10 +639,10 @@
       "published_at": "2026-12-12T19:03+03:00",
       "via": "windsor",
       "stats": {
-        "views": 1265,
+        "views": 1266,
         "likes": 6,
         "comments": 2,
-        "measured_at": "2026-12-21T06:20+03:00",
+        "measured_at": "2026-12-22T06:35+03:00",
         "engaged_views": 423,
         "analytics_views": 1265,
         "avg_view_pct": 62.25,
@@ -654,10 +665,10 @@
       "published_at": "2026-12-14T14:10+03:00",
       "upload": "manual (kullanıcı, 14 Aralık)",
       "stats": {
-        "views": 1324,
+        "views": 1325,
         "likes": 7,
         "comments": 2,
-        "measured_at": "2026-12-21T06:20+03:00",
+        "measured_at": "2026-12-22T06:35+03:00",
         "engaged_views": 537,
         "analytics_views": 1324,
         "avg_view_pct": 64.62,
@@ -681,10 +692,10 @@
       "windsor_reported_id": "5TMYb1n1NN0",
       "note": "Kanalda bu başlık -eaWdLu04_A (16:18Z) olarak görünüyor; Windsor yanıtındaki 5TMYb1n1NN0 kanal listesinde yok (14 Ara 23:00 kontrolü)",
       "stats": {
-        "views": 1218,
+        "views": 1219,
         "likes": 5,
         "comments": 2,
-        "measured_at": "2026-12-21T06:20+03:00",
+        "measured_at": "2026-12-22T06:35+03:00",
         "engaged_views": 482,
         "analytics_views": 1218,
         "avg_view_pct": 67.73,
@@ -706,10 +717,10 @@
       "published_at": "2026-12-14T19:03:16+03:00",
       "via": "manual",
       "stats": {
-        "views": 1298,
+        "views": 1300,
         "likes": 6,
         "comments": 2,
-        "measured_at": "2026-12-21T06:20+03:00",
+        "measured_at": "2026-12-22T06:35+03:00",
         "engaged_views": 410,
         "analytics_views": 1298,
         "avg_view_pct": 62.92,
@@ -734,9 +745,9 @@
         "views": 568,
         "likes": 3,
         "comments": 2,
-        "measured_at": "2026-12-21T06:20+03:00",
+        "measured_at": "2026-12-22T06:35+03:00",
         "engaged_views": 146,
-        "analytics_views": 567,
+        "analytics_views": 568,
         "avg_view_pct": 69.34,
         "subs_gained": 2
       }
@@ -758,7 +769,13 @@
       "note_reverted": "2026-12-17T23:00+03:00: manual_sent 2 günü geçti, kanalda yok (§13) → pending; yüklemeden önce kanal başlık kontrolü yapılır",
       "manual_note": "18 Aralık elle paket; 20 Aralık 23:00 itibarıyla kanalda yok (2 gün), PUBLISH §13 → pending",
       "published_at": "2026-12-21T19:03+03:00",
-      "published_by": "windsor"
+      "published_by": "windsor",
+      "stats": {
+        "views": 1219,
+        "likes": 10,
+        "comments": 4,
+        "measured_at": "2026-12-22T06:35+03:00"
+      }
     },
     {
       "id": "s023",
@@ -775,12 +792,12 @@
       "published_at": "2026-12-16T19:01+03:00",
       "via": "windsor",
       "stats": {
-        "views": 1197,
+        "views": 1198,
         "likes": 6,
         "comments": 3,
-        "measured_at": "2026-12-21T06:20+03:00",
+        "measured_at": "2026-12-22T06:35+03:00",
         "engaged_views": 447,
-        "analytics_views": 1197,
+        "analytics_views": 1198,
         "avg_view_pct": 62.39,
         "subs_gained": 0
       }
@@ -799,12 +816,12 @@
       "published_at": "2026-12-17T19:02+03:00",
       "upload": "windsor",
       "stats": {
-        "views": 1168,
+        "views": 1169,
         "likes": 5,
         "comments": 2,
-        "measured_at": "2026-12-21T06:20+03:00",
+        "measured_at": "2026-12-22T06:35+03:00",
         "engaged_views": 325,
-        "analytics_views": 1173,
+        "analytics_views": 1170,
         "avg_view_pct": 70.65,
         "subs_gained": 1
       }
@@ -824,13 +841,13 @@
       "published_at": "2026-12-18T19:02+03:00",
       "upload": "windsor",
       "stats": {
-        "views": 1348,
+        "views": 1354,
         "likes": 6,
-        "comments": 2,
-        "measured_at": "2026-12-21T06:20+03:00",
-        "engaged_views": 607,
-        "analytics_views": 1108,
-        "avg_view_pct": 62.81,
+        "comments": 4,
+        "measured_at": "2026-12-22T06:35+03:00",
+        "engaged_views": 733,
+        "analytics_views": 1349,
+        "avg_view_pct": 63.19,
         "subs_gained": 2
       }
     },
@@ -855,10 +872,14 @@
       "md5": "8fb2824afaea2769cf716043bcee42fa",
       "published_at": "2026-12-19T23:02+03:00",
       "stats": {
-        "views": 1284,
+        "views": 1296,
         "likes": 8,
-        "comments": 3,
-        "measured_at": "2026-12-21T06:20+03:00"
+        "comments": 4,
+        "measured_at": "2026-12-22T06:35+03:00",
+        "analytics_views": 1084,
+        "engaged_views": 497,
+        "avg_view_pct": 82.88,
+        "subs_gained": 2
       }
     },
     {
@@ -880,16 +901,52 @@
       "manual_sent_at": "2026-12-21T19:05+03:00"
     },
     {
-      "id": "s014",
+      "id": "s033",
       "video_id": null,
       "status": "pending",
-      "format": "stroop",
+      "format": "shadow",
       "lang": "en",
-      "title": "Stroop Test: Say the COLOR, Not the Word 🎨 Level 3 Is Brutal",
+      "title": "Only 1 Shadow Matches the Toy 👀 Level 4 Is Evil · Brain Test Day 1",
+      "palette": "forest",
+      "music": "mystery",
+      "voice": "bf_emma",
+      "seed_used": 3313,
+      "answers": [
+        "C",
+        "A",
+        "D",
+        "C"
+      ],
+      "bonus_answer": "9 blocks",
+      "duration_s": 23.0,
+      "produced_at": "2026-12-20",
+      "md5": "b74a6428a6b7fc95209132d959eb3143",
+      "brain_day": 1,
+      "rerendered_at": "2026-12-22"
+    },
+    {
+      "id": "s034",
+      "video_id": null,
+      "status": "pending",
+      "format": "tangle",
+      "lang": "en",
+      "title": "Which Line Leads to the Cookie? 👀 Eyes Only · Brain Test Day 2",
       "palette": "electric",
-      "music": "pulse",
-      "voice": "en-US-AvaNeural",
-      "md5": "04c956a1dd8d4cfbc8e478079811c8a0"
+      "music": "tension",
+      "voice": "bm_fable",
+      "seed_used": 3421,
+      "answers": [
+        "C",
+        "B",
+        "A",
+        "B"
+      ],
+      "bonus_answer": "22 crossings",
+      "duration_s": 24.9,
+      "produced_at": "2026-12-21",
+      "md5": "0b609538e574d82021beb0ae68e9dae4",
+      "brain_day": 2,
+      "rerendered_at": "2026-12-22"
     },
     {
       "id": "s026",
@@ -902,32 +959,53 @@
       "music": "none",
       "voice": "bm_lewis",
       "race_no": 10,
-      "seed_used": 2755,
-      "winner": "Purple",
-      "duration_s": 19.6,
+      "seed_used": 2613,
+      "winner": "Lime",
+      "duration_s": 18.5,
       "produced_at": "2026-12-14",
-      "md5": "cb9b6eab26a36baccb3fb6a492c04031"
+      "md5": "ecd995aa05a2090dd984033a897a1b1b",
+      "rerendered_at": "2026-12-22"
     },
     {
-      "id": "s033",
+      "id": "s035",
       "video_id": null,
       "status": "pending",
-      "format": "shadow",
+      "format": "ghost",
       "lang": "en",
-      "title": "Find the Right Shadow in 3 Seconds 👀 Only 1 Matches",
-      "palette": "forest",
-      "music": "mystery",
-      "voice": "bf_emma",
-      "seed_used": 3313,
+      "title": "Pause and the Number Disappears 🤯 Can You See It? · Brain Test Day 3",
+      "palette": "neon",
+      "music": "chill",
+      "voice": "bf_isabella",
       "answers": [
-        "C",
-        "A",
-        "D"
+        4,
+        46,
+        37,
+        593,
+        548
       ],
-      "bonus_answer": "B",
-      "duration_s": 29.9,
-      "produced_at": "2026-12-20",
-      "md5": "10eca427c2a06f0eb34207f5550ec529"
+      "bonus_answer": "1228",
+      "produced_at": "2026-12-22",
+      "brain_day": 3,
+      "seed_used": 3501,
+      "duration_s": 23.8,
+      "md5": "d2e4b4afbf5284cfe9c269bad26fc4dc"
+    },
+    {
+      "id": "s014",
+      "video_id": null,
+      "status": "pending",
+      "format": "stroop",
+      "lang": "en",
+      "title": "Say the COLOR, Not the Word 🎨 Level 4 Is Brutal · Brain Test Day 4",
+      "palette": "electric",
+      "music": "pulse",
+      "voice": "af_nicole",
+      "md5": "01eef3397d1712c37defb8df56370338",
+      "bonus_answer": "green",
+      "brain_day": 4,
+      "seed_used": 1407,
+      "duration_s": 24.4,
+      "rerendered_at": "2026-12-22"
     },
     {
       "id": "s027",
@@ -942,9 +1020,10 @@
       "race_no": 11,
       "seed_used": 2701,
       "winner": "Orange",
-      "duration_s": 21.4,
+      "duration_s": 19.3,
       "produced_at": "2026-12-15",
-      "md5": "efc42d6be9f38cdf560c6ae3d13b3829"
+      "md5": "3a6233b448f817bf1121ca0832f1ebfd",
+      "rerendered_at": "2026-12-22"
     },
     {
       "id": "s032",
@@ -959,30 +1038,10 @@
       "race_no": 13,
       "seed_used": 1591,
       "winner": "Yellow",
-      "duration_s": 21.9,
+      "duration_s": 19.8,
       "produced_at": "2026-12-19",
-      "md5": "8a7b43abade193d5d57631e27c9e9a9e"
-    },
-    {
-      "id": "s034",
-      "video_id": null,
-      "status": "pending",
-      "format": "tangle",
-      "lang": "en",
-      "title": "Which Line Leads to the Cookie? 👀 Eyes Only, No Fingers!",
-      "palette": "electric",
-      "music": "tension",
-      "voice": "bm_fable",
-      "seed_used": 3421,
-      "answers": [
-        "C",
-        "B",
-        "A"
-      ],
-      "bonus_answer": "B",
-      "duration_s": 32.0,
-      "produced_at": "2026-12-21",
-      "md5": "6b3be280680a29a32c5ce19ddf8d71ca"
+      "md5": "b162951b1d1d6503275554ea21475313",
+      "rerendered_at": "2026-12-22"
     }
   ],
   "note": "5 Aralık: kanal sadece İngilizce (kullanıcı). Anlık paylaşım; üretim 06:07, paylaşım 13/16/19/22/01/04.",
@@ -1296,14 +1355,14 @@
       "7 s021": "Pink",
       "8 s023": "White",
       "9 s024": "Green",
-      "10 s026": "Purple",
+      "10 s026": "Lime",
       "11 s027": "Orange",
       "12 s030": "Blue"
     },
     "_note": "#1-3 numarasız yayınlandı (race_no=4'ten geriye sayıldı). Kazananlar simülasyondan; #4-7 henüz yayında değil, sayaç üretim sırasına göre.",
-    "Purple": 1,
     "Orange": 1,
-    "Blue": 1
+    "Blue": 1,
+    "Lime": 1
   },
   "growth": {
     "goal": {
@@ -1409,10 +1468,19 @@
       "long_goal": 4000,
       "shorts_views_total": 19596,
       "shorts_goal_90d": 10000000
+    },
+    "progress_2026_12_22": {
+      "subs": 14,
+      "subs_goal": 1000,
+      "long_hours": "~0",
+      "long_goal": 4000,
+      "shorts_views_total": 20848,
+      "shorts_goal_90d": 10000000
     }
   },
   "brain_day": 1,
   "bonus_pending": null,
   "note_2026_12_21_plan": "Kullanıcı onayı: tek merkez (bu proje), abone odaklı kurallar GROWTH.md §A–§F, uzun video durduruldu, yorumlara sadece yorum görevi cevap verir.",
-  "squad": []
+  "squad": [],
+  "note_2026_12_22_rerender": true
 }
