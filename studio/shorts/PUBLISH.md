@@ -1,5 +1,14 @@
 # Neuron Snack (Tales & Notes) · Shorts ANLIK PAYLAŞIM talimatı
 
+> **22 Aralık 2026: KENDİ API'MİZE GEÇİŞ (kullanıcı onayı; Google API denetimi 22 Aralık'ta tamamlandı).** Bu blok aşağıdaki eski adımlarla çelişirse bu blok geçerlidir.
+> - **Yükleme yolu:** `python3 studio/shorts/yt_api.py upload studio/shorts/specs/sNNN.json --privacy public` (dosya `media/shorts/sNNN.mp4`, repoda). Ortam değişkenleri `YT_CLIENT_ID/YT_CLIENT_SECRET/YT_REFRESH_TOKEN` hazır; önce `yt_api.py check` çalıştır.
+> - **Günde 2 Shorts:** her slot (19:00 ve 23:00 TR) **1 video** yükler. Bugün (TR takvim günü) `upload_via: "api"` ile yayınlanan kayıt sayısı 2 ise yükleme yapma. Aynı slotta ikinci video yükleme. Kullanıcı onayı: 1-2 hafta veriye bakılıp izlenmeyi düşürmüyorsa 3'e, sonra 4'e çıkılır; bu karar sabah görevinin raporunda önerilir, kullanıcı onaylamadan artırılmaz.
+> - **Tekrar denetimi:** yüklemeden önce `check_unique.py sNNN` ve `yt_api.py recent --days 3`; aynı başlık kanalda varsa yükleme, kaydı o `video_id` ile `published` yap.
+> - **Yükleme sonrası doğrulama:** `yt_api.py video VIDEO_ID` → `privacy` "public" olmalı ve `upload_status` "rejected"/"failed" olmamalı. Kayda `video_id`, `status: "published"`, `published_at` (+03:00), `upload_via: "api"`, `md5` yaz. `privacy` public değilse ya da `privacy_mismatch: true` ise videoyu **tekrar yükleme**, kaydı `published` + `privacy_issue: "<değer>"` yap ve kullanıcıya kısa Türkçe bildirim gönder ("Video yüklendi ama herkese açık değil: <başlık>, Studio'dan kontrol et"). O gün başka API yüklemesi yapma.
+> - **Yedek (Windsor, deneme 30 Aralık'a kadar):** Sadece `yt_api.py` kimlik/bağlantı hatası verirse (HTTP 401/403/5xx, token hatası) ve **video hiç oluşmadıysa** (`recent` ile kontrol et) Windsor `youtube → upload_video` (hesap 148790, `privacy_status: "public"`) ile aynı videoyu yükle, `upload_via: "windsor"` yaz. Windsor günde en fazla 1. Kota/limit hatasında Windsor'a geçme, kaydı `pending` bırak, `last_error` yaz.
+> - **Elle paylaşım paketi (§12, §14) DURDURULDU (22 Aralık):** günde 2 otomatik yükleme varken kullanıcıya elle video paketi gönderilmez. Mevcut `manual_sent` kayıtları için yine §13'ü uygula (kanalda varsa `published` yap, 2 gün geçtiyse `pending`'e al). İki slotta da yükleme başarısızsa kullanıcıya kısa Türkçe hata bildirimi gönder.
+> - Oynatma listesi ekleme şimdilik yok (`playlists` boş).
+
 > **21 Aralık 2026 (kullanıcı onayı):** Önce `GROWTH.md` §A–§F. Bu görev **yorumlara cevap YAZMAZ** (9. adım kaldırıldı; yorum görevi yazar). **Uzun video yüklenmez, pazar günü de Short yüklenir** (4. adım durduruldu). Göz/dikkat videosu yüklenince `state.json → brain_day` +1 yapılır; videonun bonus cevabı varsa `bonus_pending` alanına yazılır. (cevap: yüklenen kaydın `bonus_answer` alanı) `state.json → playlists` doluysa video listesine eklenir.
 
 **Günde 1 Shorts** (7 Aralık kararı: Windsor ekip limiti günde 1 YouTube yüklemesi, sıfırlanma 00:00 PT = 11:00 TR).

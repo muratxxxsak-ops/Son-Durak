@@ -5,8 +5,9 @@ Standard library only. Reads credentials from environment variables, set in
 Project settings by the channel owner (never commit them):
   YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 
-Until the Google API audit is approved, every upload is locked PRIVATE by
-YouTube. Keep the Windsor path for public uploads until then (GROWTH.md).
+22 Dec 2026: Google API compliance review completed. Uploads with
+--privacy public stay public (verify with `video VIDEO_ID` after upload).
+videos.insert uses a separate 100 uploads/day bucket (1 unit each).
 
 Usage:
   python3 yt_api.py check                       # token + channel info
@@ -15,6 +16,9 @@ Usage:
   python3 yt_api.py comments [--days 3]         # top-level comments as JSON lines
   python3 yt_api.py reply COMMENT_ID "text"
   python3 yt_api.py stats [--days 28]           # per-video analytics as JSON
+  python3 yt_api.py video VIDEO_ID              # privacy/upload/processing status
+  python3 yt_api.py recent [--days 3]           # channel's recent uploads (id, title, published_at)
+  python3 yt_api.py moderate COMMENT_ID         # hold a comment for review (no ban, no delete)
 """
 import argparse, datetime as dt, json, mimetypes, os, sys, urllib.error, urllib.parse, urllib.request
 
@@ -117,6 +121,42 @@ def reply(tok, parent, text):
                 _auth(tok, {'Content-Type': 'application/json; charset=UTF-8'}))
 
 
+def video_status(tok, vid):
+    items = get(tok, 'videos', part='status,snippet', id=vid).get('items', [])
+    if not items:
+        return {'video_id': vid, 'found': False}
+    st, sn = items[0]['status'], items[0]['snippet']
+    return {'video_id': vid, 'found': True, 'title': sn.get('title'), 'privacy': st.get('privacyStatus'),
+            'upload_status': st.get('uploadStatus'), 'rejection_reason': st.get('rejectionReason'),
+            'failure_reason': st.get('failureReason')}
+
+
+def recent(tok, days):
+    uploads = get(tok, 'channels', part='contentDetails', mine='true')['items'][0]['contentDetails']['relatedPlaylists']['uploads']
+    since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)
+    out, page = [], None
+    while True:
+        p = dict(part='snippet,status', playlistId=uploads, maxResults=50)
+        if page:
+            p['pageToken'] = page
+        res = get(tok, 'playlistItems', **p)
+        for it in res.get('items', []):
+            sn = it['snippet']
+            when = dt.datetime.fromisoformat(sn['publishedAt'].replace('Z', '+00:00'))
+            if when >= since:
+                out.append({'video_id': sn['resourceId']['videoId'], 'title': sn['title'],
+                            'published_at': sn['publishedAt'], 'privacy': it.get('status', {}).get('privacyStatus')})
+        page = res.get('nextPageToken')
+        if not page or (res.get('items') and when < since):
+            return out
+
+
+def moderate(tok, cid):
+    q = urllib.parse.urlencode({'id': cid, 'moderationStatus': 'heldForReview'})
+    _req('POST', f'{API}/comments/setModerationStatus?{q}', b'', _auth(tok, {'Content-Length': '0'}))
+    return {'comment_id': cid, 'moderation': 'heldForReview'}
+
+
 def stats(tok, days):
     end = dt.date.today(); start = end - dt.timedelta(days=days)
     p = dict(ids='channel==MINE', startDate=start.isoformat(), endDate=end.isoformat(), dimensions='video',
@@ -134,6 +174,9 @@ def main():
     c = sub.add_parser('comments'); c.add_argument('--days', type=int, default=3)
     r = sub.add_parser('reply'); r.add_argument('comment_id'); r.add_argument('text')
     s = sub.add_parser('stats'); s.add_argument('--days', type=int, default=28)
+    v = sub.add_parser('video'); v.add_argument('video_id')
+    rc = sub.add_parser('recent'); rc.add_argument('--days', type=int, default=3)
+    m = sub.add_parser('moderate'); m.add_argument('comment_id')
     a = ap.parse_args()
     tok = token()
     if a.cmd == 'check':
@@ -143,8 +186,9 @@ def main():
         spec = json.load(open(a.spec))
         path = a.file or os.path.join(HERE, '..', '..', 'media', 'shorts', spec['id'] + '.mp4')
         res = upload(tok, spec, path, a.privacy)
-        print(json.dumps({'video_id': res.get('id'), 'privacy': res.get('status', {}).get('privacyStatus'),
-                          'locked_private_until_audit': a.privacy != 'private' and res.get('status', {}).get('privacyStatus') == 'private'}))
+        got = res.get('status', {}).get('privacyStatus')
+        print(json.dumps({'video_id': res.get('id'), 'privacy': got, 'requested': a.privacy,
+                          'privacy_mismatch': got != a.privacy}))
     elif a.cmd == 'thumb':
         print(json.dumps(thumb(tok, a.video, a.image)))
     elif a.cmd == 'comments':
@@ -154,6 +198,13 @@ def main():
         print(json.dumps({'reply_id': reply(tok, a.comment_id, a.text).get('id')}))
     elif a.cmd == 'stats':
         print(json.dumps(stats(tok, a.days), ensure_ascii=False))
+    elif a.cmd == 'video':
+        print(json.dumps(video_status(tok, a.video_id), ensure_ascii=False))
+    elif a.cmd == 'recent':
+        for row in recent(tok, a.days):
+            print(json.dumps(row, ensure_ascii=False))
+    elif a.cmd == 'moderate':
+        print(json.dumps(moderate(tok, a.comment_id)))
 
 
 if __name__ == '__main__':
