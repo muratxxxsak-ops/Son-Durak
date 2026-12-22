@@ -1,5 +1,11 @@
 # Neuron Snack · BÜYÜME PLANI — ÜRETİM VE PAYLAŞIM GÖREVLERİ BUNU HER GÜN UYGULAR
 
+> **22 Aralık 2026 · KULLANICI KARARI: TAM YARATICI SERBESTLİK, ONAY YOK (en üstteki kural, aşağıdaki her şeyden önce gelir).** Kullanıcının sözü: "Yeni videolar için onayımı istemene gerek yok, sen incele bak sonrasında paylaş. İstediğin zaman konsepti değiştirebilirsin, farklı tarzlarda yapabilirsin, sana kalmış. Benim senden tek istediğim abone ve izlenme."
+> - **Kullanıcıya onay sorma.** Yeni videolar, yeni formatlar, konsept/tarz değişiklikleri, kuyruk sırası ve main'e merge için kart ya da soru yok. Üretim görevi videoları kendisi inceler (`engine.py --still` kareleri, `check_unique.py`, süre, yazı taşması, okunabilirlik, doğru bilgi) ve geçenleri doğrudan main'e push edip kuyruğa koyar. Geçmeyeni düzeltir ya da atar.
+> - **Tek ölçüt abone ve izlenme.** §A'daki oranlar, formatlar, seriler ve görsel stil başlangıç noktasıdır, kural değildir: veri (abone/1.000 izlenme, izlenme, retention, `yt_api.py stats`) daha iyisini gösteriyorsa karışımı, konsepti ve tarzı değiştir; yeni türler dene. Gerekçeyi REPORT.md'ye yaz, kullanıcıya sabah özetinde tek satırla bildir.
+> - **Paylaşım sıklığı** da bu kapsamda: günde 2 ile başlandı; veri video başına izlenmenin düşmediğini gösterirse 3'e, sonra 4'e çıkarılabilir (paylaşım görevine yeni slot gerekiyorsa raporda belirt). Onay gerekmez, bildirim yeterli.
+> - **Değişmeyen sınırlar (serbestlik bunları kapsamaz):** sadece bu YouTube kanalı; sahte etkileşim, satın alınmış abone, sub4sub, teşvikli abonelik yok; başkasının videosu/müziği/görüntüsü yok (sadece format fikri); uydurma istatistik ve yanlış bilgi yok; aynı video asla iki kez yüklenmez; kanaldaki videolar silinmez; YouTube politikalarına uyulur; studio/apt13'e dokunulmaz.
+
 > **21 Aralık 2026 güncellemesi (kullanıcı onayı, bu dosyada en üstteki kural geçerli):** Kullanıcı: "abone ve izlenme odaklı olmamız lazım, daha çok ve daha hızlı abone kasmamız gerek." Tüm otomasyon artık tek projeden yönetiliyor (üretim, paylaşım, yorum görevleri). Aşağıdaki **§A–§F** eski bölümlerle çelişirse **§A–§F geçerlidir**. Gerekçe: 21 Aralık kanal incelemesi (retention eğrileri, format bazlı abone kazancı).
 
 ## §A. İçerik karışımı (yeni)
