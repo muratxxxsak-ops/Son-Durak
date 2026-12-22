@@ -928,8 +928,8 @@
     },
     {
       "id": "s034",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "d3aMtO2opvI",
+      "status": "published",
       "format": "tangle",
       "lang": "en",
       "title": "Which Line Leads to the Cookie? 👀 Eyes Only · Brain Test Day 2",
@@ -948,7 +948,9 @@
       "produced_at": "2026-12-21",
       "md5": "0b609538e574d82021beb0ae68e9dae4",
       "brain_day": 2,
-      "rerendered_at": "2026-12-22"
+      "rerendered_at": "2026-12-22",
+      "published_at": "2026-12-22T22:59+03:00",
+      "upload_via": "api"
     },
     {
       "id": "s026",
@@ -1480,8 +1482,8 @@
       "shorts_goal_90d": 10000000
     }
   },
-  "brain_day": 2,
-  "bonus_pending": "9 blocks",
+  "brain_day": 3,
+  "bonus_pending": "22 crossings",
   "note_2026_12_21_plan": "Kullanıcı onayı: tek merkez (bu proje), abone odaklı kurallar GROWTH.md §A–§F, uzun video durduruldu, yorumlara sadece yorum görevi cevap verir.",
   "squad": [],
   "note_2026_12_22_rerender": true
