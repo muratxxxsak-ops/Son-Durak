@@ -902,8 +902,8 @@
     },
     {
       "id": "s033",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "Mep6FpWViq8",
+      "status": "published",
       "format": "shadow",
       "lang": "en",
       "title": "Only 1 Shadow Matches the Toy 👀 Level 4 Is Evil · Brain Test Day 1",
@@ -922,7 +922,9 @@
       "produced_at": "2026-12-20",
       "md5": "b74a6428a6b7fc95209132d959eb3143",
       "brain_day": 1,
-      "rerendered_at": "2026-12-22"
+      "rerendered_at": "2026-12-22",
+      "published_at": "2026-12-22T18:59+03:00",
+      "upload_via": "api"
     },
     {
       "id": "s034",
@@ -1478,8 +1480,8 @@
       "shorts_goal_90d": 10000000
     }
   },
-  "brain_day": 1,
-  "bonus_pending": null,
+  "brain_day": 2,
+  "bonus_pending": "9 blocks",
   "note_2026_12_21_plan": "Kullanıcı onayı: tek merkez (bu proje), abone odaklı kurallar GROWTH.md §A–§F, uzun video durduruldu, yorumlara sadece yorum görevi cevap verir.",
   "squad": [],
   "note_2026_12_22_rerender": true
