@@ -1,10 +1,21 @@
-"""Find-the-odd-one-out puzzle grids. spec: hook, hook_say, levels[{base, odd, cols, rows, say, label}], timer, found_say, outro, outro_say, grid_font"""
+"""Find-the-odd-one-out puzzle grids. spec: hook, hook_say, levels[{base, odd, cols, rows, say, label}], timer, found_say, outro, outro_say, grid_font
+levels_mode (23 Dec 2026): rounds[{label, task, say, time, cols, rows, and either base/odd text or sprite: <formats/xmas.py kind>}];
+no intro/outro screens, countdown runs from second 0. The odd cell never repeats a screen zone two levels in a row."""
 import math, random
 from PIL import Image, ImageDraw
 from engine import auto_stroke, W, H, font, mix, clamp01, ease_out, ease_back, text_block, text_sprite, scaled_paste, caption
-from formats.common import bg, ring_timer, progress, card, shake
+from formats.common import bg, ring_timer, progress, card, shake, level_headline, level_pop
+from formats import xmas
+
+def build_levels(spec):
+    segs = []; n = len(spec['rounds'])
+    for i, rd in enumerate(spec['rounds']):
+        segs.append(dict(kind='timer', ri=i, say=spec['hook_say'] if i == 0 else rd['say'], min=float(rd.get('time', 3.5)), pad=0))
+        segs.append(dict(kind='reveal', ri=i, say=rd.get('found_say'), delay=0.1, min=2.2 if i == n - 1 else 1.1, pad=0.15))
+    return segs
 
 def build(spec):
+    if spec.get('levels_mode'): return build_levels(spec)
     T = float(spec.get('timer', 5))
     segs = [dict(kind='hook', say=spec['hook_say'], min=2.4, pad=0.3)]
     for i, lv in enumerate(spec['levels']):
@@ -14,12 +25,31 @@ def build(spec):
     segs.append(dict(kind='outro', say=spec['outro_say'], min=2.6, pad=0.7))
     return segs
 
+def setup_levels(ctx):
+    r = random.Random(ctx.spec.get('seed', 1)); ctx.pos = []; prev = None
+    for rd in ctx.spec['rounds']:
+        while True:   # not on the border, not dead centre, and in another part of the board than the last answer
+            x, y = r.randrange(rd['cols']), r.randrange(1, rd['rows'] - 1)
+            zone = (int(3 * x / rd['cols']), int(3 * y / rd['rows']))
+            if zone != (1, 1) and (prev is None or (zone[0] != prev[0] and zone[1] != prev[1])): break
+        ctx.pos.append((x, y)); prev = zone
+    print('odd cells (col,row)', [(x + 1, y + 1) for x, y in ctx.pos])
+
 def setup(ctx):
+    if ctx.spec.get('levels_mode'): return setup_levels(ctx)
     r = random.Random(ctx.spec.get('seed', 1)); ctx.pos = []
     for lv in ctx.spec['levels']:
         ctx.pos.append((r.randrange(lv['cols']), r.randrange(1, lv['rows'] - 1)))
 
 def sfx(ctx):
+    if ctx.spec.get('levels_mode'):
+        out = [(0.0, 'boom', 0.5)]
+        for s in ctx.tl:
+            if s['kind'] == 'timer':
+                if s['ri']: out.append((s['start'], 'whoosh', 0.6))
+                for j in range(int(math.ceil(s['end'] - s['start'] - 0.01))): out.append((s['start'] + j, 'tick' if j % 2 == 0 else 'tock', 0.9))
+            else: out.append((s['start'], 'ding', 0.9))
+        return out
     out = []
     for s in ctx.tl:
         if s['kind'] == 'intro': out.append((s['start'], 'whoosh', 0.7))
@@ -67,7 +97,64 @@ def grid(ctx, im, li, reveal_a=0.0, appear=1.0, t=0):
         cx, cy = gx0 + (ox + 0.5) * cw, gy0 + (oy + 0.5) * ch; R = max(cw, ch) * (0.75 + 2.5 * (1 - ease_out(reveal_a)))
         d.ellipse((cx - R, cy - R, cx + R, cy + R), outline=(230, 30, 50), width=10)
 
+GX0, GX1, GY0, GY1 = 60, W - 60, 420, 1545
+_lay = {}
+def level_layers(ctx, ri):
+    """(everything, only the normal ones) as two cached images of the board."""
+    if (id(ctx), ri) in _lay: return _lay[(id(ctx), ri)]
+    rd = ctx.spec['rounds'][ri]; cols, rows = rd['cols'], rd['rows']; out = []
+    cw, ch = (GX1 - GX0) / cols, (GY1 - GY0) / rows
+    for with_odd in (True, False):
+        im = Image.new('RGB', (GX1 - GX0, GY1 - GY0), tuple(rd.get('card', (250, 250, 252)))); d = ImageDraw.Draw(im)
+        for j in range(rows):
+            for i in range(cols):
+                odd = (i, j) == ctx.pos[ri]
+                if odd and not with_odd: continue
+                x, y = (i + .5) * cw, (j + .5) * ch
+                if rd.get('sprite'):
+                    sp = xmas.sprite(rd['sprite'], odd, min(cw, ch) * rd.get('scale', 0.94)); im.paste(sp, (int(x - sp.width / 2), int(y - sp.height / 2)), sp)
+                else:
+                    d.text((x, y), rd['odd'] if odd else rd['base'], font=font(ctx.spec.get('grid_font', 'inter_bold'), int(min(cw, ch) * rd.get('scale', .78))), fill=(25, 25, 30), anchor='mm')
+        out.append(im)
+    _lay[(id(ctx), ri)] = out; return out
+
+def draw_levels(ctx, t):
+    from engine import seg_at
+    s, lt = seg_at(ctx, t); spec = ctx.spec; pal = ctx.pal; ri = s['ri']; rd = spec['rounds'][ri]
+    im = bg(ctx, t, spec.get('bg_style', 'grid')); d = ImageDraw.Draw(im)
+    full, normal = level_layers(ctx, ri); board = full
+    if s['kind'] == 'reveal':
+        a = 0.72 * clamp01(lt / 0.25); white = Image.new('RGB', full.size, tuple(rd.get('card', (250, 250, 252))))
+        board = Image.blend(full, white, a)
+        cw, ch = (GX1 - GX0) / rd['cols'], (GY1 - GY0) / rd['rows']; ox, oy = ctx.pos[ri]
+        box = (int(ox * cw), int(oy * ch), int((ox + 1) * cw), int((oy + 1) * ch)); board.paste(full.crop(box), box[:2])
+    d.rounded_rectangle((GX0 - 16, GY0 - 16, GX1 + 16, GY1 + 16), radius=26, fill=tuple(rd.get('card', (250, 250, 252))), outline=pal['acc'], width=7)
+    im.paste(board, (GX0, GY0)); d = ImageDraw.Draw(im)
+    if s['kind'] == 'reveal':
+        cx, cy = GX0 + (ox + .5) * cw, GY0 + (oy + .5) * ch; R = max(cw, ch) * (0.72 + 2.2 * (1 - ease_out(lt / 0.35)))
+        if rd.get('sprite'):      # zoomed copy next to the ring, so the difference is readable on a phone
+            z = ease_back(clamp01((lt - 0.12) / 0.3)); zs = 250
+            zx = min(max(cx, GX0 + 150), GX1 - 150); up = oy >= rd['rows'] / 2; zy = cy + (-1 if up else 1) * (R + 150) if lt > .3 else cy + (-1 if up else 1) * (max(cw, ch) * .72 + 150)
+            if z > 0.02:
+                q = zs * z / 2 + 14; d.rounded_rectangle((zx - q, zy - q, zx + q, zy + q), radius=30, fill=(255, 255, 255), outline=(230, 30, 50), width=9)
+                scaled_paste(im, xmas.sprite(rd['sprite'], True, zs), zx, zy, z); d = ImageDraw.Draw(im)
+        d.ellipse((cx - R, cy - R, cx + R, cy + R), outline=(230, 30, 50), width=11)
+    progress(d, ctx, ri, len(spec['rounds']), y=150, w=520)
+    d.text((W / 2 + 10, 222), f"{rd['label']} · {rd['task']}", font=font('anton', 60), fill=pal['fg'], anchor='mm', stroke_width=5, stroke_fill=auto_stroke(pal['fg']))
+    def headline(text, size, sc):
+        sp = text_sprite(text, 'anton', size, pal['acc'], 12, auto_stroke(pal['acc'])); scaled_paste(im, sp, W / 2, 335, sc, maxw=820)
+    if s['kind'] == 'timer':
+        headline(level_headline(spec, ri, rd.get('find', 'FIND THE ODD ONE')), 100, level_pop(spec, lt)); d = ImageDraw.Draw(im)
+        T = s['end'] - s['start']; rem = T - lt; ox, oy = shake(t, 5 if rem < 1.2 else 0); cx, cy = W / 2 + ox, 1652 + oy
+        d.ellipse((cx - 80, cy - 80, cx + 80, cy + 80), fill=mix(pal['bg1'], (0, 0, 0), 0.35))
+        ring_timer(d, cx, cy, 68, rem / T, pal['acc'] if rem > 1.2 else (255, 60, 60), mix(pal['bg1'], (0, 0, 0), 0.1), 15, int(math.ceil(rem)), fill=(255, 255, 255))
+    else:
+        headline(rd.get('answer', 'HERE!'), 100, 1.0 + 0.18 * math.exp(-lt * 7)); d = ImageDraw.Draw(im)
+        d.text((W / 2, 1640), 'DID YOU FIND IT?', font=font('anton', 76), fill=pal['fg'], anchor='mm', stroke_width=6, stroke_fill=auto_stroke(pal['fg']))
+    return im
+
 def draw(ctx, t):
+    if ctx.spec.get('levels_mode'): return draw_levels(ctx, t)
     from engine import seg_at
     s, lt = seg_at(ctx, t); spec = ctx.spec; pal = ctx.pal
     im = bg(ctx, t, spec.get('bg_style', 'grid')); d = ImageDraw.Draw(im)

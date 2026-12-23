@@ -5,7 +5,7 @@ from engine import W, H, gradient, font, mix, clamp01, ease_out, ease_back, pill
 
 _bg = {}
 def bg(ctx, t, style='blobs', angle=20):
-    """Animated background. styles: blobs, grid, rays, plain, dots"""
+    """Animated background. styles: blobs, grid, rays, plain, dots, snow"""
     pal = ctx.pal; key = (id(ctx), style)
     if key not in _bg:
         base = gradient(pal['bg1'], pal['bg2'], angle=angle)
@@ -39,6 +39,11 @@ def bg(ctx, t, style='blobs', angle=20):
         for k in range(60):
             x = r.uniform(0, W / 4); y = (r.uniform(0, H / 4) - t * r.uniform(5, 20)) % (H / 4); s = r.uniform(1, 3)
             d.ellipse((x - s, y - s, x + s, y + s), fill=pal['fg'] + (70,))
+    elif style == 'snow':
+        r = random.Random(11)
+        for k in range(90):
+            sp = r.uniform(18, 48); x = r.uniform(0, W / 4) + 6 * math.sin(t * r.uniform(0.6, 1.6) + k); y = (r.uniform(0, H / 4) + t * sp) % (H / 4); s = sp / 14
+            d.ellipse((x - s, y - s, x + s, y + s), fill=(255, 255, 255, 150))
     ov = ov.resize((W, H), Image.BILINEAR)
     im.paste(ov, (0, 0), ov)
     return im
@@ -216,7 +221,7 @@ def series_overlay(ctx, im, t):
         if t0 <= t < t0 + STRIP_LEN:
             show(strip_sprite('Comment this to join the Snack Squad', "Your name in tomorrow's video!", hand=True, t=t), t - t0, STRIP_LEN, y, first=t0 == 0)
     # yesterday's bonus answer / new Snack Squad members: right after the first invite, on level 1
-    top = [x for x in (spec.get('prev_bonus') and ("Yesterday's bonus: " + spec['prev_bonus'], None),
+    top = [x for x in (spec.get('prev_bonus') and ("Last bonus answer: " + spec['prev_bonus'], None),
                        spec.get('squad_names') and ('Welcome to the Snack Squad:', ' · '.join(spec['squad_names']))) if x]
     for k, (l1, l2) in enumerate(top):
         t0 = STRIP_LEN + 0.05 + 2.55 * k

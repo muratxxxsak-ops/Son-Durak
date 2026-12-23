@@ -3,11 +3,14 @@ A ball is shown under one cup, the cups shuffle (faster every round; 'double' ro
 then the viewer gets a countdown to pick a cup. Reveal: empty cups lift one by one (pop), then the ball cup (ding + crunch).
 The answer is NOT hand-picked: it comes from simulating the seeded swap list (same list drives the animation).
 spec: hook_big, hook, hook_say, ball_name, rounds[{label, task, say, cups, swaps, swap_dur, double?, time?}],
-      outro_big, outro, outro_say, seed, cup_color?, ball_color?"""
+      outro_big, outro, outro_say, seed, cup_color?, ball_color?
+levels_mode (23 Dec 2026): no hook/outro screens; every level = short 'intro' (prize visible) -> shuffle -> timer -> reveal.
+skin: 'xmas' draws Santa hats and a gift instead of cups and a ball; cup_word / prize_word change the texts."""
 import math, random
 from PIL import Image, ImageDraw
 from engine import auto_stroke, W, H, font, mix, clamp01, ease_out, ease_in_out, ease_back, text_block, text_sprite, scaled_paste, caption
-from formats.common import bg, ring_timer, progress, shake
+from formats.common import bg, ring_timer, progress, shake, level_headline, level_pop
+from formats import xmas
 
 WORDS = ['one', 'two', 'three', 'four', 'five']
 BASE_Y = 1170          # y of the cups' rim (table line)
@@ -16,6 +19,7 @@ INK = (25, 25, 35)
 # ------------------------------------------------------------------ simulation (shared by build + setup)
 def slots_x(n):
     if n == 3: return [250, 540, 830], 1.2
+    if n == 5: return [140, 340, 540, 740, 940], 0.80
     return [180, 420, 660, 900], 0.95
 
 def plan_round(rd, seed, ri, prev_answer):
@@ -55,12 +59,25 @@ def plans(spec):
         p = plan_round(rd, spec.get('seed', 1), ri, prev); out.append(p); prev = p['answer']
     return out
 
+STAGGER = 0.42
 def reveal_offsets(n):
     """seconds into the reveal seg: empty cups lift one by one, then the ball cup."""
+    if STAGGER != 0.42: return [0.05 + STAGGER * k for k in range(n - 1)], 0.05 + STAGGER * (n - 1) + 0.1
     return [0.25 + 0.42 * k for k in range(n - 1)], 0.25 + 0.42 * (n - 1) + 0.15
 
 def build(spec):
-    P = plans(spec)
+    global STAGGER
+    P = plans(spec); STAGGER = 0.16 if spec.get('levels_mode') else 0.42
+    if spec.get('levels_mode'):
+        print('shell answers', [p['answer'] + 1 for p in P], 'starts', [p['start'] + 1 for p in P])
+        segs = []; nr = len(P); word = spec.get('cup_word', 'cup').capitalize()
+        for i, rd in enumerate(spec['rounds']):
+            segs.append(dict(kind='intro', ri=i, say=spec['hook_say'] if i == 0 else rd['say'], min=float(rd.get('show', 1.0)), pad=-9))
+            segs.append(dict(kind='shuffle', ri=i, min=rd['swaps'] * rd['swap_dur'] + 0.15, pad=0))
+            segs.append(dict(kind='timer', ri=i, min=float(rd.get('time', 2.0)), pad=0))
+            _, tc = reveal_offsets(rd['cups'])
+            segs.append(dict(kind='reveal', ri=i, say=f"{word} {WORDS[P[i]['answer']]}!", delay=tc, min=tc + (1.9 if i == nr - 1 else 0.95), pad=0.1))
+        return segs
     segs = [dict(kind='hook', say=spec['hook_say'], min=2.6, pad=0.25)]
     for i, rd in enumerate(spec['rounds']):
         n = rd['cups']; shuffle_t = rd['swaps'] * rd['swap_dur'] + 0.25
@@ -73,6 +90,12 @@ def build(spec):
     return segs
 
 # ------------------------------------------------------------------ drawing
+def draw_hat(im, x, yb, s, lift=0.0):
+    w, h = 236 * s, 285 * s; sp = xmas.hat(w, h); im.paste(sp, (int(x - w / 2), int(yb - lift - h + 8)), sp)
+
+def draw_gift(im, x, yb, s):
+    k = 158 * s; sp = xmas.sprite('gift', False, k); im.paste(sp, (int(x - k / 2), int(yb - k * 0.94)), sp)
+
 def draw_cup(d, x, yb, s, col, lift=0.0, label=None):
     bw, tw, h = 220 * s, 140 * s, 240 * s
     y = yb - lift
@@ -139,7 +162,7 @@ def lift_amount(ctx, ri, s, lt, c, ball_cup, slot_of):
     if s['kind'] == 'intro':
         if c != ball_cup: return 0
         T = s['end'] - s['start']
-        if ri == 0: return 190 * (1 - ease_in_out(clamp01((lt - (T - 0.45)) / 0.4)))
+        if ri == 0 or ctx.spec.get('levels_mode'): return 190 * (1 - ease_in_out(clamp01((lt - (T - 0.45)) / 0.4)))
         up = ease_out(clamp01(lt / 0.3)); down = ease_in_out(clamp01((lt - (T - 0.45)) / 0.4))
         return 190 * up * (1 - down)
     if s['kind'] == 'reveal':
@@ -180,10 +203,14 @@ def scene(ctx, im, ri, s, lt, labels=False, highlight=None):
     bx, by_off, bs, _ = st[ball_cup]
     shade = mix(ctx.pal['bg1'], (0, 0, 0), 0.12)
     for c in range(n): shadow(d, st[c][0], BASE_Y + st[c][1] * 0.3, sc * st[c][2], base=shade)
-    draw_ball(d, bx, BASE_Y + by_off * 0.3, sc * bs, ctx.ball_col)
+    skin = ctx.spec.get('skin') == 'xmas'
+    if not skin: draw_ball(d, bx, BASE_Y + by_off * 0.3, sc * bs, ctx.ball_col)
+    elif s['kind'] != 'shuffle': draw_gift(im, bx, BASE_Y + by_off * 0.3, sc * bs)
     for c in sorted(range(n), key=lambda q: st[q][3]):
         x, yo, sm, _ = st[c]
-        draw_cup(d, x, BASE_Y + yo * 0.3, sc * sm, ctx.cup_col, lift=lift_amount(ctx, ri, s, lt, c, ball_cup, slot_of))
+        lf = lift_amount(ctx, ri, s, lt, c, ball_cup, slot_of)
+        if skin: draw_hat(im, x, BASE_Y + yo * 0.3, sc * sm, lf)
+        else: draw_cup(d, x, BASE_Y + yo * 0.3, sc * sm, ctx.cup_col, lift=lf)
     if labels:
         xs, _ = slots_x(n)
         for k, x in enumerate(xs):
@@ -198,7 +225,25 @@ def headline(ctx, im, text, y, a=1.0, size=120, col=None):
     col = col or ctx.pal['acc']
     sp = text_sprite(text, 'anton', size, col, 12, auto_stroke(col)); scaled_paste(im, sp, W / 2, y, a, maxw=980)
 
+def draw_levels(ctx, t):
+    from engine import seg_at
+    s, lt = seg_at(ctx, t); spec = ctx.spec; pal = ctx.pal; ri = s['ri']; rd = spec['rounds'][ri]
+    im = bg(ctx, t, spec.get('bg_style', 'dots')); d = ImageDraw.Draw(im); word = spec.get('cup_word', 'cup').upper()
+    progress(d, ctx, ri, len(spec['rounds']), y=150, w=520)
+    d.text((W / 2 + 10, 222), f"{rd['label']} · {rd['task']}", font=font('anton', 60), fill=pal['fg'], anchor='mm', stroke_width=5, stroke_fill=auto_stroke(pal['fg']))
+    k = s['kind']; n = rd['cups']; _, tc = reveal_offsets(n); ans = ctx.P[ri]['answer']; shown = k == 'reveal' and lt >= tc
+    scene(ctx, im, ri, s, lt, labels=k in ('timer', 'reveal'), highlight=ans if shown else None)
+    if k == 'intro': headline(ctx, im, level_headline(spec, ri, f"WATCH THE {spec.get('prize_word', 'ball').upper()}"), 430, level_pop(spec, lt), 120)
+    elif k == 'shuffle': headline(ctx, im, "DON'T BLINK", 430 + shake(t, 3)[1], 1.0, 120, col=pal['fg'])
+    elif shown: headline(ctx, im, f'{word} {ans + 1}!', 430, 1.0 + 0.18 * math.exp(-(lt - tc) * 7), 150)
+    else: headline(ctx, im, f'WHICH {word}?', 430, 1.0, 130)
+    if k == 'timer':
+        d = ImageDraw.Draw(im); T = s['end'] - s['start']; rem = T - lt; ox, oy = shake(t, 5 if rem < 1.0 else 0)
+        ring_timer(d, W / 2 + ox, 1570 + oy, 88, rem / T, pal['acc'] if rem > 1.0 else (255, 60, 60), mix(pal['bg1'], (0, 0, 0), 0.25), 17, int(math.ceil(rem)), fill=pal['fg'])
+    return im
+
 def draw(ctx, t):
+    if ctx.spec.get('levels_mode'): return draw_levels(ctx, t)
     from engine import seg_at
     s, lt = seg_at(ctx, t); spec = ctx.spec; pal = ctx.pal
     im = bg(ctx, t, spec.get('bg_style', 'dots'))

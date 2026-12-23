@@ -1,0 +1,81 @@
+{
+  "id": "s037",
+  "format": "shellgame",
+  "voice": "af_alloy",
+  "palette": "frost",
+  "music": "wish",
+  "seed": 3701,
+  "bg_style": "snow",
+  "brain_day": 5,
+  "skin": "xmas",
+  "cup_word": "hat",
+  "prize_word": "gift",
+  "lang": "en",
+  "rate": "+10%",
+  "category_id": "24",
+  "levels_mode": true,
+  "squad_invite": true,
+  "sub_text": "New brain test every day",
+  "sub_y": 1785,
+  "strip_y": 1785,
+  "title": "Follow the Gift: Which Santa Hat Has It? 🎁 Brain Test Day 5",
+  "hook_big": "FOLLOW THE GIFT",
+  "hook_say": "Follow the gift!",
+  "rounds": [
+    {
+      "label": "LEVEL 1",
+      "task": "EASY",
+      "say": "",
+      "cups": 3,
+      "swaps": 5,
+      "swap_dur": 0.42,
+      "time": 1.8,
+      "show": 1.2
+    },
+    {
+      "label": "LEVEL 2",
+      "task": "FAST",
+      "say": "Level two.",
+      "cups": 3,
+      "swaps": 7,
+      "swap_dur": 0.33,
+      "time": 1.8,
+      "show": 1.0
+    },
+    {
+      "label": "LEVEL 3",
+      "task": "4 HATS",
+      "say": "Level three.",
+      "cups": 4,
+      "swaps": 8,
+      "swap_dur": 0.3,
+      "time": 2.0,
+      "double": true,
+      "show": 1.0
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "5 HATS",
+      "say": "Level four. Good luck!",
+      "cups": 5,
+      "swaps": 10,
+      "swap_dur": 0.27,
+      "time": 2.4,
+      "double": true,
+      "show": 1.2
+    }
+  ],
+  "bonus_text": "BONUS: Which hat had it at the START of Level 4?",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nOne gift, a pile of Santa hats, and they get faster every level. Keep your eyes on it! Comment your score /4!\nSubscribe so you never miss a brain test 🔔\n\nBONUS: which hat hid the gift at the start of Level 4? The answer comes in the next Brain Test.\n\n#christmas #shellgame #braintest #eyetest",
+  "tags": [
+    "christmas game",
+    "follow the gift",
+    "shell game",
+    "which hat",
+    "santa hat",
+    "brain test",
+    "eye test",
+    "shorts"
+  ],
+  "prev_bonus": "1228"
+}

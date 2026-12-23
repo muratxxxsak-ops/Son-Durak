@@ -5,9 +5,9 @@
   "timezone": "Europe/Istanbul",
   "slots_local": [
     "19:00",
-    "23:00 (yedek)"
+    "23:00"
   ],
-  "next_id": 36,
+  "next_id": 38,
   "formats": [
     "quiz",
     "escape",
@@ -36,105 +36,105 @@
     "ghost"
   ],
   "format_scores": {
-    "_note": "2026-12-22 sabah. Sadece 72 saatten eski videolar (GROWTH §E). Kaynak: yt_api.py stats (Windsor kotası doluydu). subs_per_1000 = ana metrik.",
+    "_note": "2026-12-23 sabah. Sadece 72 saatten eski videolar (GROWTH §E). Kaynak: yt_api.py. subs_per_1000 = ana metrik.",
+    "shellgame": {
+      "videos": 1,
+      "avg_views": 1303,
+      "likes": 8,
+      "comments": 4,
+      "engaged_ratio": 0.47,
+      "avg_view_pct": 81.2,
+      "subs_gained": 3,
+      "subs_per_1000": 2.3,
+      "note": "s031 1303"
+    },
     "plinko": {
       "videos": 2,
-      "avg_views": 525,
+      "avg_views": 526,
       "likes": 7,
       "comments": 2,
-      "engaged_ratio": 0.24,
+      "engaged_ratio": 0.25,
       "avg_view_pct": 66.4,
       "subs_gained": 2,
       "subs_per_1000": 1.9,
-      "note": "s017 482 · s021 568"
+      "note": "s017 483 · s021 570"
     },
     "territory": {
       "videos": 1,
-      "avg_views": 1354,
+      "avg_views": 1357,
       "likes": 6,
       "comments": 4,
       "engaged_ratio": 0.54,
-      "avg_view_pct": 63.2,
+      "avg_view_pct": 63.0,
       "subs_gained": 2,
-      "subs_per_1000": 1.48,
-      "note": "s024 1354"
+      "subs_per_1000": 1.47,
+      "note": "s024 1357"
     },
     "oddone": {
       "videos": 2,
-      "avg_views": 2186,
+      "avg_views": 2188,
       "likes": 36,
       "comments": 14,
       "engaged_ratio": 0.41,
-      "avg_view_pct": 70.0,
+      "avg_view_pct": 70.1,
       "subs_gained": 5,
-      "subs_per_1000": 1.15,
-      "note": "s006 3073 · s025 1300"
+      "subs_per_1000": 1.14,
+      "note": "s006 3074 · s025 1301"
     },
     "spotdiff": {
       "videos": 1,
-      "avg_views": 1169,
+      "avg_views": 1170,
       "likes": 5,
       "comments": 2,
       "engaged_ratio": 0.28,
-      "avg_view_pct": 70.7,
+      "avg_view_pct": 70.5,
       "subs_gained": 1,
       "subs_per_1000": 0.85,
-      "note": "s029 1169"
+      "note": "s029 1170"
     },
     "illusion": {
       "videos": 2,
-      "avg_views": 1381,
+      "avg_views": 1384,
       "likes": 22,
       "comments": 11,
       "engaged_ratio": 0.47,
       "avg_view_pct": 70.6,
       "subs_gained": 2,
       "subs_per_1000": 0.72,
-      "note": "s008 1437 · s022 1325"
+      "note": "s008 1440 · s022 1327"
+    },
+    "chat": {
+      "videos": 1,
+      "avg_views": 11,
+      "likes": 1,
+      "comments": 0,
+      "engaged_ratio": 0.1,
+      "avg_view_pct": 659.3,
+      "subs_gained": 0,
+      "subs_per_1000": 0.0,
+      "note": "s009 11"
+    },
+    "explain": {
+      "videos": 1,
+      "avg_views": 18,
+      "likes": 2,
+      "comments": 2,
+      "engaged_ratio": 0.47,
+      "avg_view_pct": 66.8,
+      "subs_gained": 0,
+      "subs_per_1000": 0.0,
+      "note": "s012 18"
     },
     "escape": {
       "videos": 2,
-      "avg_views": 1290,
+      "avg_views": 1292,
       "likes": 17,
       "comments": 2,
       "engaged_ratio": 0.36,
       "avg_view_pct": 64.9,
       "subs_gained": 0,
       "subs_per_1000": 0.0,
-      "note": "s002 1315 · s019 1266"
-    },
-    "marblerace": {
-      "videos": 1,
-      "avg_views": 1273,
-      "likes": 4,
-      "comments": 2,
-      "engaged_ratio": 0.33,
-      "avg_view_pct": 87.7,
-      "subs_gained": 0,
-      "subs_per_1000": 0.0,
-      "note": "s018 1273"
-    },
-    "lastball": {
-      "videos": 2,
-      "avg_views": 1223,
-      "likes": 12,
-      "comments": 2,
-      "engaged_ratio": 0.4,
-      "avg_view_pct": 65.6,
-      "subs_gained": 0,
-      "subs_per_1000": 0.0,
-      "note": "s016 1227 · s020 1219"
-    },
-    "sumo": {
-      "videos": 1,
-      "avg_views": 1198,
-      "likes": 6,
-      "comments": 3,
-      "engaged_ratio": 0.37,
-      "avg_view_pct": 62.4,
-      "subs_gained": 0,
-      "subs_per_1000": 0.0,
-      "note": "s023 1198"
+      "note": "s002 1316 · s019 1267"
     },
     "quiz": {
       "videos": 1,
@@ -147,41 +147,52 @@
       "subs_per_1000": 0.0,
       "note": "s007 87"
     },
-    "explain": {
-      "videos": 1,
-      "avg_views": 17,
-      "likes": 2,
-      "comments": 2,
-      "engaged_ratio": 0.47,
-      "avg_view_pct": 66.8,
-      "subs_gained": 0,
-      "subs_per_1000": 0.0,
-      "note": "s012 17"
-    },
     "count": {
       "videos": 1,
-      "avg_views": 12,
+      "avg_views": 13,
       "likes": 2,
       "comments": 0,
       "engaged_ratio": 0.5,
       "avg_view_pct": 41.8,
       "subs_gained": 0,
       "subs_per_1000": 0.0,
-      "note": "s015 12"
+      "note": "s015 13"
     },
-    "chat": {
-      "videos": 1,
-      "avg_views": 11,
-      "likes": 1,
-      "comments": 0,
-      "engaged_ratio": 0.1,
-      "avg_view_pct": 659.3,
+    "lastball": {
+      "videos": 2,
+      "avg_views": 1224,
+      "likes": 12,
+      "comments": 2,
+      "engaged_ratio": 0.4,
+      "avg_view_pct": 65.6,
       "subs_gained": 0,
       "subs_per_1000": 0.0,
-      "note": "s009 11"
+      "note": "s016 1228 · s020 1220"
+    },
+    "marblerace": {
+      "videos": 1,
+      "avg_views": 1274,
+      "likes": 4,
+      "comments": 2,
+      "engaged_ratio": 0.33,
+      "avg_view_pct": 87.7,
+      "subs_gained": 0,
+      "subs_per_1000": 0.0,
+      "note": "s018 1274"
+    },
+    "sumo": {
+      "videos": 1,
+      "avg_views": 1199,
+      "likes": 6,
+      "comments": 3,
+      "engaged_ratio": 0.37,
+      "avg_view_pct": 62.4,
+      "subs_gained": 0,
+      "subs_per_1000": 0.0,
+      "note": "s023 1199"
     }
   },
-  "last_new_format_date": "2026-12-22",
+  "last_new_format_date": "2026-12-23",
   "used": {
     "quiz_questions": [
       "Vücudun en büyük organı (deri)",
@@ -223,7 +234,8 @@
       "shade purple 165,70,200/180,86,212",
       "E/F",
       "6/b",
-      "d/cl"
+      "d/cl",
+      "s036: xmas sprites candy cane mirrored, gift missing ribbon, gingerbread missing button, snowman nose flipped, winking santa (seed 3601)"
     ],
     "riddles": [
       "keys but no locks: piano",
@@ -279,7 +291,8 @@
       "s030: rising lava tower, 5 balls (Cyan/White/Lime/Pink/Blue), 6 ledge rows x2 gaps, seed 3011, Blue wins, hook \"THE LAVA IS RISING!\""
     ],
     "shellgame": [
-      "s031: follow-the-ball cup shuffle, mint/dots/happy, seed 3107, R1 3 cups 5 swaps (start 1 → cup 2), R2 3 cups 7 fast swaps (start 3 → cup 1), R3 4 cups 8 swaps with double-pair swaps (start 3 → cup 4), hook \"FOLLOW THE BALL\""
+      "s031: follow-the-ball cup shuffle, mint/dots/happy, seed 3107, R1 3 cups 5 swaps (start 1 → cup 2), R2 3 cups 7 fast swaps (start 3 → cup 1), R3 4 cups 8 swaps with double-pair swaps (start 3 → cup 4), hook \"FOLLOW THE BALL\"",
+      "s037: gift under santa hats, frost/snow/wish, seed 3701, 4 levels 3/3/4/5 hats, answers 1,2,1,4; bonus hat 2"
     ],
     "races": [
       "maze 15x15 loops .06 speed 7 seed 1591, corners->center, Yellow wins 18.3s (Red 2 steps away), paper/canon"
@@ -349,7 +362,7 @@
         "views": 11,
         "likes": 1,
         "comments": 0,
-        "measured_at": "2026-12-22T06:35+03:00",
+        "measured_at": "2026-12-23T06:23+03:00",
         "engaged_views": 1,
         "analytics_views": 10,
         "avg_view_pct": 659.31,
@@ -369,10 +382,10 @@
       "published_at": "2026-12-06T16:00+03:00",
       "md5": "ec9ee385c8a5723e10d3f550d1146eb2",
       "stats": {
-        "views": 17,
+        "views": 18,
         "likes": 2,
         "comments": 2,
-        "measured_at": "2026-12-22T06:35+03:00",
+        "measured_at": "2026-12-23T06:23+03:00",
         "engaged_views": 8,
         "analytics_views": 17,
         "avg_view_pct": 66.81,
@@ -392,10 +405,10 @@
       "md5": "a868f5de0d24bf5d9430093e5710bff2",
       "published_at": "2026-12-07T13:00+03:00",
       "stats": {
-        "views": 1315,
+        "views": 1316,
         "likes": 11,
         "comments": 0,
-        "measured_at": "2026-12-22T06:35+03:00",
+        "measured_at": "2026-12-23T06:23+03:00",
         "engaged_views": 516,
         "analytics_views": 1314,
         "avg_view_pct": 67.41,
@@ -418,7 +431,7 @@
         "views": 87,
         "likes": 3,
         "comments": 0,
-        "measured_at": "2026-12-22T06:35+03:00",
+        "measured_at": "2026-12-23T06:23+03:00",
         "engaged_views": 26,
         "analytics_views": 86,
         "avg_view_pct": 64.2,
@@ -438,10 +451,10 @@
       "md5": "fe989f30c6c694682925925de19df50f",
       "published_at": "2026-12-08T19:00+03:00",
       "stats": {
-        "views": 12,
+        "views": 13,
         "likes": 2,
         "comments": 0,
-        "measured_at": "2026-12-22T06:35+03:00",
+        "measured_at": "2026-12-23T06:23+03:00",
         "engaged_views": 6,
         "analytics_views": 12,
         "avg_view_pct": 41.76,
@@ -461,10 +474,10 @@
       "md5": "7c43173ab5d3c213583ac18f7d9c4735",
       "published_at": "2026-12-09T19:00+03:00",
       "stats": {
-        "views": 1227,
+        "views": 1228,
         "likes": 7,
         "comments": 0,
-        "measured_at": "2026-12-22T06:35+03:00",
+        "measured_at": "2026-12-23T06:23+03:00",
         "engaged_views": 492,
         "analytics_views": 1227,
         "avg_view_pct": 63.51,
@@ -484,12 +497,12 @@
       "md5": "caee27d0806010f8f0464071aba7d3d4",
       "published_at": "2026-12-10T18:59+03:00",
       "stats": {
-        "views": 1437,
+        "views": 1440,
         "likes": 15,
         "comments": 9,
-        "measured_at": "2026-12-22T06:35+03:00",
+        "measured_at": "2026-12-23T06:23+03:00",
         "engaged_views": 750,
-        "analytics_views": 1436,
+        "analytics_views": 1437,
         "avg_view_pct": 76.04,
         "subs_gained": 1
       }
@@ -565,10 +578,10 @@
       "uploaded_by": "user_manual",
       "note_fix": "10 Ara: etiketler eklendi, kategori 24 yapıldı",
       "stats": {
-        "views": 482,
+        "views": 483,
         "likes": 4,
         "comments": 0,
-        "measured_at": "2026-12-22T06:35+03:00",
+        "measured_at": "2026-12-23T06:23+03:00",
         "engaged_views": 111,
         "analytics_views": 482,
         "avg_view_pct": 62.98,
@@ -589,10 +602,10 @@
       "md5": "18c81e0e3f78ae7a6d2adeb3a529c1be",
       "published_at": "2026-12-11T19:01+03:00",
       "stats": {
-        "views": 1273,
+        "views": 1274,
         "likes": 4,
         "comments": 2,
-        "measured_at": "2026-12-22T06:35+03:00",
+        "measured_at": "2026-12-23T06:23+03:00",
         "engaged_views": 421,
         "analytics_views": 1272,
         "avg_view_pct": 87.67,
@@ -614,13 +627,13 @@
       "published_at": "2026-12-12T07:42+03:00",
       "via": "manual",
       "stats": {
-        "views": 3073,
+        "views": 3074,
         "likes": 30,
         "comments": 12,
-        "measured_at": "2026-12-22T06:35+03:00",
-        "engaged_views": 1391,
-        "analytics_views": 3068,
-        "avg_view_pct": 73.05,
+        "measured_at": "2026-12-23T06:23+03:00",
+        "engaged_views": 1392,
+        "analytics_views": 3070,
+        "avg_view_pct": 73.14,
         "subs_gained": 5
       }
     },
@@ -639,10 +652,10 @@
       "published_at": "2026-12-12T19:03+03:00",
       "via": "windsor",
       "stats": {
-        "views": 1266,
+        "views": 1267,
         "likes": 6,
         "comments": 2,
-        "measured_at": "2026-12-22T06:35+03:00",
+        "measured_at": "2026-12-23T06:23+03:00",
         "engaged_views": 423,
         "analytics_views": 1265,
         "avg_view_pct": 62.25,
@@ -665,10 +678,10 @@
       "published_at": "2026-12-14T14:10+03:00",
       "upload": "manual (kullanıcı, 14 Aralık)",
       "stats": {
-        "views": 1325,
+        "views": 1327,
         "likes": 7,
         "comments": 2,
-        "measured_at": "2026-12-22T06:35+03:00",
+        "measured_at": "2026-12-23T06:23+03:00",
         "engaged_views": 537,
         "analytics_views": 1324,
         "avg_view_pct": 64.62,
@@ -692,10 +705,10 @@
       "windsor_reported_id": "5TMYb1n1NN0",
       "note": "Kanalda bu başlık -eaWdLu04_A (16:18Z) olarak görünüyor; Windsor yanıtındaki 5TMYb1n1NN0 kanal listesinde yok (14 Ara 23:00 kontrolü)",
       "stats": {
-        "views": 1219,
+        "views": 1220,
         "likes": 5,
         "comments": 2,
-        "measured_at": "2026-12-22T06:35+03:00",
+        "measured_at": "2026-12-23T06:23+03:00",
         "engaged_views": 482,
         "analytics_views": 1218,
         "avg_view_pct": 67.73,
@@ -717,10 +730,10 @@
       "published_at": "2026-12-14T19:03:16+03:00",
       "via": "manual",
       "stats": {
-        "views": 1300,
+        "views": 1301,
         "likes": 6,
         "comments": 2,
-        "measured_at": "2026-12-22T06:35+03:00",
+        "measured_at": "2026-12-23T06:23+03:00",
         "engaged_views": 410,
         "analytics_views": 1298,
         "avg_view_pct": 62.92,
@@ -742,11 +755,11 @@
       "published_at": "2026-12-15T19:02+03:00",
       "via": "windsor",
       "stats": {
-        "views": 568,
+        "views": 570,
         "likes": 3,
         "comments": 2,
-        "measured_at": "2026-12-22T06:35+03:00",
-        "engaged_views": 146,
+        "measured_at": "2026-12-23T06:23+03:00",
+        "engaged_views": 147,
         "analytics_views": 568,
         "avg_view_pct": 69.34,
         "subs_gained": 2
@@ -771,10 +784,10 @@
       "published_at": "2026-12-21T19:03+03:00",
       "published_by": "windsor",
       "stats": {
-        "views": 1219,
+        "views": 1299,
         "likes": 10,
         "comments": 4,
-        "measured_at": "2026-12-22T06:35+03:00"
+        "measured_at": "2026-12-23T06:23+03:00"
       }
     },
     {
@@ -792,12 +805,12 @@
       "published_at": "2026-12-16T19:01+03:00",
       "via": "windsor",
       "stats": {
-        "views": 1198,
+        "views": 1199,
         "likes": 6,
         "comments": 3,
-        "measured_at": "2026-12-22T06:35+03:00",
+        "measured_at": "2026-12-23T06:23+03:00",
         "engaged_views": 447,
-        "analytics_views": 1198,
+        "analytics_views": 1197,
         "avg_view_pct": 62.39,
         "subs_gained": 0
       }
@@ -816,13 +829,13 @@
       "published_at": "2026-12-17T19:02+03:00",
       "upload": "windsor",
       "stats": {
-        "views": 1169,
+        "views": 1170,
         "likes": 5,
         "comments": 2,
-        "measured_at": "2026-12-22T06:35+03:00",
-        "engaged_views": 325,
-        "analytics_views": 1170,
-        "avg_view_pct": 70.65,
+        "measured_at": "2026-12-23T06:23+03:00",
+        "engaged_views": 326,
+        "analytics_views": 1168,
+        "avg_view_pct": 70.55,
         "subs_gained": 1
       }
     },
@@ -841,13 +854,13 @@
       "published_at": "2026-12-18T19:02+03:00",
       "upload": "windsor",
       "stats": {
-        "views": 1354,
+        "views": 1357,
         "likes": 6,
         "comments": 4,
-        "measured_at": "2026-12-22T06:35+03:00",
-        "engaged_views": 733,
+        "measured_at": "2026-12-23T06:23+03:00",
+        "engaged_views": 734,
         "analytics_views": 1349,
-        "avg_view_pct": 63.19,
+        "avg_view_pct": 63.04,
         "subs_gained": 2
       }
     },
@@ -872,14 +885,14 @@
       "md5": "8fb2824afaea2769cf716043bcee42fa",
       "published_at": "2026-12-19T23:02+03:00",
       "stats": {
-        "views": 1296,
+        "views": 1303,
         "likes": 8,
         "comments": 4,
-        "measured_at": "2026-12-22T06:35+03:00",
-        "analytics_views": 1084,
-        "engaged_views": 497,
-        "avg_view_pct": 82.88,
-        "subs_gained": 2
+        "measured_at": "2026-12-23T06:23+03:00",
+        "analytics_views": 1296,
+        "engaged_views": 611,
+        "avg_view_pct": 81.24,
+        "subs_gained": 3
       }
     },
     {
@@ -924,7 +937,13 @@
       "brain_day": 1,
       "rerendered_at": "2026-12-22",
       "published_at": "2026-12-22T18:59+03:00",
-      "upload_via": "api"
+      "upload_via": "api",
+      "stats": {
+        "views": 1101,
+        "likes": 8,
+        "comments": 0,
+        "measured_at": "2026-12-23T06:23+03:00"
+      }
     },
     {
       "id": "s034",
@@ -950,7 +969,62 @@
       "brain_day": 2,
       "rerendered_at": "2026-12-22",
       "published_at": "2026-12-22T22:59+03:00",
-      "upload_via": "api"
+      "upload_via": "api",
+      "stats": {
+        "views": 955,
+        "likes": 3,
+        "comments": 0,
+        "measured_at": "2026-12-23T06:23+03:00"
+      }
+    },
+    {
+      "id": "s036",
+      "video_id": null,
+      "status": "pending",
+      "format": "oddone",
+      "lang": "en",
+      "title": "Find the Odd Santa in 5 Seconds 🎅 Level 5 Is Evil · Brain Test Day 3",
+      "palette": "xmas",
+      "music": "jingle",
+      "voice": "am_santa",
+      "seed_used": 3601,
+      "brain_day": 3,
+      "produced_at": "2026-12-23",
+      "answers": [
+        "mirrored cane r2c1",
+        "gift r6c7",
+        "gingerbread r2c5",
+        "snowman r8c2",
+        "santa r3c9"
+      ],
+      "bonus_answer": "90 Santas",
+      "duration_s": 25.6,
+      "md5": "eda38eb34762abd1f5620a5d5981d5cf"
+    },
+    {
+      "id": "s035",
+      "video_id": null,
+      "status": "pending",
+      "format": "ghost",
+      "lang": "en",
+      "title": "Pause and the Number Disappears 🤯 Can You See It? · Brain Test Day 4",
+      "palette": "neon",
+      "music": "chill",
+      "voice": "bf_isabella",
+      "answers": [
+        4,
+        46,
+        37,
+        593,
+        548
+      ],
+      "bonus_answer": "1228",
+      "produced_at": "2026-12-22",
+      "brain_day": 4,
+      "seed_used": 3501,
+      "duration_s": 23.8,
+      "md5": "0c13d173119dfeb2895ad95a45f369a9",
+      "rerendered_at": "2026-12-23"
     },
     {
       "id": "s026",
@@ -971,28 +1045,27 @@
       "rerendered_at": "2026-12-22"
     },
     {
-      "id": "s035",
+      "id": "s037",
       "video_id": null,
       "status": "pending",
-      "format": "ghost",
+      "format": "shellgame",
       "lang": "en",
-      "title": "Pause and the Number Disappears 🤯 Can You See It? · Brain Test Day 3",
-      "palette": "neon",
-      "music": "chill",
-      "voice": "bf_isabella",
+      "title": "Follow the Gift: Which Santa Hat Has It? 🎁 Brain Test Day 5",
+      "palette": "frost",
+      "music": "wish",
+      "voice": "af_alloy",
+      "seed_used": 3701,
+      "brain_day": 5,
+      "produced_at": "2026-12-23",
       "answers": [
-        4,
-        46,
-        37,
-        593,
-        548
+        1,
+        2,
+        1,
+        4
       ],
-      "bonus_answer": "1228",
-      "produced_at": "2026-12-22",
-      "brain_day": 3,
-      "seed_used": 3501,
-      "duration_s": 23.8,
-      "md5": "d2e4b4afbf5284cfe9c269bad26fc4dc"
+      "bonus_answer": "hat 2",
+      "duration_s": 29.7,
+      "md5": "41c0a1b88751747050de3f37f65977d0"
     },
     {
       "id": "s014",
@@ -1000,16 +1073,16 @@
       "status": "pending",
       "format": "stroop",
       "lang": "en",
-      "title": "Say the COLOR, Not the Word 🎨 Level 4 Is Brutal · Brain Test Day 4",
+      "title": "Say the COLOR, Not the Word 🎨 Level 4 Is Brutal · Brain Test Day 6",
       "palette": "electric",
       "music": "pulse",
       "voice": "af_nicole",
-      "md5": "01eef3397d1712c37defb8df56370338",
+      "md5": "be6da83abf584d2062fce89968880e7f",
       "bonus_answer": "green",
-      "brain_day": 4,
+      "brain_day": 6,
       "seed_used": 1407,
       "duration_s": 24.4,
-      "rerendered_at": "2026-12-22"
+      "rerendered_at": "2026-12-23"
     },
     {
       "id": "s027",
@@ -1479,6 +1552,14 @@
       "long_hours": "~0",
       "long_goal": 4000,
       "shorts_views_total": 20848,
+      "shorts_goal_90d": 10000000
+    },
+    "progress_2026_12_23": {
+      "subs": 14,
+      "subs_goal": 1000,
+      "long_hours": "~0",
+      "long_goal": 4000,
+      "shorts_views_total": 23013,
       "shorts_goal_90d": 10000000
     }
   },

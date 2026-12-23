@@ -41,6 +41,8 @@ PALETTES = {
     'candy':   dict(bg1=(255, 200, 221), bg2=(189, 224, 254), fg=(40, 20, 60), acc=(255, 0, 110), acc2=(58, 134, 255), mut=(120, 90, 140)),
     'forest':  dict(bg1=(16, 44, 30), bg2=(44, 90, 60), fg=(245, 240, 220), acc=(255, 190, 70), acc2=(160, 230, 120), mut=(170, 190, 160)),
     'electric':dict(bg1=(20, 20, 255), bg2=(120, 0, 255), fg=(255, 255, 255), acc=(255, 255, 0), acc2=(0, 255, 150), mut=(190, 190, 255)),
+    'xmas':    dict(bg1=(96, 6, 22), bg2=(176, 22, 40), fg=(255, 255, 255), acc=(255, 214, 70), acc2=(80, 220, 130), mut=(236, 170, 170)),
+    'frost':   dict(bg1=(8, 24, 74), bg2=(38, 98, 170), fg=(255, 255, 255), acc=(255, 214, 70), acc2=(120, 230, 255), mut=(160, 190, 230)),
     'lava':    dict(bg1=(30, 0, 0), bg2=(120, 10, 0), fg=(255, 240, 220), acc=(255, 140, 0), acc2=(255, 220, 80), mut=(200, 130, 110)),
 }
 
@@ -301,8 +303,38 @@ def SFX(name):
         n = int(name.split(':')[1]); return tone(note_freq(n), 0.5, 'pluck', 0.22, 0.3)
     return np.zeros(10, np.float32)
 
+# public-domain Christmas tunes as (midi note, beats, chord root) lists, played by the synth itself
+CAROLS = {
+    # Jingle Bells chorus (James Pierpont, 1857)
+    'jingle': (184, [(76, 1, 60), (76, 1, 60), (76, 2, 60), (76, 1, 60), (76, 1, 60), (76, 2, 60), (76, 1, 60), (79, 1, 60), (72, 1.5, 60), (74, .5, 60), (76, 4, 60),
+                     (77, 1, 65), (77, 1, 65), (77, 1.5, 65), (77, .5, 65), (77, 1, 60), (76, 1, 60), (76, 1, 60), (76, .5, 60), (76, .5, 60), (79, 1, 67), (79, 1, 67), (77, 1, 67), (74, 1, 67), (72, 4, 60)]),
+    # We Wish You a Merry Christmas (traditional English)
+    'wish': (168, [(67, 1, 60), (72, 1, 60), (72, .5, 60), (74, .5, 60), (72, .5, 60), (71, .5, 60), (69, 1, 65), (69, 1, 65), (69, 1, 65), (74, 1, 62), (74, .5, 62), (76, .5, 62), (74, .5, 62), (72, .5, 62),
+                   (71, 1, 67), (67, 1, 67), (67, 1, 67), (76, 1, 64), (76, .5, 64), (77, .5, 64), (76, .5, 64), (74, .5, 64), (72, 1, 65), (69, 1, 65), (67, .5, 65), (67, .5, 65), (69, 1, 65), (74, 1, 67), (71, 1, 67), (72, 2, 60)]),
+}
+
+def carol_bed(name, dur):
+    bpm, notes = CAROLS[name]; beat = 60 / bpm; n = int(dur * SR); out = np.zeros(n + SR * 2, np.float32); t = 0.0; i = 0
+    def put(y, tt):
+        s = int(tt * SR)
+        if s < n: out[s:s + len(y)] += y[:len(out) - s]
+    while t < dur:
+        m, b, root = notes[i % len(notes)]
+        put(tone(note_freq(m), 0.7, 'bell', 0.28, 0.09), t); put(tone(note_freq(m - 12), 0.4, 'pluck', 0.16, 0.05), t)
+        t += b * beat; i += 1
+    # bass on the chord roots + sleigh bells on every beat
+    t = 0.0; i = 0; k = 0
+    while t < dur:
+        m, b, root = notes[i % len(notes)]
+        put(tone(note_freq(root - 12), 0.35, 'tri', 0.18, 0.07), t); t += b * beat; i += 1
+    for k in range(int(dur / beat)):
+        y = noise(0.09, 0.05 if k % 2 else 0.03, seed=k % 5); y = np.diff(y, prepend=0).astype(np.float32) * np.exp(-np.arange(len(y)) / (0.022 * SR)).astype(np.float32); put(y, k * beat)
+    out = out[:n]; fade = int(min(1.0, dur / 4) * SR); out[-fade:] *= np.linspace(1, 0, fade)
+    return out
+
 def music_bed(mood, dur, seed=0, bpm=None):
     """Procedural royalty-free background loop."""
+    if mood in CAROLS: return carol_bed(mood, dur)
     r = random.Random(seed); n = int(dur * SR); out = np.zeros(n, np.float32)
     if mood == 'none': return out
     roots = {'pulse': 57, 'chill': 60, 'dark': 45, 'tension': 50, 'happy': 62, 'mystery': 52}
@@ -435,7 +467,8 @@ def render(spec_path, stills=None, out=None):
     # duck under voice
     envv = np.abs(mixv); k = int(0.25 * SR)
     if k > 1:
-        envv = np.convolve(envv, np.ones(k) / k, mode='same')
+        from scipy.ndimage import uniform_filter1d   # same box average as np.convolve(..., 'same'), minutes faster
+        envv = uniform_filter1d(envv.astype(np.float64), k, mode='constant')
     duck = 1 - 0.55 * np.clip(envv / 0.05, 0, 1)
     master = mixv + sfxm + bed * duck
     master = np.tanh(master * 1.6) / 1.6

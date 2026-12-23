@@ -1,0 +1,86 @@
+{
+  "id": "s036",
+  "format": "oddone",
+  "voice": "am_santa",
+  "palette": "xmas",
+  "music": "jingle",
+  "seed": 3601,
+  "bg_style": "snow",
+  "brain_day": 3,
+  "prev_bonus": "22 crossings",
+  "lang": "en",
+  "rate": "+10%",
+  "category_id": "24",
+  "levels_mode": true,
+  "squad_invite": true,
+  "sub_text": "New brain test every day",
+  "sub_y": 1785,
+  "strip_y": 1785,
+  "title": "Find the Odd Santa in 5 Seconds 🎅 Level 5 Is Evil · Brain Test Day 3",
+  "hook_big": "FIND THE ODD ONE",
+  "hook_say": "Find the odd one out!",
+  "rounds": [
+    {
+      "label": "LEVEL 1",
+      "task": "EASY",
+      "say": "",
+      "sprite": "cane",
+      "cols": 6,
+      "rows": 6,
+      "time": 3.0,
+      "answer": "FACING LEFT!"
+    },
+    {
+      "label": "LEVEL 2",
+      "task": "TRICKY",
+      "say": "Level two.",
+      "sprite": "gift",
+      "cols": 7,
+      "rows": 8,
+      "time": 3.2,
+      "answer": "MISSING RIBBON!"
+    },
+    {
+      "label": "LEVEL 3",
+      "task": "HARD",
+      "say": "Level three.",
+      "sprite": "ginger",
+      "cols": 8,
+      "rows": 9,
+      "time": 3.8,
+      "answer": "LOST A BUTTON!"
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "EVIL",
+      "say": "Level four.",
+      "sprite": "snowman",
+      "cols": 8,
+      "rows": 9,
+      "time": 4.0,
+      "answer": "NOSE FLIPPED!"
+    },
+    {
+      "label": "LEVEL 5",
+      "task": "IMPOSSIBLE",
+      "say": "Level five. Ho ho ho!",
+      "sprite": "santa",
+      "cols": 9,
+      "rows": 10,
+      "time": 5.0,
+      "answer": "HE WINKED!"
+    }
+  ],
+  "bonus_text": "BONUS: How many Santas are here?",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nFive Christmas grids, one odd one out in each. Level 5 hides one sneaky Santa. Comment your score /5!\nSubscribe so you never miss a brain test 🔔\n\nBONUS: how many Santas are in Level 5? The answer comes in the next Brain Test.\n\n#christmas #findtheoddoneout #braintest #eyetest",
+  "tags": [
+    "christmas puzzle",
+    "find the odd one out",
+    "odd one out",
+    "santa",
+    "brain test",
+    "eye test",
+    "christmas brain teaser",
+    "shorts"
+  ]
+}

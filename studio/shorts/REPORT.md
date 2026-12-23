@@ -1,5 +1,19 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2026-12-23 (çarşamba sabah üretimi)
+- **Dün paylaşılan (22 Aralık, ikisi de kendi API'miz, herkese açık):** 18:59 s033 shadow "Only 1 Shadow Matches the Toy" (Day 1): ~11 saatte 1.101 izlenme, 8 beğeni · 22:59 s034 tangle "Which Line Leads to the Cookie?" (Day 2): ~7 saatte 955 izlenme, 3 beğeni. Günde 2 yayının ilk gününde iki video da normal hızında başladı; kesin karşılaştırma 5 Ocak'tan sonra.
+- **Abone:** 14 / 1.000. Analytics 20 Aralık'a kadar geliyor: son 7 tam gün (14–20 Aralık) +9 / −3. Listelenen videoların toplam izlenmesi ~23.000.
+- **Abone/1.000 izlenme (72 saatten eski):** **shellgame 2,30 (s031 ilk kez skora girdi: 1.303 izlenme, +3 abone, %81 izlenme)** · plinko 1,90 (az izlenme) · territory 1,47 · oddone 1,14 · spotdiff 0,85 · illusion 0,72 · escape, marblerace, lastball, sumo 0. Tek videoluk formatlarda örnek küçük, kesin sonuç sayılmaz.
+- **En iyi:** izlenmede s006 oddone 3.074, abone oranında s031 shellgame.
+- **Yeni 2 video (Noel, tarihe bağlı):** en çok izlenen format (oddone) ve en iyi abone oranlı format (shellgame) Noel temasıyla ve `levels_mode` ile yapıldı.
+  - s036 oddone "Find the Odd Santa in 5 Seconds 🎅" · Day 3 · 5 seviye · 25,6 sn · am_santa · Jingle Bells (telifsiz, 1857, kendi sentezimiz) · bonus cevabı 90 Santas.
+  - s037 shellgame "Follow the Gift: Which Santa Hat Has It? 🎁" · Day 5 · 4 seviye (3, 3, 4, 5 şapka) · 29,7 sn · af_alloy · We Wish You a Merry Christmas (geleneksel) · cevaplar 1, 2, 1, 4 · bonus cevabı hat 2.
+- **Yeniden render:** s035 Day 3 → Day 4, s014 Day 4 → Day 6 (sıra değişti) ve bir önceki bonusun cevap şeridi eklendi. Günde 2 yayın olduğu için şerit metni "Yesterday's bonus" yerine "Last bonus answer".
+- **Kuyruk (7):** s036 Day 3 (23 Ara 19:00) → s035 Day 4 (23:00) → s026 yarış #10 (24 Ara 19:00) → s037 Day 5 (24 Ara 23:00) → s014 Day 6 → s027 yarış #11 → s032 yarış #13. Hepsi check_unique OK.
+- **Snack Squad:** listede ad yok, karşılama şeridi konmadı.
+- **Teknik:** ses kısma adımı (np.convolve) bu makinede 10 dakikadan uzun sürüyordu; aynı sonucu veren hızlı filtreyle değiştirildi, 4 video birlikte 1 dakikadan kısa sürede çıkıyor.
+- **Yarına not:** s027 ile s032 (iki yarış) art arda; araya Day 7 göz/dikkat videosu girmeli (prev_bonus "green").
+
 ## 2026-12-22 (salı sabah üretimi)
 - **Dün paylaşılan (21 Aralık):** 19:00 s028 oddone "Find the Hidden Letter in 5 Seconds 👀" (Natyo1qnxuQ, Windsor): ~11 saatte 1.219 izlenme, 10 beğeni, 4 yorum. s030 Race #12 elle paket, kanalda henüz yok.
 - **Abone:** 14 / 1.000. Son 7 gün (15–21 Aralık) +7 / −3; analytics şimdilik 19 Aralık'a kadar geliyor. Shorts toplam ~20.848 izlenme.
