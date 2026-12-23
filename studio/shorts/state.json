@@ -896,24 +896,6 @@
       }
     },
     {
-      "id": "s030",
-      "video_id": null,
-      "status": "manual_sent",
-      "format": "lavarise",
-      "lang": "en",
-      "title": "The Lava Is Rising! Last Color Above It Wins · Color Race #12",
-      "palette": "lava",
-      "music": "none",
-      "voice": "bm_daniel",
-      "race_no": 12,
-      "seed_used": 3011,
-      "winner": "Blue",
-      "duration_s": 21.2,
-      "produced_at": "2026-12-17",
-      "md5": "f516ff43f324d21947e193761a2f5bc4",
-      "manual_sent_at": "2026-12-21T19:05+03:00"
-    },
-    {
       "id": "s033",
       "video_id": "Mep6FpWViq8",
       "status": "published",
@@ -1005,8 +987,8 @@
     },
     {
       "id": "s035",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "xxcbxvi9aLE",
+      "status": "published",
       "format": "ghost",
       "lang": "en",
       "title": "Pause and the Number Disappears 🤯 Can You See It? · Brain Test Day 4",
@@ -1026,7 +1008,9 @@
       "seed_used": 3501,
       "duration_s": 23.8,
       "md5": "0c13d173119dfeb2895ad95a45f369a9",
-      "rerendered_at": "2026-12-23"
+      "rerendered_at": "2026-12-23",
+      "published_at": "2026-12-23T22:59+03:00",
+      "upload_via": "api"
     },
     {
       "id": "s026",
@@ -1103,6 +1087,25 @@
       "produced_at": "2026-12-15",
       "md5": "3a6233b448f817bf1121ca0832f1ebfd",
       "rerendered_at": "2026-12-22"
+    },
+    {
+      "id": "s030",
+      "video_id": null,
+      "status": "pending",
+      "format": "lavarise",
+      "lang": "en",
+      "title": "The Lava Is Rising! Last Color Above It Wins · Color Race #12",
+      "palette": "lava",
+      "music": "none",
+      "voice": "bm_daniel",
+      "race_no": 12,
+      "seed_used": 3011,
+      "winner": "Blue",
+      "duration_s": 21.2,
+      "produced_at": "2026-12-17",
+      "md5": "f516ff43f324d21947e193761a2f5bc4",
+      "manual_sent_at": "2026-12-21T19:05+03:00",
+      "note": "2 günde kanalda görünmedi, §13 gereği kuyruğa döndü"
     },
     {
       "id": "s032",
@@ -1565,8 +1568,8 @@
       "shorts_goal_90d": 10000000
     }
   },
-  "brain_day": 4,
-  "bonus_pending": "90 Santas",
+  "brain_day": 5,
+  "bonus_pending": "1228",
   "note_2026_12_21_plan": "Kullanıcı onayı: tek merkez (bu proje), abone odaklı kurallar GROWTH.md §A–§F, uzun video durduruldu, yorumlara sadece yorum görevi cevap verir.",
   "squad": [],
   "note_2026_12_22_rerender": true
