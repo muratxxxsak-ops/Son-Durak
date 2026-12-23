@@ -979,8 +979,8 @@
     },
     {
       "id": "s036",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "X1cfRbyYfq4",
+      "status": "published",
       "format": "oddone",
       "lang": "en",
       "title": "Find the Odd Santa in 5 Seconds 🎅 Level 5 Is Evil · Brain Test Day 3",
@@ -999,7 +999,9 @@
       ],
       "bonus_answer": "90 Santas",
       "duration_s": 25.6,
-      "md5": "eda38eb34762abd1f5620a5d5981d5cf"
+      "md5": "eda38eb34762abd1f5620a5d5981d5cf",
+      "published_at": "2026-12-23T18:59+03:00",
+      "upload_via": "api"
     },
     {
       "id": "s035",
@@ -1563,8 +1565,8 @@
       "shorts_goal_90d": 10000000
     }
   },
-  "brain_day": 3,
-  "bonus_pending": "22 crossings",
+  "brain_day": 4,
+  "bonus_pending": "90 Santas",
   "note_2026_12_21_plan": "Kullanıcı onayı: tek merkez (bu proje), abone odaklı kurallar GROWTH.md §A–§F, uzun video durduruldu, yorumlara sadece yorum görevi cevap verir.",
   "squad": [],
   "note_2026_12_22_rerender": true
