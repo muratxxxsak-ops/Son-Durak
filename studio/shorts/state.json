@@ -1061,8 +1061,8 @@
     },
     {
       "id": "s026",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "bMn74P9_9IQ",
+      "status": "published",
       "format": "growball",
       "lang": "en",
       "title": "Every Bounce Makes It Bigger: Which Color Wins? · Color Race #10",
@@ -1075,7 +1075,9 @@
       "duration_s": 18.5,
       "produced_at": "2026-12-14",
       "md5": "ecd995aa05a2090dd984033a897a1b1b",
-      "rerendered_at": "2026-12-22"
+      "rerendered_at": "2026-12-22",
+      "published_at": "2026-12-24T22:59+03:00",
+      "upload_via": "api"
     },
     {
       "id": "s038",
