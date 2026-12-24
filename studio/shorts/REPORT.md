@@ -1,5 +1,19 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2026-12-24 (perşembe sabah üretimi)
+- **Dün paylaşılan (23 Aralık, kendi API'miz, herkese açık):** 18:59 s036 oddone "Find the Odd Santa in 5 Seconds" (Day 3): ~11 saatte **1.576 izlenme**, 9 beğeni · 22:59 s035 ghost "Pause and the Number Disappears" (Day 4): ~7 saatte **1.425 izlenme, 15 beğeni**. Aynı ölçüm saatinde 22 Aralık videoları 1.101 ve 955'ti. Günde 2 yayında izlenme şimdilik düşmüyor; kesin karşılaştırma 5 Ocak'tan sonra.
+- **Abone:** 16 / 1.000 (dün 14). Analytics 21 Aralık'a kadar geliyor: son 7 tam gün (15–21 Aralık) +9 / −3. Takip edilen videoların toplam izlenmesi ~26.130.
+- **Abone/1.000 izlenme (72 saatten eski):** shellgame 2,31 · plinko 1,90 (az izlenme) · territory 1,48 · oddone 1,14 · spotdiff 0,86 · illusion 0,72 · escape, marblerace, lastball, sumo 0.
+- **En iyi:** s006 oddone 3.074 (ömür boyu); dünkülerden s036. **Yorum:** 22–23 Aralık'ın dört videosunda henüz yorum yok (eski videolarda genelde 2 vardı). 72 saat dolmadı; sürerse alt şeritteki davet sayısı azaltılıp tek ve net bir soruya dönülecek.
+- **Ülkeler (10–21 Aralık):** Almanya 4.351, Türkiye 1.542, ABD 1.232, Japonya 1.121, İngiltere 938. İzleyicinin çoğu ana dili İngilizce olmayan ülkelerde, bu yüzden dil gerektirmeyen görsel bulmacalara ağırlık verildi.
+- **Yeni 2 video:**
+  - s038 **vanish (YENİ FORMAT)** "One of These Will Vanish 🎄 Christmas Memory Test" · Day 6 · 4 seviye (4, 6, 8, 12 nesne; 3. seviyeden sonra yerler de karışır) · 27,0 sn · bf_alice · Deck the Halls (geleneksel, kendi sentezimiz) · cevaplar bell, mitten, mug, flake · bonus cevabı the mitten.
+  - s039 oddone "Spot the Odd Animal: Can You Beat the Cats? 🐱" · Day 8 · 5 seviye (kurbağa, penguen, baykuş, panda, kedi; yeni çizimler `formats/critters.py`) · 25,8 sn · am_adam · bonus cevabı 256 animals.
+- **Yeniden render:** s014 Day 6 → Day 7 (bonus şeridi "the mitten"); s030 yeni kurallara uyduruldu (giriş 25 kelimeden 6 kelimeye indi, uzun kapanış yok, 19,1 sn, kazanan yine Blue).
+- **Kuyruk (8):** s037 Day 5 (24 Ara 19:00) → s026 yarış #10 (23:00) → s038 Day 6 (25 Ara 19:00) → s014 Day 7 (23:00) → s027 yarış #11 → s039 Day 8 → s030 yarış #12 → s032 yarış #13. Hepsi check_unique OK. Noel videosu s037 bu akşam 19:00'a öne alındı.
+- **Snack Squad:** listede ad yok, karşılama şeridi konmadı.
+- **Yarına not:** ghost hızlı başladı (en yüksek beğeni oranı); 2 gün içinde yeni varyantı yapılmalı (kumlanmada gizli şekil/hayvan). s030 ile s032 art arda iki yarış; araya Day 9 girmeli (prev_bonus "256 animals").
+
 ## 2026-12-23 (çarşamba sabah üretimi)
 - **Dün paylaşılan (22 Aralık, ikisi de kendi API'miz, herkese açık):** 18:59 s033 shadow "Only 1 Shadow Matches the Toy" (Day 1): ~11 saatte 1.101 izlenme, 8 beğeni · 22:59 s034 tangle "Which Line Leads to the Cookie?" (Day 2): ~7 saatte 955 izlenme, 3 beğeni. Günde 2 yayının ilk gününde iki video da normal hızında başladı; kesin karşılaştırma 5 Ocak'tan sonra.
 - **Abone:** 14 / 1.000. Analytics 20 Aralık'a kadar geliyor: son 7 tam gün (14–20 Aralık) +9 / −3. Listelenen videoların toplam izlenmesi ~23.000.

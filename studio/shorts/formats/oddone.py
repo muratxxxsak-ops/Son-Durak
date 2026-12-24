@@ -1,11 +1,15 @@
 """Find-the-odd-one-out puzzle grids. spec: hook, hook_say, levels[{base, odd, cols, rows, say, label}], timer, found_say, outro, outro_say, grid_font
-levels_mode (23 Dec 2026): rounds[{label, task, say, time, cols, rows, and either base/odd text or sprite: <formats/xmas.py kind>}];
+levels_mode (23 Dec 2026): rounds[{label, task, say, time, cols, rows, and either base/odd text or sprite: <formats/xmas.py or critters.py kind>}];
 no intro/outro screens, countdown runs from second 0. The odd cell never repeats a screen zone two levels in a row."""
 import math, random
 from PIL import Image, ImageDraw
 from engine import auto_stroke, W, H, font, mix, clamp01, ease_out, ease_back, text_block, text_sprite, scaled_paste, caption
 from formats.common import bg, ring_timer, progress, card, shake, level_headline, level_pop
-from formats import xmas
+from formats import xmas, critters
+
+def sprite(rd, odd, size):
+    """rounds[].sprite is a kind of formats/xmas.py or formats/critters.py"""
+    return (critters if hasattr(critters, rd['sprite']) else xmas).sprite(rd['sprite'], odd, size)
 
 def build_levels(spec):
     segs = []; n = len(spec['rounds'])
@@ -112,7 +116,7 @@ def level_layers(ctx, ri):
                 if odd and not with_odd: continue
                 x, y = (i + .5) * cw, (j + .5) * ch
                 if rd.get('sprite'):
-                    sp = xmas.sprite(rd['sprite'], odd, min(cw, ch) * rd.get('scale', 0.94)); im.paste(sp, (int(x - sp.width / 2), int(y - sp.height / 2)), sp)
+                    sp = sprite(rd, odd, min(cw, ch) * rd.get('scale', 0.94)); im.paste(sp, (int(x - sp.width / 2), int(y - sp.height / 2)), sp)
                 else:
                     d.text((x, y), rd['odd'] if odd else rd['base'], font=font(ctx.spec.get('grid_font', 'inter_bold'), int(min(cw, ch) * rd.get('scale', .78))), fill=(25, 25, 30), anchor='mm')
         out.append(im)
@@ -137,7 +141,7 @@ def draw_levels(ctx, t):
             zx = min(max(cx, GX0 + 150), GX1 - 150); up = oy >= rd['rows'] / 2; zy = cy + (-1 if up else 1) * (R + 150) if lt > .3 else cy + (-1 if up else 1) * (max(cw, ch) * .72 + 150)
             if z > 0.02:
                 q = zs * z / 2 + 14; d.rounded_rectangle((zx - q, zy - q, zx + q, zy + q), radius=30, fill=(255, 255, 255), outline=(230, 30, 50), width=9)
-                scaled_paste(im, xmas.sprite(rd['sprite'], True, zs), zx, zy, z); d = ImageDraw.Draw(im)
+                scaled_paste(im, sprite(rd, True, zs), zx, zy, z); d = ImageDraw.Draw(im)
         d.ellipse((cx - R, cy - R, cx + R, cy + R), outline=(230, 30, 50), width=11)
     progress(d, ctx, ri, len(spec['rounds']), y=150, w=520)
     d.text((W / 2 + 10, 222), f"{rd['label']} · {rd['task']}", font=font('anton', 60), fill=pal['fg'], anchor='mm', stroke_width=5, stroke_fill=auto_stroke(pal['fg']))

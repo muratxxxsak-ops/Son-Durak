@@ -1,0 +1,111 @@
+{
+  "id": "s039",
+  "format": "oddone",
+  "voice": "am_adam",
+  "palette": "ocean",
+  "music": "happy",
+  "seed": 3901,
+  "bg_style": "blobs",
+  "brain_day": 8,
+  "prev_bonus": "green",
+  "lang": "en",
+  "rate": "+10%",
+  "category_id": "24",
+  "levels_mode": true,
+  "squad_invite": true,
+  "sub_text": "New brain test every day",
+  "sub_y": 1785,
+  "strip_y": 1785,
+  "title": "Spot the Odd Animal: Can You Beat the Cats? 🐱 Brain Test Day 8",
+  "hook_big": "ONE IS DIFFERENT",
+  "hook_say": "One of these is different!",
+  "rounds": [
+    {
+      "label": "LEVEL 1",
+      "task": "EASY",
+      "say": "",
+      "sprite": "frog",
+      "cols": 5,
+      "rows": 6,
+      "time": 3.0,
+      "answer": "TONGUE OUT!",
+      "card": [
+        232,
+        250,
+        226
+      ]
+    },
+    {
+      "label": "LEVEL 2",
+      "task": "TRICKY",
+      "say": "Level two.",
+      "sprite": "penguin",
+      "cols": 6,
+      "rows": 7,
+      "time": 3.2,
+      "answer": "LOST A FOOT!",
+      "card": [
+        226,
+        242,
+        255
+      ]
+    },
+    {
+      "label": "LEVEL 3",
+      "task": "HARD",
+      "say": "Level three.",
+      "sprite": "owl",
+      "cols": 7,
+      "rows": 8,
+      "time": 3.8,
+      "answer": "MISSING FEATHER!",
+      "card": [
+        255,
+        246,
+        220
+      ]
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "EVIL",
+      "say": "Level four.",
+      "sprite": "panda",
+      "cols": 7,
+      "rows": 8,
+      "time": 4.2,
+      "answer": "LOOKING LEFT!",
+      "card": [
+        214,
+        240,
+        214
+      ]
+    },
+    {
+      "label": "LEVEL 5",
+      "task": "IMPOSSIBLE",
+      "say": "Level five. Good luck!",
+      "sprite": "cat",
+      "cols": 8,
+      "rows": 9,
+      "time": 5.0,
+      "answer": "LOST A WHISKER!",
+      "card": [
+        238,
+        240,
+        252
+      ]
+    }
+  ],
+  "bonus_text": "BONUS: How many animals in ALL 5 levels?",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nFrogs, penguins, owls, pandas and cats. One animal in every grid is different, and the cats are the hardest. Comment your score /5!\nSubscribe so you never miss a brain test 🔔\n\nBONUS: how many animals are there in all 5 levels together? The answer comes in the next Brain Test.\n\n#findtheoddoneout #braintest #eyetest #animals",
+  "tags": [
+    "find the odd one out",
+    "odd one out",
+    "animal puzzle",
+    "cat puzzle",
+    "eye test",
+    "brain test",
+    "spot the difference",
+    "shorts"
+  ]
+}

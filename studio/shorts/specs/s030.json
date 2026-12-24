@@ -6,10 +6,10 @@
   "rate": "+8%",
   "palette": "lava",
   "music": "none",
-  "seed": 3001,
+  "seed": 3011,
   "race_no": 12,
   "title": "The Lava Is Rising! Last Color Above It Wins · Color Race #12",
-  "description": "Comment your color BEFORE it starts! New race every day.\nSubscribe so you never miss a race 🔔\n\nFive balls bounce inside a stone tower full of broken ledges while the lava rises faster and faster. Every ledge it touches melts away, and any ball that falls in is out. The last color above the lava wins. Every bounce and every melt comes from the physics simulation.\n\nFull tournament on our channel 🏆\n\n#colorrace #satisfying #physicssimulation #lavarise",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nComment your color BEFORE it starts! New race every day.\nSubscribe so you never miss a race 🔔\n\nFive balls bounce inside a stone tower full of broken ledges while the lava rises faster and faster. Every ledge it touches melts away, and any ball that falls in is out. The last color above the lava wins. Every bounce and every melt comes from the physics simulation.\n\nFull tournament on our channel 🏆\n\n#colorrace #satisfying #physicssimulation #lavarise",
   "tags": [
     "rising lava",
     "lava escape",
@@ -24,7 +24,7 @@
   "category_id": "24",
   "hook": "THE LAVA IS RISING!",
   "hook_sub": "LAST BALL ABOVE IT WINS!",
-  "hook_say": "The lava is rising, and every ledge it touches melts. Fall in and you're out. Last ball above the lava wins. Pick your color!",
+  "hook_say": "Lava is rising! Pick your color!",
   "balls": [
     {
       "name": "Cyan",
@@ -91,8 +91,9 @@
   "transpose": 12,
   "win_text": "{name} SURVIVES!",
   "cta": "Did YOUR color escape the lava?",
-  "bonus": "Bonus: which color melts FIRST in the rematch? Comment!",
   "sub_text": "New color race every day",
   "sub_y": 445,
-  "alive_label": "ABOVE THE LAVA: {n}"
+  "alive_label": "ABOVE THE LAVA: {n}",
+  "squad_invite": true,
+  "strip_y": 1600
 }

@@ -1,0 +1,159 @@
+{
+  "id": "s038",
+  "format": "vanish",
+  "voice": "bf_alice",
+  "palette": "forest",
+  "music": "deck",
+  "seed": 3801,
+  "bg_style": "snow",
+  "brain_day": 6,
+  "prev_bonus": "hat 2",
+  "lang": "en",
+  "rate": "+10%",
+  "category_id": "24",
+  "levels_mode": true,
+  "squad_invite": true,
+  "sub_text": "New brain test every day",
+  "sub_y": 1785,
+  "strip_y": 1785,
+  "title": "One of These Will Vanish 🎄 Christmas Memory Test · Brain Test Day 6",
+  "hook_big": "ONE WILL VANISH",
+  "hook_say": "One of these will vanish!",
+  "rounds": [
+    {
+      "label": "LEVEL 1",
+      "task": "EASY",
+      "say": "",
+      "items": [
+        "tree",
+        "gift",
+        "bell",
+        "cane"
+      ],
+      "gone": "bell",
+      "layout": [
+        2,
+        2
+      ],
+      "show": 2.0,
+      "time": 1.9,
+      "card": [
+        255,
+        250,
+        240
+      ]
+    },
+    {
+      "label": "LEVEL 2",
+      "task": "6 THINGS",
+      "say": "Level two.",
+      "items": [
+        "snowman",
+        "star",
+        "mitten",
+        "candle",
+        "ginger",
+        "bauble"
+      ],
+      "gone": "mitten",
+      "layout": [
+        2,
+        2,
+        2
+      ],
+      "show": 2.0,
+      "time": 2.1,
+      "card": [
+        236,
+        246,
+        255
+      ]
+    },
+    {
+      "label": "LEVEL 3",
+      "task": "THEY MOVE",
+      "say": "Level three. They move!",
+      "items": [
+        "santa",
+        "mug",
+        "stocking",
+        "flake",
+        "tree",
+        "star",
+        "cane",
+        "candle"
+      ],
+      "gone": "mug",
+      "shuffle": true,
+      "layout": [
+        3,
+        2,
+        3
+      ],
+      "after": [
+        2,
+        3,
+        2
+      ],
+      "show": 2.6,
+      "time": 2.6,
+      "card": [
+        255,
+        244,
+        214
+      ]
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "IMPOSSIBLE",
+      "say": "Level four. Twelve things!",
+      "items": [
+        "santa",
+        "snowman",
+        "ginger",
+        "gift",
+        "bell",
+        "bauble",
+        "mitten",
+        "flake",
+        "mug",
+        "stocking",
+        "candle",
+        "star"
+      ],
+      "gone": "flake",
+      "shuffle": true,
+      "layout": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "after": [
+        3,
+        3,
+        2,
+        3
+      ],
+      "show": 3.4,
+      "time": 3.0,
+      "card": [
+        244,
+        238,
+        255
+      ]
+    }
+  ],
+  "bonus_text": "BONUS: What was TOP LEFT before the shuffle?",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nLook at the board, blink, and one thing is gone. What was it? From Level 3 everything moves too. Comment your score /4!\nSubscribe so you never miss a brain test 🔔\n\nBONUS: what was in the top left corner of Level 4 before the shuffle? The answer comes in the next Brain Test.\n\n#christmas #memorytest #braintest #memorygame",
+  "tags": [
+    "memory test",
+    "memory game",
+    "what is missing",
+    "christmas game",
+    "christmas puzzle",
+    "brain test",
+    "kims game",
+    "shorts"
+  ]
+}

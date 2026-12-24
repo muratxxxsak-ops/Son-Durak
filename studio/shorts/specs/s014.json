@@ -9,7 +9,7 @@
   "music_gain": 0.8,
   "seed": 1407,
   "bg_style": "rays",
-  "title": "Say the COLOR, Not the Word 🎨 Level 4 Is Brutal · Brain Test Day 6",
+  "title": "Say the COLOR, Not the Word 🎨 Level 4 Is Brutal · Brain Test Day 7",
   "category_id": "24",
   "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nYour brain reads words faster than it names colors, so this gets hard fast. Say the ink color out loud. Comment your score /4!\nSubscribe so you never miss a brain test 🔔\n\nBONUS: which ink color showed up most in Level 4? The answer comes in the next Brain Test.\n\n#strooptest #braintest #reflextest #brainteaser",
   "tags": [
@@ -61,9 +61,9 @@
   "sub_text": "New brain test every day",
   "sub_y": 1785,
   "levels_mode": true,
-  "brain_day": 6,
+  "brain_day": 7,
   "bonus_text": "BONUS: Which ink color appears most here?",
   "squad_invite": true,
   "strip_y": 1785,
-  "prev_bonus": "hat 2"
+  "prev_bonus": "the mitten"
 }
