@@ -1135,8 +1135,8 @@
     },
     {
       "id": "s014",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "92ZeCIXaMwA",
+      "status": "published",
       "format": "stroop",
       "lang": "en",
       "title": "Say the COLOR, Not the Word 🎨 Level 4 Is Brutal · Brain Test Day 7",
@@ -1148,7 +1148,9 @@
       "brain_day": 7,
       "seed_used": 1407,
       "duration_s": 24.4,
-      "rerendered_at": "2026-12-24"
+      "rerendered_at": "2026-12-24",
+      "published_at": "2026-12-25T22:59+03:00",
+      "upload_via": "api"
     },
     {
       "id": "s040",
@@ -1753,8 +1755,8 @@
       "shorts_goal_90d": 10000000
     }
   },
-  "brain_day": 7,
-  "bonus_pending": "the mitten",
+  "brain_day": 8,
+  "bonus_pending": "green",
   "note_2026_12_21_plan": "Kullanıcı onayı: tek merkez (bu proje), abone odaklı kurallar GROWTH.md §A–§F, uzun video durduruldu, yorumlara sadece yorum görevi cevap verir.",
   "squad": [],
   "note_2026_12_22_rerender": true
