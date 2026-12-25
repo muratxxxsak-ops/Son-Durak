@@ -6,8 +6,8 @@
   "music": "happy",
   "seed": 3901,
   "bg_style": "blobs",
-  "brain_day": 8,
-  "prev_bonus": "green",
+  "brain_day": 10,
+  "prev_bonus": "18 legs",
   "lang": "en",
   "rate": "+10%",
   "category_id": "24",
@@ -16,7 +16,7 @@
   "sub_text": "New brain test every day",
   "sub_y": 1785,
   "strip_y": 1785,
-  "title": "Spot the Odd Animal: Can You Beat the Cats? 🐱 Brain Test Day 8",
+  "title": "Spot the Odd Animal: Can You Beat the Cats? 🐱 Brain Test Day 10",
   "hook_big": "ONE IS DIFFERENT",
   "hook_say": "One of these is different!",
   "rounds": [
@@ -107,5 +107,9 @@
     "brain test",
     "spot the difference",
     "shorts"
+  ],
+  "strip_first": [
+    "How many can you find?",
+    "Comment your score /5!"
   ]
 }

@@ -19,6 +19,7 @@ STEP = 2                 # frames per grain step
 def answers(spec):
     r = random.Random(spec.get('seed', 1)); out = []
     for rd in spec['rounds']:
+        if rd.get('shape'): out.append(rd['shape']); continue
         while True:
             ds = r.sample('123456789', int(rd['digits'])); v = int(''.join(ds))
             if v not in out: break
@@ -29,8 +30,33 @@ def build(spec):
     A = answers(spec); segs = []; n = len(A)
     for i, rd in enumerate(spec['rounds']):
         segs.append(dict(kind='timer', ri=i, say=spec['hook_say'] if i == 0 else rd['say'], min=float(rd.get('time', 3.0)), pad=0))
-        segs.append(dict(kind='reveal', ri=i, say=f'{A[i]}!', delay=0.05, min=2.0 if i == n - 1 else 1.15, pad=0.15))
+        segs.append(dict(kind='reveal', ri=i, say=f'{said(A[i])}!', delay=0.05, min=2.0 if i == n - 1 else 1.15, pad=0.15))
     return segs
+
+def said(v):
+    """'cat' -> 'A cat', 'elephant' -> 'An elephant', numbers stay as they are"""
+    return str(v) if not isinstance(v, str) else ('An ' if v[0] in 'aeiou' else 'A ') + v
+
+def shape_mask(kind):
+    """25 Dec variant: animal silhouettes (drawn here on a 960 px board) instead of numbers."""
+    im = Image.new('L', (960, 960), 0); d = ImageDraw.Draw(im)
+    el = lambda x, y, rx, ry, f=255: d.ellipse((x - rx, y - ry, x + rx, y + ry), fill=f)
+    pg = lambda *p: d.polygon(p, fill=255)
+    if kind == 'fish':
+        el(420, 480, 310, 200); pg((640, 480), (880, 270), (880, 690)); pg((330, 330), (520, 180), (560, 340)); el(250, 430, 38, 38, 0)
+    elif kind == 'rabbit':
+        el(480, 620, 235, 225); el(370, 270, 78, 215); el(590, 270, 78, 215); el(395, 580, 36, 36, 0); el(565, 580, 36, 36, 0)
+    elif kind == 'butterfly':
+        for s in (-1, 1): el(480 + s * 205, 340, 190, 185); el(480 + s * 165, 640, 145, 150); d.line((480, 250, 480 + s * 90, 110), fill=255, width=34)
+        d.rectangle((452, 220, 508, 800), fill=255); el(480, 220, 48, 48)
+    elif kind == 'cat':
+        pg((230, 440), (250, 130), (460, 300)); pg((730, 440), (710, 130), (500, 300)); el(480, 520, 290, 260)
+        el(370, 470, 44, 54, 0); el(590, 470, 44, 54, 0); pg_ = [(435, 590), (525, 590), (480, 650)]; d.polygon(pg_, fill=0)
+    elif kind == 'elephant':
+        el(570, 440, 290, 210); el(270, 380, 165, 165); d.rectangle((390, 520, 500, 830), fill=255); d.rectangle((690, 520, 800, 830), fill=255)
+        d.line((170, 420, 130, 600, 150, 760, 230, 800), fill=255, width=88, joint='curve'); el(230, 800, 44, 44); d.line((840, 420, 905, 600), fill=255, width=34); el(230, 330, 28, 28, 0)
+    else: raise ValueError(kind)
+    return np.asarray(im.resize((N, N), Image.BOX)) > 127
 
 def digit_mask(v):
     """boolean N x N mask of the number, drawn directly on the cell grid."""
@@ -45,11 +71,11 @@ def digit_mask(v):
     return np.asarray(im) > 127
 
 def setup(ctx):
-    ctx.ans = answers(ctx.spec); ctx.masks = [digit_mask(v) for v in ctx.ans]; ctx.grains = []
+    ctx.ans = answers(ctx.spec); ctx.masks = [shape_mask(v) if isinstance(v, str) else digit_mask(v) for v in ctx.ans]; ctx.grains = []
     for i, rd in enumerate(ctx.spec['rounds']):
         r = np.random.RandomState(ctx.spec.get('seed', 1) * 7 + i)
         ctx.grains.append((r.rand(N, N) < 0.5, r.rand(N, N) < 0.5))
-    print('ghost answers', ctx.ans, 'sum', sum(ctx.ans))
+    print('ghost answers', ctx.ans, 'sum', sum(v for v in ctx.ans if not isinstance(v, str)))
 
 def grain(ctx, ri, k):
     """boolean cell field of level ri at grain step k."""
@@ -92,14 +118,14 @@ def draw(ctx, t):
         sp = text_sprite(text, 'anton', size, pal['acc'], 12, auto_stroke(pal['acc'])); scaled_paste(im, sp, W / 2, 335, sc, maxw=780)
     cy = BY + S + 105
     if s['kind'] == 'timer':
-        headline(level_headline(spec, ri, 'WHAT NUMBER?'), 96, level_pop(spec, lt)); d = ImageDraw.Draw(im)
+        headline(level_headline(spec, ri, 'WHAT ANIMAL?' if isinstance(ctx.ans[ri], str) else 'WHAT NUMBER?'), 96, level_pop(spec, lt)); d = ImageDraw.Draw(im)
         T = s['end'] - s['start']; rem = T - lt
         d.ellipse((W / 2 - 88, cy - 88, W / 2 + 88, cy + 88), fill=mix(pal['bg1'], (0, 0, 0), 0.35))
         ring_timer(d, W / 2, cy, 74, rem / T, pal['acc'] if rem > 1.2 else (255, 60, 60), mix(pal['bg1'], (0, 0, 0), 0.1), 16, int(math.ceil(rem)), fill=(255, 255, 255))
         if not strip_on(ctx, t):
             d.text((W / 2, 1700), 'Pause = it disappears!', font=font('archivo', 52), fill=pal['fg'], anchor='mm', stroke_width=5, stroke_fill=auto_stroke(pal['fg']))
     else:
-        headline(f"IT'S {ctx.ans[ri]}!", 110, 1.0 + 0.18 * math.exp(-lt * 7))
+        headline(f"IT'S {said(ctx.ans[ri]).upper()}!", 110, 1.0 + 0.18 * math.exp(-lt * 7))
         d = ImageDraw.Draw(im)
         d.text((W / 2, cy), 'DID YOU SEE IT?', font=font('anton', 84), fill=pal['fg'], anchor='mm', stroke_width=6, stroke_fill=auto_stroke(pal['fg']))
     return im

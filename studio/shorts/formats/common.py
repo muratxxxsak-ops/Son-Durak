@@ -219,6 +219,8 @@ def series_overlay(ctx, im, t):
         scaled_paste(im, sp, W / 2, yy, a, maxw=None)
     for t0 in squad_times(ctx):
         if t0 <= t < t0 + STRIP_LEN:
+            if t0 == 0 and spec.get('strip_first'):     # 25 Dec: ask for answers first, viewers already comment them (REPORT)
+                show(strip_sprite(*spec['strip_first']), t - t0, STRIP_LEN, y, first=True); continue
             show(strip_sprite('Comment this to join the Snack Squad', "Your name in tomorrow's video!", hand=True, t=t), t - t0, STRIP_LEN, y, first=t0 == 0)
     # yesterday's bonus answer / new Snack Squad members: right after the first invite, on level 1
     top = [x for x in (spec.get('prev_bonus') and ("Last bonus answer: " + spec['prev_bonus'], None),

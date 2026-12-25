@@ -1,0 +1,137 @@
+{
+  "id": "s041",
+  "format": "ghost",
+  "voice": "af_jessica",
+  "palette": "mint",
+  "music": "mystery",
+  "seed": 4101,
+  "bg_style": "dots",
+  "brain_day": 9,
+  "prev_bonus": "3 hearts",
+  "lang": "en",
+  "rate": "+10%",
+  "category_id": "24",
+  "levels_mode": true,
+  "squad_invite": true,
+  "sub_text": "New brain test every day",
+  "sub_y": 1785,
+  "strip_y": 1785,
+  "title": "Pause and the Animal Disappears 🐘 Can You See All 5? · Brain Test Day 9",
+  "hook_big": "PAUSE = IT VANISHES",
+  "hook_say": "Pause, and the animal disappears!",
+  "strip_first": [
+    "Which animals do you see?",
+    "Comment all 5!"
+  ],
+  "rounds": [
+    {
+      "label": "LEVEL 1",
+      "task": "EASY",
+      "say": "",
+      "digits": 1,
+      "move": [
+        0,
+        1
+      ],
+      "bg": [
+        0,
+        0
+      ],
+      "snow": 0,
+      "time": 3.2,
+      "shape": "fish"
+    },
+    {
+      "label": "LEVEL 2",
+      "task": "TRICKY",
+      "say": "Level two.",
+      "digits": 1,
+      "move": [
+        0,
+        1
+      ],
+      "bg": [
+        0,
+        0
+      ],
+      "snow": 0.08,
+      "time": 2.8,
+      "shape": "rabbit"
+    },
+    {
+      "label": "LEVEL 3",
+      "task": "HARD",
+      "say": "Level three.",
+      "digits": 1,
+      "move": [
+        1,
+        0
+      ],
+      "bg": [
+        0,
+        1
+      ],
+      "snow": 0.1,
+      "time": 3.0,
+      "shape": "butterfly"
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "EVIL",
+      "say": "Level four.",
+      "digits": 1,
+      "move": [
+        0,
+        -1
+      ],
+      "bg": [
+        1,
+        0
+      ],
+      "snow": 0.14,
+      "time": 3.4,
+      "shape": "cat"
+    },
+    {
+      "label": "LEVEL 5",
+      "task": "IMPOSSIBLE",
+      "say": "Level five. Good luck!",
+      "digits": 1,
+      "move": [
+        1,
+        0
+      ],
+      "bg": [
+        0,
+        0
+      ],
+      "snow": 0.28,
+      "time": 4.0,
+      "shape": "elephant"
+    }
+  ],
+  "grain": {
+    "dark": [
+      20,
+      70,
+      66
+    ],
+    "light": [
+      196,
+      238,
+      220
+    ]
+  },
+  "bonus_text": "BONUS: How many LEGS do all 5 have together?",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nFive hidden animals made of pure noise. You can only see them while the video is moving: pause it and they vanish. Comment your score /5!\nSubscribe so you never miss a brain test 🔔\n\nBONUS: how many legs do all five animals have together? The answer comes in the next Brain Test.\n\n#opticalillusion #eyetest #braintest #hiddenanimal",
+  "tags": [
+    "optical illusion",
+    "hidden animal",
+    "pause the video",
+    "brain test",
+    "eye test",
+    "motion illusion",
+    "can you see it",
+    "shorts"
+  ]
+}

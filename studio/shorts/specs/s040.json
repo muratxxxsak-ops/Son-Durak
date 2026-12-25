@@ -1,0 +1,88 @@
+{
+  "id": "s040",
+  "format": "where",
+  "voice": "am_onyx",
+  "palette": "sunset",
+  "music": "chill",
+  "seed": 4001,
+  "bg_style": "blobs",
+  "brain_day": 8,
+  "prev_bonus": "green",
+  "lang": "en",
+  "rate": "+10%",
+  "category_id": "24",
+  "levels_mode": true,
+  "squad_invite": true,
+  "sub_text": "New brain test every day",
+  "sub_y": 1785,
+  "strip_y": 1785,
+  "title": "Where Does a Butterfly Taste? 🦋 Level 4 Is Weird · Brain Test Day 8",
+  "hook_big": "WHERE DOES IT TASTE?",
+  "hook_say": "Where does a butterfly taste?",
+  "strip_first": [
+    "Comment your 4 letters!",
+    "Example: A B C A"
+  ],
+  "rounds": [
+    {
+      "label": "LEVEL 1",
+      "task": "BUTTERFLY",
+      "say": "",
+      "animal": "butterfly",
+      "time": 3.4,
+      "card": [
+        226,
+        244,
+        255
+      ]
+    },
+    {
+      "label": "LEVEL 2",
+      "task": "CRICKET",
+      "say": "Where are a cricket's ears?",
+      "animal": "cricket",
+      "time": 3.4,
+      "card": [
+        240,
+        250,
+        220
+      ]
+    },
+    {
+      "label": "LEVEL 3",
+      "task": "CRAB",
+      "say": "Where are a crab's teeth?",
+      "animal": "crab",
+      "time": 3.4,
+      "card": [
+        214,
+        240,
+        250
+      ]
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "STARFISH",
+      "say": "Where are a starfish's eyes?",
+      "animal": "star",
+      "time": 3.6,
+      "card": [
+        200,
+        232,
+        250
+      ]
+    }
+  ],
+  "bonus_text": "BONUS: How many hearts does an octopus have?",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nFour real animals with body parts in the strangest places. Pick A, B or C before the timer ends and comment your score /4!\nSubscribe so you never miss a brain test 🔔\n\nButterflies taste with their feet, crickets hear with their front legs, crabs grind food with teeth inside the stomach, and starfish have a simple eye at the tip of each arm. (Drawings are simplified.)\n\nBONUS: how many hearts does an octopus have? The answer comes in the next Brain Test.\n\n#animalfacts #braintest #animals #didyouknow",
+  "tags": [
+    "animal facts",
+    "animal quiz",
+    "weird animals",
+    "butterfly facts",
+    "starfish eyes",
+    "brain test",
+    "did you know",
+    "shorts"
+  ]
+}

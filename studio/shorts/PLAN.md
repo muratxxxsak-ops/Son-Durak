@@ -62,6 +62,7 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 | `tangle` | Göz/dikkat ailesi, yeni format: "Who Gets the Cookie?" karışık çizgi bulmacası — üstte harfler (A–E), altta tabaklar, yalnızca birinde kurabiye; çizgiler seviye seviye tohumlu permütasyonla yer değiştirir (her sıra değişimi = tek, temiz X kesişimi, kodla sayılır); cevap permütasyon zincirinden; tur 2'den itibaren "dümdüz aşağı" tuzağı yasak; açılışta doğru çizgi parlayan noktayla izlenir; sonda cevapsız BONUS (21 Aralık) | 30–33 sn | EN |
 | `ghost` | Göz/dikkat ailesi, yeni format: "Pause = It Vanishes" — tahta tamamen rastgele kumlanma; sayı aynı kumdan yapılır, sadece hareketiyle görünür, durdurulan karede yok olur; 5 seviye, cevaplar tohumdan (22 Aralık) | 22–25 sn | EN |
 | `vanish` | Göz/dikkat ailesi, yeni format: "One of These Will Vanish" hafıza oyunu — çizilmiş nesneler gösterilir, hediye paketi kapısı kapanıp açılır, biri kaybolur; ilk seviyelerde yerinde "?" kalır, `shuffle: true` seviyelerde hepsi yer değiştirir; kaybolan nesne spec'te (`gone`), dizilim tohumdan; bonus: karışmadan önce sol üstte ne vardı (24 Aralık) | 25–28 sn | EN |
+| `where` | Göz/dikkat ailesi, yeni format: "Where Does a Butterfly Taste?" — seviye başına çizilmiş bir hayvan, 3 işaretli vücut bölgesi (A/B/C), şaşırtıcı ama doğru cevap; bilgiler `formats/where.py → ANIMALS` içinde, yeni hayvan eklemeden önce kaynakla doğrulanır (25 Aralık) | 20–24 sn | EN |
 
 **Sıradaki formatlar (her gün en az 1 yeni format ya da büyük varyant eklenecek):**
 - `wyr`: "hangisini seçerdin" oylaması

@@ -1,5 +1,20 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2026-12-25 (cuma sabah üretimi)
+- **Dün paylaşılan (24 Aralık, kendi API'miz, herkese açık; ölçüm 06:10 TR):** 18:59 s037 shellgame "Follow the Gift" (Day 5): ~11 saatte 1.098 izlenme, 5 beğeni, 7 izleyici yorumu (hepsi cevap rakamı) · 22:59 s026 growball yarış #10: ~7 saatte 851 izlenme, 2 beğeni.
+- **Kuyruk dışı video:** 21:00 "This Fish Has a See-Through Head 🐟" (JFKqcXUSGwQ) kanalda. Repoda kaydı yok, bu görevler yüklemedi (muhtemelen kullanıcı elle yükledi). ~9 saatte 1.155 izlenme, **24 beğeni** (%2,1; diğer yeni videolar %0,2–1,2).
+- **23 Aralık videoları:** s036 oddone (Day 3) 2.198 izlenme, 13 beğeni (dünün aynı saatinde 1.528) · s035 ghost (Day 4) 1.644, 19 beğeni. **22 Aralık:** s033 1.240 · s034 1.019.
+- **Abone:** 16 / 1.000 (dün 16). Analytics 22 Aralık'a kadar: son 7 tam gün (16–22 Aralık) +7 / −3. Kanal toplam izlenme 26.654.
+- **Abone/1.000 izlenme (72 saatten eski):** shellgame 2,30 · plinko 1,90 (az izlenme) · territory 1,47 · oddone 1,05 · spotdiff 0,85 · illusion 0,72 · escape, marblerace, lastball, sumo 0. Örnekler küçük (format başına 0–6 abone).
+- **Yeni 2 video:**
+  - s040 **where (YENİ FORMAT)** "Where Does a Butterfly Taste? 🦋" · Day 8 · 4 seviye (kelebek, cırcır böceği, yengeç, denizyıldızı) · 22,4 sn · am_onyx · cevaplar B C B A · bonus cevabı 3 hearts. Gerekçe: balık videosunun beğeni oranı + "tahmin et, şaşır" kurgusu. Bilgiler arama ile kontrol edildi (ayak tat alıcıları, ön bacak kulakları, mide dişleri, kol ucu gözleri).
+  - s041 **ghost, hayvan varyantı** "Pause and the Animal Disappears 🐘" · Day 9 · 5 seviye · 23,0 sn · af_jessica · cevaplar fish, rabbit, butterfly, cat, elephant · bonus cevabı 18 legs. Render edilmiş videoda hareket analizi 5 şekli de %98+ doğrulukla çıkarıyor; tek karede görünmüyor.
+- **Kanca değişikliği (`strip_first`):** ilk 2,5 sn'deki Snack Squad daveti yerine "Comment your answers" şeridi (s039, s040, s041). Neden: 22 Aralık'tan beri hiç 👋 yorumu yok, ama izleyiciler cevap yazıyor (s037). Squad daveti son seviyede ve açıklamada duruyor.
+- **Yeniden render:** s039 Day 8 → Day 10 (bonus şeridi "18 legs").
+- **Kuyruk (8):** s038 Day 6 (25 Ara 19:00) → s014 Day 7 (23:00) → s040 Day 8 → s027 yarış #11 → s041 Day 9 → s030 yarış #12 → s039 Day 10 → s032 yarış #13. Hepsi check_unique OK. Art arda iki yarış kalmadı.
+- **Snack Squad:** listede ad yok, karşılama şeridi konmadı.
+- **Yarına not:** kuyruk 6'ya inince üretim sayısını yine 2'de tut; s026 zayıf başladı, 72 saat sonra yarış payını %30'dan aşağı çekmeyi değerlendir. s032'den sonraki Brain Test Day 11, prev_bonus "256 animals".
+
 ## 2026-12-24 (perşembe sabah üretimi)
 - **Dün paylaşılan (23 Aralık, kendi API'miz, herkese açık):** 18:59 s036 oddone "Find the Odd Santa in 5 Seconds" (Day 3): ~11 saatte **1.576 izlenme**, 9 beğeni · 22:59 s035 ghost "Pause and the Number Disappears" (Day 4): ~7 saatte **1.425 izlenme, 15 beğeni**. Aynı ölçüm saatinde 22 Aralık videoları 1.101 ve 955'ti. Günde 2 yayında izlenme şimdilik düşmüyor; kesin karşılaştırma 5 Ocak'tan sonra.
 - **Abone:** 16 / 1.000 (dün 14). Analytics 21 Aralık'a kadar geliyor: son 7 tam gün (15–21 Aralık) +9 / −3. Takip edilen videoların toplam izlenmesi ~26.130.
