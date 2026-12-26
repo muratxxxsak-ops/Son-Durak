@@ -1,5 +1,20 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2026-12-26 (cumartesi sabah üretimi)
+- **Dün paylaşılan (25 Aralık, kendi API'miz, herkese açık; ölçüm 06:15 TR):** 18:59 s038 vanish "One of These Will Vanish" (Day 6): ~11 saatte 903 izlenme, 4 beğeni · 22:59 s014 stroop "Say the COLOR" (Day 7): ~7 saatte 936 izlenme, 3 beğeni. 22–24 Aralık'ın aynı saat ölçümleri 851–1.576 idi; Noel günü alt sınırda kaldı.
+- **Kuyruk dışı videolar (bu görevler yüklemedi, repoda kaydı yok):** 25 Aralık 21:00 "A Day on Venus" 963 izlenme / 12 beğeni (~9 saat) · 24 Aralık balık videosu 1.437 / 26 beğeni / 7 yorum. Bugün 09:00 ve 11:00 TR için iki tane daha zamanlanmış (parmak kırışması, donan kurbağa). Kanal bugün fiilen 4 video alacak, bu yüzden kendi sıklığımız günde 2'de kaldı.
+- **Abone:** 17 / 1.000 (dün 16). Analytics 23 Aralık'a kadar: son 7 tam gün (17–23 Aralık) +12 / −7. 23 Aralık tek başına +5 / −4. Kanal toplam izlenme 30.743.
+- **Abone/1.000 izlenme (72 saatten eski):** shellgame 2,27 · plinko 1,89 (az izlenme) · territory 1,47 · oddone 1,05 · spotdiff 0,85 · illusion 0,72 · escape, marblerace, lastball, sumo, shadow, tangle 0. Örnekler küçük (format başına 0–6 abone). 72 saati dolmayan s035 ghost +3, s036 oddone +2 ile iyi başladı.
+- **En iyi:** s036 oddone 2.222 (son hafta), s006 oddone 3.076 (ömür boyu). **Zayıf:** s026 yarış ~31 saatte 963 izlenme, 3 beğeni.
+- **Ülkeler (12–23 Aralık):** ABD 5.946, Almanya 3.950, Japonya 1.121, Türkiye 935.
+- **Yeni 2 video (yılbaşı, ikisi de 1 Ocak'tan önce yayınlanmalı):**
+  - s042 **pausepick (YENİ FORMAT)** "Pause to Reveal Your 2027 🎆" · 4 tur (hayvan, atıştırmalık, süper güç, 2027 ne getirecek; tur başına 12 kart) · 19,4 sn · bm_lewis. İzleyici videoyu durdurup kendi kartını çeker, 4 sonucu yorumlar. Gerekçe: s037'de izleyiciler cevap yazdı; cevabı herkeste farklı olan bir oyunun yorumu ve tekrar izlenmeyi artıracağı varsayılıyor (deneme). Eğlence amaçlı olduğu açıklamada yazıyor. Kart zemini sabit, tam ekran yanıp sönme yok. Seri numarası yok. Resimler Noto Emoji (Apache-2.0), `brand/emoji/`.
+  - s043 oddone "Find the Clock That Is NOT Midnight 🕛" · Day 11 · 5 seviye (şapka, balon, konfeti, 2027/2072, saat; yeni çizimler `formats/newyear.py`) · 25,8 sn · af_heart · Auld Lang Syne (geleneksel, kendi sentezimiz) · bonus cevabı Friday (1 Ocak 2027).
+- **Karışım değişikliği:** kuyrukta yarış payı ~%50'den 8'de 3'e indi, yeni yarış üretilmedi. Neden: territory ve plinko dışındaki yarışlar 0 abone getirdi, s026 da zayıf.
+- **Kuyruk (8):** s040 Day 8 (26 Ara 19:00) → s027 yarış #11 (23:00) → s041 Day 9 (27 Ara 19:00) → s039 Day 10 (23:00) → s042 2027 (28 Ara 19:00) → s030 yarış #12 (23:00) → s043 Day 11 (29 Ara 19:00) → s032 yarış #13 (23:00). Hepsi check_unique OK. Brain Test sırası değişmedi, yeniden render gerekmedi.
+- **Snack Squad:** listede ad yok, karşılama şeridi konmadı.
+- **Yarına not:** Day 12 için prev_bonus "Friday". s042 ve s043'ü 1 Ocak'ın sonrasına kaydırma. s040 (hayvan bilgisi) iyi giderse `where` ikinci setini üret; kuyruk dışı bilgi videolarının beğeni oranı yüksek.
+
 ## 2026-12-25 (cuma sabah üretimi)
 - **Dün paylaşılan (24 Aralık, kendi API'miz, herkese açık; ölçüm 06:10 TR):** 18:59 s037 shellgame "Follow the Gift" (Day 5): ~11 saatte 1.098 izlenme, 5 beğeni, 7 izleyici yorumu (hepsi cevap rakamı) · 22:59 s026 growball yarış #10: ~7 saatte 851 izlenme, 2 beğeni.
 - **Kuyruk dışı video:** 21:00 "This Fish Has a See-Through Head 🐟" (JFKqcXUSGwQ) kanalda. Repoda kaydı yok, bu görevler yüklemedi (muhtemelen kullanıcı elle yükledi). ~9 saatte 1.155 izlenme, **24 beğeni** (%2,1; diğer yeni videolar %0,2–1,2).

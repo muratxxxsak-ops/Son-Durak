@@ -63,6 +63,7 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 | `ghost` | Göz/dikkat ailesi, yeni format: "Pause = It Vanishes" — tahta tamamen rastgele kumlanma; sayı aynı kumdan yapılır, sadece hareketiyle görünür, durdurulan karede yok olur; 5 seviye, cevaplar tohumdan (22 Aralık) | 22–25 sn | EN |
 | `vanish` | Göz/dikkat ailesi, yeni format: "One of These Will Vanish" hafıza oyunu — çizilmiş nesneler gösterilir, hediye paketi kapısı kapanıp açılır, biri kaybolur; ilk seviyelerde yerinde "?" kalır, `shuffle: true` seviyelerde hepsi yer değiştirir; kaybolan nesne spec'te (`gone`), dizilim tohumdan; bonus: karışmadan önce sol üstte ne vardı (24 Aralık) | 25–28 sn | EN |
 | `where` | Göz/dikkat ailesi, yeni format: "Where Does a Butterfly Taste?" — seviye başına çizilmiş bir hayvan, 3 işaretli vücut bölgesi (A/B/C), şaşırtıcı ama doğru cevap; bilgiler `formats/where.py → ANIMALS` içinde, yeni hayvan eklemeden önce kaynakla doğrulanır (25 Aralık) | 20–24 sn | EN |
+| `pausepick` | "Durdur ve kartını çek" oyunu: "Pause to Reveal Your 2027" — her turda kartlar saniyede ~7 kez değişir, izleyici durdurup sonucunu yorumlar; desteler tohumla karıştırılır, sabit kart zemini (tam ekran yanıp sönme yok) (26 Aralık) | 18–22 sn | EN |
 
 **Sıradaki formatlar (her gün en az 1 yeni format ya da büyük varyant eklenecek):**
 - `wyr`: "hangisini seçerdin" oylaması

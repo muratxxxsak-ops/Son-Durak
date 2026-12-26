@@ -1,0 +1,115 @@
+{
+  "id": "s043",
+  "format": "oddone",
+  "voice": "af_heart",
+  "palette": "frost",
+  "music": "auld",
+  "seed": 4301,
+  "bg_style": "dots",
+  "brain_day": 11,
+  "prev_bonus": "256 animals",
+  "lang": "en",
+  "rate": "+10%",
+  "category_id": "24",
+  "levels_mode": true,
+  "squad_invite": true,
+  "sub_y": 1785,
+  "strip_y": 1785,
+  "sub_text": "New brain test every day",
+  "title": "Find the Clock That Is NOT Midnight 🕛 New Year Brain Test Day 11",
+  "hook_big": "SPOT THE ODD ONE",
+  "hook_say": "New Year eye test. Go!",
+  "strip_first": [
+    "How many can you spot?",
+    "Comment your score /5!"
+  ],
+  "rounds": [
+    {
+      "label": "LEVEL 1",
+      "task": "EASY",
+      "say": "",
+      "sprite": "partyhat",
+      "cols": 5,
+      "rows": 6,
+      "time": 3.0,
+      "answer": "NO POMPOM!",
+      "card": [
+        255,
+        240,
+        248
+      ]
+    },
+    {
+      "label": "LEVEL 2",
+      "task": "TRICKY",
+      "say": "Level two.",
+      "sprite": "balloon",
+      "cols": 6,
+      "rows": 7,
+      "time": 3.2,
+      "answer": "NO STRING!",
+      "card": [
+        230,
+        244,
+        255
+      ]
+    },
+    {
+      "label": "LEVEL 3",
+      "task": "HARD",
+      "say": "Level three.",
+      "sprite": "popper",
+      "cols": 7,
+      "rows": 8,
+      "time": 3.8,
+      "answer": "LOST THE BLUE DOT!",
+      "card": [
+        255,
+        248,
+        224
+      ]
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "EVIL",
+      "say": "Level four.",
+      "sprite": "year",
+      "cols": 6,
+      "rows": 10,
+      "time": 4.2,
+      "answer": "2072, NOT 2027!",
+      "card": [
+        226,
+        232,
+        252
+      ]
+    },
+    {
+      "label": "LEVEL 5",
+      "task": "IMPOSSIBLE",
+      "say": "Level five. One clock is not midnight!",
+      "sprite": "clock",
+      "cols": 8,
+      "rows": 9,
+      "time": 5.0,
+      "answer": "5 MINUTES EARLY!",
+      "card": [
+        236,
+        250,
+        240
+      ]
+    }
+  ],
+  "bonus_text": "BONUS: What weekday is January 1, 2027?",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nParty hats, balloons, party poppers, 2027 signs and midnight clocks. One in every grid is different. Comment your score /5!\nSubscribe so you never miss a brain test 🔔\n\nBONUS: what day of the week is January 1, 2027? The answer comes in the next Brain Test.\n\n#findtheoddoneout #braintest #newyear #eyetest",
+  "tags": [
+    "find the odd one out",
+    "odd one out",
+    "new year puzzle",
+    "new year 2027",
+    "eye test",
+    "brain test",
+    "clock puzzle",
+    "shorts"
+  ]
+}

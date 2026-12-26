@@ -1,0 +1,283 @@
+{
+  "id": "s042",
+  "format": "pausepick",
+  "voice": "bm_lewis",
+  "palette": "electric",
+  "music": "happy",
+  "seed": 4201,
+  "bg_style": "dots",
+  "lang": "en",
+  "rate": "+10%",
+  "category_id": "24",
+  "levels_mode": true,
+  "loop_fade": 0,
+  "squad_invite": true,
+  "sub_y": 1785,
+  "strip_y": 1785,
+  "sub_text": "New game every day",
+  "title": "Pause to Reveal Your 2027 🎆 Comment All 4 Results!",
+  "hook_big": "PAUSE = YOUR 2027",
+  "hook_say": "Pause to reveal your 2027!",
+  "strip_first": [
+    "Pause 4 times",
+    "Comment all 4 results!"
+  ],
+  "end_line": "What did you get? Comment all 4!",
+  "rounds": [
+    {
+      "label": "1 OF 4",
+      "task": "YOUR 2027 ANIMAL",
+      "say": "",
+      "time": 4.8,
+      "card": [
+        222,
+        242,
+        255
+      ],
+      "items": [
+        [
+          "lion",
+          "LION"
+        ],
+        [
+          "fox",
+          "FOX"
+        ],
+        [
+          "owl",
+          "OWL"
+        ],
+        [
+          "dolphin",
+          "DOLPHIN"
+        ],
+        [
+          "panda",
+          "PANDA"
+        ],
+        [
+          "unicorn",
+          "UNICORN"
+        ],
+        [
+          "octopus",
+          "OCTOPUS"
+        ],
+        [
+          "sloth",
+          "SLOTH"
+        ],
+        [
+          "eagle",
+          "EAGLE"
+        ],
+        [
+          "penguin",
+          "PENGUIN"
+        ],
+        [
+          "turtle",
+          "TURTLE"
+        ],
+        [
+          "butterfly",
+          "BUTTERFLY"
+        ]
+      ]
+    },
+    {
+      "label": "2 OF 4",
+      "task": "YOUR LUCKY SNACK",
+      "say": "Now your lucky snack!",
+      "time": 4.4,
+      "card": [
+        255,
+        240,
+        214
+      ],
+      "items": [
+        [
+          "pizza",
+          "PIZZA"
+        ],
+        [
+          "doughnut",
+          "DONUT"
+        ],
+        [
+          "taco",
+          "TACO"
+        ],
+        [
+          "hamburger",
+          "BURGER"
+        ],
+        [
+          "cookie",
+          "COOKIE"
+        ],
+        [
+          "popcorn",
+          "POPCORN"
+        ],
+        [
+          "watermelon",
+          "WATERMELON"
+        ],
+        [
+          "sushi",
+          "SUSHI"
+        ],
+        [
+          "soft-ice-cream",
+          "ICE CREAM"
+        ],
+        [
+          "croissant",
+          "CROISSANT"
+        ],
+        [
+          "chocolate-bar",
+          "CHOCOLATE"
+        ],
+        [
+          "avocado",
+          "AVOCADO"
+        ]
+      ]
+    },
+    {
+      "label": "3 OF 4",
+      "task": "YOUR SUPERPOWER",
+      "say": "Your superpower!",
+      "time": 4.6,
+      "card": [
+        236,
+        226,
+        255
+      ],
+      "items": [
+        [
+          "high-voltage",
+          "SUPER SPEED"
+        ],
+        [
+          "brain",
+          "GENIUS BRAIN"
+        ],
+        [
+          "rocket",
+          "FLYING"
+        ],
+        [
+          "ninja",
+          "NINJA MOVES"
+        ],
+        [
+          "magnet",
+          "LUCK MAGNET"
+        ],
+        [
+          "flexed-biceps",
+          "MEGA STRENGTH"
+        ],
+        [
+          "crystal-ball",
+          "SEE THE FUTURE"
+        ],
+        [
+          "sleeping-face",
+          "PERFECT SLEEP"
+        ],
+        [
+          "ghost",
+          "INVISIBILITY"
+        ],
+        [
+          "alarm-clock",
+          "STOP TIME"
+        ],
+        [
+          "musical-note",
+          "PERFECT VOICE"
+        ],
+        [
+          "speech-balloon",
+          "TALK TO ANIMALS"
+        ]
+      ]
+    },
+    {
+      "label": "4 OF 4",
+      "task": "2027 WILL BRING YOU",
+      "say": "And twenty twenty-seven will bring you...",
+      "time": 5.6,
+      "card": [
+        220,
+        250,
+        226
+      ],
+      "items": [
+        [
+          "airplane",
+          "A BIG TRIP"
+        ],
+        [
+          "dog-face",
+          "A PET"
+        ],
+        [
+          "trophy",
+          "A BIG WIN"
+        ],
+        [
+          "handshake",
+          "A NEW FRIEND"
+        ],
+        [
+          "books",
+          "A NEW SKILL"
+        ],
+        [
+          "guitar",
+          "A NEW HOBBY"
+        ],
+        [
+          "party-popper",
+          "A HUGE PARTY"
+        ],
+        [
+          "sun",
+          "A PERFECT SUMMER"
+        ],
+        [
+          "light-bulb",
+          "A GENIUS IDEA"
+        ],
+        [
+          "wrapped-gift",
+          "A SURPRISE"
+        ],
+        [
+          "red-heart",
+          "LOTS OF LOVE"
+        ],
+        [
+          "beach-with-umbrella",
+          "MORE FREE TIME"
+        ]
+      ]
+    }
+  ],
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nTap to pause 4 times and reveal your 2027 animal, lucky snack, superpower and surprise. Comment all 4 results!\nSubscribe so you never miss a new game 🔔\n\nJust for fun: the cards are shuffled at random. Happy New Year!\n\n#pausechallenge #2027 #newyear #pausegame",
+  "tags": [
+    "pause challenge",
+    "pause game",
+    "pause the video",
+    "new year 2027",
+    "2027",
+    "your 2027",
+    "new year game",
+    "shorts"
+  ]
+}
