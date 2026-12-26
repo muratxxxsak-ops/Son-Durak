@@ -1218,8 +1218,8 @@
     },
     {
       "id": "s027",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "wBhP02VPVUs",
+      "status": "published",
       "format": "splitball",
       "lang": "en",
       "title": "Every x2 Pad Clones the Ball: Which Color Wins? · Color Race #11",
@@ -1232,7 +1232,9 @@
       "duration_s": 19.3,
       "produced_at": "2026-12-15",
       "md5": "3a6233b448f817bf1121ca0832f1ebfd",
-      "rerendered_at": "2026-12-22"
+      "rerendered_at": "2026-12-22",
+      "published_at": "2026-12-26T22:59+03:00",
+      "upload_via": "api"
     },
     {
       "id": "s041",
