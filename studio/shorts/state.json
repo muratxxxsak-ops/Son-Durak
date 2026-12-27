@@ -1280,8 +1280,8 @@
     },
     {
       "id": "s039",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "paJce85DzMI",
+      "status": "published",
       "format": "oddone",
       "lang": "en",
       "title": "Spot the Odd Animal: Can You Beat the Cats? 🐱 Brain Test Day 10",
@@ -1301,7 +1301,9 @@
       ],
       "bonus_answer": "256 animals",
       "duration_s": 25.8,
-      "rerendered_at": "2026-12-25"
+      "rerendered_at": "2026-12-25",
+      "published_at": "2026-12-27T22:58+03:00",
+      "upload_via": "api"
     },
     {
       "id": "s042",
@@ -1906,8 +1908,8 @@
       "shorts_goal_90d": 10000000
     }
   },
-  "brain_day": 10,
-  "bonus_pending": "18 legs",
+  "brain_day": 11,
+  "bonus_pending": "256 animals",
   "note_2026_12_21_plan": "Kullanıcı onayı: tek merkez (bu proje), abone odaklı kurallar GROWTH.md §A–§F, uzun video durduruldu, yorumlara sadece yorum görevi cevap verir.",
   "squad": [],
   "note_2026_12_22_rerender": true
