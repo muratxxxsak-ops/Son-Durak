@@ -7,7 +7,7 @@
     "19:00",
     "23:00"
   ],
-  "next_id": 44,
+  "next_id": 46,
   "formats": [
     "quiz",
     "escape",
@@ -36,10 +36,11 @@
     "ghost",
     "vanish",
     "where",
-    "pausepick"
+    "pausepick",
+    "slowchange"
   ],
   "format_scores": {
-    "_note": "2026-12-26 sabah. Sadece 72 saatten eski videolar (GROWTH §E). Kaynak: yt_api.py. subs_per_1000 = ana metrik.",
+    "_note": "2026-12-27 sabah. Sadece 72 saatten eski videolar (GROWTH §E). Kaynak: yt_api.py. subs_per_1000 = ana metrik.",
     "chat": {
       "videos": 1,
       "avg_views": 12,
@@ -140,15 +141,15 @@
       "note": "s018 1276"
     },
     "oddone": {
-      "videos": 3,
-      "avg_views": 1913,
-      "likes": 47,
-      "comments": 20,
-      "engaged_ratio": 0.44,
-      "avg_view_pct": 70.1,
-      "subs_gained": 6,
-      "subs_per_1000": 1.05,
-      "note": "s006 3076 · s025 1305 · s028 1359"
+      "videos": 4,
+      "avg_views": 1993,
+      "likes": 60,
+      "comments": 22,
+      "engaged_ratio": 0.46,
+      "subs_gained": 8,
+      "subs_per_1000": 1.0,
+      "note": "s006 3076 · s025 1305 · s028 1360 · s036 2231",
+      "avg_view_pct": 97.3
     },
     "sumo": {
       "videos": 1,
@@ -215,9 +216,20 @@
       "subs_gained": 0,
       "subs_per_1000": 0.0,
       "note": "s034 1024"
+    },
+    "ghost": {
+      "videos": 1,
+      "avg_views": 1673,
+      "likes": 19,
+      "comments": 2,
+      "engaged_ratio": 0.51,
+      "avg_view_pct": 92.4,
+      "subs_gained": 3,
+      "subs_per_1000": 1.79,
+      "note": "s035 1673"
     }
   },
-  "last_new_format_date": "2026-12-26",
+  "last_new_format_date": "2026-12-27",
   "used": {
     "quiz_questions": [
       "Vücudun en büyük organı (deri)",
@@ -320,7 +332,8 @@
     ],
     "shellgame": [
       "s031: follow-the-ball cup shuffle, mint/dots/happy, seed 3107, R1 3 cups 5 swaps (start 1 → cup 2), R2 3 cups 7 fast swaps (start 3 → cup 1), R3 4 cups 8 swaps with double-pair swaps (start 3 → cup 4), hook \"FOLLOW THE BALL\"",
-      "s037: gift under santa hats, frost/snow/wish, seed 3701, 4 levels 3/3/4/5 hats, answers 1,2,1,4; bonus hat 2"
+      "s037: gift under santa hats, frost/snow/wish, seed 3701, 4 levels 3/3/4/5 hats, answers 1,2,1,4; bonus hat 2",
+      "s044: cookie under party hats, candy/dots/pulse, seed 4401, answers 2,1,2,4+5 (level 4 has two cookies); bonus hats 1 and 5"
     ],
     "races": [
       "maze 15x15 loops .06 speed 7 seed 1591, corners->center, Yellow wins 18.3s (Red 2 steps away), paper/canon"
@@ -349,6 +362,9 @@
     ],
     "pausepick": [
       "your 2027 (animal, lucky snack, superpower, 2027 will bring you)"
+    ],
+    "slowchange": [
+      "s045: street car red->blue, beach sailboat fades, snack shelf donut pink->yellow, night city tower grows; bonus 26 lit windows"
     ]
   },
   "uploads": [
@@ -1363,6 +1379,38 @@
       "produced_at": "2026-12-19",
       "md5": "b162951b1d1d6503275554ea21475313",
       "rerendered_at": "2026-12-22"
+    },
+    {
+      "id": "s044",
+      "video_id": null,
+      "status": "pending",
+      "lang": "en",
+      "produced_at": "2026-12-27",
+      "format": "shellgame",
+      "title": "Follow the Cookie 🍪 Level 4 Hides TWO of Them · Brain Test Day 12",
+      "palette": "candy",
+      "music": "pulse",
+      "voice": "bf_emma",
+      "brain_day": 12,
+      "duration_s": 28.7,
+      "bonus_answer": "hats 1 and 5",
+      "md5": "3cec50728e7a2ceb72a173638c1d8047"
+    },
+    {
+      "id": "s045",
+      "video_id": null,
+      "status": "pending",
+      "lang": "en",
+      "produced_at": "2026-12-27",
+      "format": "slowchange",
+      "title": "One Thing Is Slowly Changing 👀 Can You Catch It? · Brain Test Day 13",
+      "palette": "neon",
+      "music": "tension",
+      "voice": "am_liam",
+      "brain_day": 13,
+      "duration_s": 26.4,
+      "bonus_answer": "26 windows",
+      "md5": "b8314091d97be34f077e22d0a8d896f2"
     }
   ],
   "note": "5 Aralık: kanal sadece İngilizce (kullanıcı). Anlık paylaşım; üretim 06:07, paylaşım 13/16/19/22/01/04.",
@@ -1844,6 +1892,12 @@
       "subs": 17,
       "subs_goal": 1000,
       "channel_views_total": 30743,
+      "shorts_goal_90d": 10000000
+    },
+    "progress_2026_12_27": {
+      "subs": 20,
+      "subs_goal": 1000,
+      "channel_views_total": 33875,
       "shorts_goal_90d": 10000000
     }
   },

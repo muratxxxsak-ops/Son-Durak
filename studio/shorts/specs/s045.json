@@ -1,0 +1,68 @@
+{
+  "id": "s045",
+  "format": "slowchange",
+  "voice": "am_liam",
+  "palette": "neon",
+  "music": "tension",
+  "seed": 4501,
+  "bg_style": "dots",
+  "brain_day": 13,
+  "prev_bonus": "hats 1 and 5",
+  "lang": "en",
+  "rate": "+10%",
+  "category_id": "24",
+  "levels_mode": true,
+  "squad_invite": true,
+  "sub_y": 1785,
+  "strip_y": 1785,
+  "sub_text": "New brain test every day",
+  "title": "One Thing Is Slowly Changing 👀 Can You Catch It? · Brain Test Day 13",
+  "hook_big": "1 THING IS CHANGING",
+  "hook_say": "One thing is slowly changing.",
+  "strip_first": [
+    "What is changing?",
+    "Comment how many you caught /4!"
+  ],
+  "rounds": [
+    {
+      "label": "LEVEL 1",
+      "task": "EASY",
+      "say": "",
+      "scene": "street",
+      "time": 4.0
+    },
+    {
+      "label": "LEVEL 2",
+      "task": "TRICKY",
+      "say": "Level two.",
+      "scene": "beach",
+      "time": 4.4
+    },
+    {
+      "label": "LEVEL 3",
+      "task": "HARD",
+      "say": "Level three.",
+      "scene": "shelf",
+      "time": 4.8
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "EVIL",
+      "say": "Level four. Good luck!",
+      "scene": "city",
+      "time": 5.2
+    }
+  ],
+  "bonus_text": "BONUS: How many windows are lit in Level 4?",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nFour pictures. In each one, a single thing changes very slowly while you watch. Can you catch it before the timer ends? Comment your score /4!\nSubscribe so you never miss a brain test 🔔\n\nSlow changes are easy to miss even when you look for them. Psychologists call it change blindness.\n\nBONUS: how many windows are lit in Level 4? The answer comes in the next Brain Test.\n\n#changeblindness #braintest #eyetest #spotthedifference",
+  "tags": [
+    "change blindness",
+    "spot the change",
+    "spot the difference",
+    "observation test",
+    "eye test",
+    "brain test",
+    "attention test",
+    "shorts"
+  ]
+}

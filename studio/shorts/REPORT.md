@@ -1,5 +1,19 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2026-12-27 (pazar sabah üretimi)
+- **Dün paylaşılan (26 Aralık, kendi API'miz, herkese açık; ölçüm 06:10 TR):** 18:59 s040 where "Where Does a Butterfly Taste?" (Day 8): ~11 saatte 905 izlenme, 3 beğeni · 22:59 s027 splitball yarış #11: ~7 saatte 539 izlenme, 1 beğeni (aynı saat ölçümlerinin en düşüğü; öncekiler 851–1.425).
+- **Kuyruk dışı videolar (bu görevler yüklemedi):** 26 Aralık 09:00 parmak kırışması 1.094 / 3 beğeni · 11:00 donan kurbağa 569 / 1 · 21:00 Jüpiter 619 / 7. İki tanesi gizli. Kanal dün 5 video aldı. Son iki günde video başına izlenme düşük; Noel dönemi, format ve sıklık etkisi ayrılamıyor. Kendi sıklığımız günde 2'de kaldı.
+- **Abone:** 20 / 1.000 (dün 17). Analytics 24 Aralık'a kadar: son 7 tam gün (18–24 Aralık) +13 / −8. Kanal toplam izlenme 33.875.
+- **Abone/1.000 izlenme (72 saatten eski):** shellgame 2,28 · plinko 1,89 (az izlenme) · **ghost 1,79 (ilk kez skorda)** · territory 1,47 · oddone 1,00 · spotdiff 0,85 · illusion 0,72 · escape, marblerace, lastball, sumo, shadow, tangle 0. Örnekler küçük (format başına 0–8 abone).
+- **En iyi:** s036 oddone 2.223 (son hafta), s006 oddone 3.076 (ömür boyu). s037 shellgame 14 yorumla (yanıtlar dahil) en çok yorum alan video. **Zayıf:** s027 yarış.
+- **Yeni 2 video:**
+  - s044 shellgame, **iki kurabiye varyantı** "Follow the Cookie 🍪 Level 4 Hides TWO of Them" · Day 12 · 4 seviye (3, 3, 4, 5 şapka) · 28,7 sn · bf_emma · cevaplar 2, 1, 2, 4+5 · bonus cevabı hats 1 and 5. Gerekçe: en iyi abone oranı ve en çok yorum bu formatta. Kontrolde kurabiyenin kapalı şapkanın arkasından göründüğü bulundu ve düzeltildi.
+  - s045 **slowchange (YENİ FORMAT)** "One Thing Is Slowly Changing 👀" · Day 13 · 4 sahne (sokak, plaj, atıştırmalık rafı, gece şehri; hepsi kendi çizimimiz, `formats/slowchange.py`) · 26,4 sn · am_liam · bonus cevabı 26 windows (piksel sayımıyla doğrulandı). Gerekçe: dil gerektirmiyor, kaçıran izleyici yeniden izliyor (varsayım, ölçülecek).
+- **Karışım:** yeni yarış üretilmedi; kuyruktaki son iki yarış s030 ve s032. Onlardan sonra yarışlara ara veriliyor, 72 saatlik s026/s027 verisi aksini göstermezse.
+- **Kuyruk (8):** s041 Day 9 (27 Ara 19:00) → s039 Day 10 (23:00) → s042 2027 (28 Ara 19:00) → s030 yarış #12 (23:00) → s043 Day 11 (29 Ara 19:00) → s032 yarış #13 (23:00) → s044 Day 12 (30 Ara 19:00) → s045 Day 13 (23:00). Yeniler check_unique OK.
+- **Snack Squad:** listede ad yok, karşılama şeridi konmadı.
+- **Yarına not:** Day 14 için prev_bonus "26 windows". s042 ve s043'ü 1 Ocak'ın sonrasına kaydırma.
+
 ## 2026-12-26 (cumartesi sabah üretimi)
 - **Dün paylaşılan (25 Aralık, kendi API'miz, herkese açık; ölçüm 06:15 TR):** 18:59 s038 vanish "One of These Will Vanish" (Day 6): ~11 saatte 903 izlenme, 4 beğeni · 22:59 s014 stroop "Say the COLOR" (Day 7): ~7 saatte 936 izlenme, 3 beğeni. 22–24 Aralık'ın aynı saat ölçümleri 851–1.576 idi; Noel günü alt sınırda kaldı.
 - **Kuyruk dışı videolar (bu görevler yüklemedi, repoda kaydı yok):** 25 Aralık 21:00 "A Day on Venus" 963 izlenme / 12 beğeni (~9 saat) · 24 Aralık balık videosu 1.437 / 26 beğeni / 7 yorum. Bugün 09:00 ve 11:00 TR için iki tane daha zamanlanmış (parmak kırışması, donan kurbağa). Kanal bugün fiilen 4 video alacak, bu yüzden kendi sıklığımız günde 2'de kaldı.
