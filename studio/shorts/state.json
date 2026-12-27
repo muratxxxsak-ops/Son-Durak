@@ -1254,8 +1254,8 @@
     },
     {
       "id": "s041",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "0LYWs6NUEoE",
+      "status": "published",
       "format": "ghost",
       "lang": "en",
       "title": "Pause and the Animal Disappears 🐘 Can You See All 5? · Brain Test Day 9",
@@ -1274,7 +1274,9 @@
         "cat",
         "elephant"
       ],
-      "bonus_answer": "18 legs"
+      "bonus_answer": "18 legs",
+      "published_at": "2026-12-27T18:59+03:00",
+      "upload_via": "api"
     },
     {
       "id": "s039",
@@ -1903,8 +1905,8 @@
       "shorts_goal_90d": 10000000
     }
   },
-  "brain_day": 9,
-  "bonus_pending": "3 hearts",
+  "brain_day": 10,
+  "bonus_pending": "18 legs",
   "note_2026_12_21_plan": "Kullanıcı onayı: tek merkez (bu proje), abone odaklı kurallar GROWTH.md §A–§F, uzun video durduruldu, yorumlara sadece yorum görevi cevap verir.",
   "squad": [],
   "note_2026_12_22_rerender": true
