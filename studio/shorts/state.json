@@ -1347,8 +1347,8 @@
     },
     {
       "id": "s042",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "cyHnGV06w2o",
+      "status": "published",
       "format": "pausepick",
       "lang": "en",
       "title": "Pause to Reveal Your 2027 🎆 Comment All 4 Results!",
@@ -1359,7 +1359,9 @@
       "seed_used": 4201,
       "produced_at": "2026-12-26",
       "duration_s": 19.4,
-      "note": "Yılbaşı: 1 Ocak öncesi yayınlanmalı"
+      "note": "Yılbaşı: 1 Ocak öncesi yayınlanmalı",
+      "published_at": "2026-12-28T18:59+03:00",
+      "upload_via": "api"
     },
     {
       "id": "s030",
