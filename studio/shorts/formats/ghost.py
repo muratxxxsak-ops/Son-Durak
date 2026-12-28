@@ -19,6 +19,7 @@ STEP = 2                 # frames per grain step
 def answers(spec):
     r = random.Random(spec.get('seed', 1)); out = []
     for rd in spec['rounds']:
+        if rd.get('letter'): out.append(rd['letter']); continue
         if rd.get('shape'): out.append(rd['shape']); continue
         while True:
             ds = r.sample('123456789', int(rd['digits'])); v = int(''.join(ds))
@@ -33,8 +34,22 @@ def build(spec):
         segs.append(dict(kind='reveal', ri=i, say=f'{said(A[i])}!', delay=0.05, min=2.0 if i == n - 1 else 1.15, pad=0.15))
     return segs
 
+def is_letter(v):
+    return isinstance(v, str) and len(v) == 1
+
+def letter_tiles(ctx, d, ri, revealed, t, lt):
+    """28 Dec variant (rounds with 'letter'): found letters collect in a row; together they unscramble into a secret word."""
+    n = len(ctx.ans); w, gap = 96, 18; x = W / 2 - (n * w + (n - 1) * gap) / 2; y = 1594
+    for k in range(n):
+        on = k < ri or (k == ri and revealed); now = k == ri
+        g = 8 * math.exp(-lt * 7) if now and revealed else 0
+        d.rounded_rectangle((x - g, y - g, x + w + g, y + w + g), radius=18, fill=(255, 255, 255) if on else (40, 24, 60), outline=(255, 214, 10) if now else (255, 255, 255), width=6)
+        d.text((x + w / 2, y + w / 2), ctx.ans[k] if on else '?', font=font('archivo', 62), fill=(30, 20, 50) if on else (170, 150, 200), anchor='mm')
+        x += w + gap
+
 def said(v):
     """'cat' -> 'A cat', 'elephant' -> 'An elephant', numbers stay as they are"""
+    if is_letter(v): return 'The letter ' + v
     return str(v) if not isinstance(v, str) else ('An ' if v[0] in 'aeiou' else 'A ') + v
 
 def shape_mask(kind):
@@ -71,7 +86,7 @@ def digit_mask(v):
     return np.asarray(im) > 127
 
 def setup(ctx):
-    ctx.ans = answers(ctx.spec); ctx.masks = [shape_mask(v) if isinstance(v, str) else digit_mask(v) for v in ctx.ans]; ctx.grains = []
+    ctx.ans = answers(ctx.spec); ctx.masks = [shape_mask(v) if isinstance(v, str) and not is_letter(v) else digit_mask(v) for v in ctx.ans]; ctx.grains = []
     for i, rd in enumerate(ctx.spec['rounds']):
         r = np.random.RandomState(ctx.spec.get('seed', 1) * 7 + i)
         ctx.grains.append((r.rand(N, N) < 0.5, r.rand(N, N) < 0.5))
@@ -118,14 +133,15 @@ def draw(ctx, t):
         sp = text_sprite(text, 'anton', size, pal['acc'], 12, auto_stroke(pal['acc'])); scaled_paste(im, sp, W / 2, 335, sc, maxw=780)
     cy = BY + S + 105
     if s['kind'] == 'timer':
-        headline(level_headline(spec, ri, 'WHAT ANIMAL?' if isinstance(ctx.ans[ri], str) else 'WHAT NUMBER?'), 96, level_pop(spec, lt)); d = ImageDraw.Draw(im)
+        headline(level_headline(spec, ri, 'WHAT LETTER?' if is_letter(ctx.ans[ri]) else 'WHAT ANIMAL?' if isinstance(ctx.ans[ri], str) else 'WHAT NUMBER?'), 96, level_pop(spec, lt)); d = ImageDraw.Draw(im)
         T = s['end'] - s['start']; rem = T - lt
         d.ellipse((W / 2 - 88, cy - 88, W / 2 + 88, cy + 88), fill=mix(pal['bg1'], (0, 0, 0), 0.35))
         ring_timer(d, W / 2, cy, 74, rem / T, pal['acc'] if rem > 1.2 else (255, 60, 60), mix(pal['bg1'], (0, 0, 0), 0.1), 16, int(math.ceil(rem)), fill=(255, 255, 255))
-        if not strip_on(ctx, t):
+        if not strip_on(ctx, t) and not is_letter(ctx.ans[ri]):
             d.text((W / 2, 1700), 'Pause = it disappears!', font=font('archivo', 52), fill=pal['fg'], anchor='mm', stroke_width=5, stroke_fill=auto_stroke(pal['fg']))
     else:
-        headline(f"IT'S {said(ctx.ans[ri]).upper()}!", 110, 1.0 + 0.18 * math.exp(-lt * 7))
+        headline(f"IT'S '{ctx.ans[ri]}'!" if is_letter(ctx.ans[ri]) else f"IT'S {said(ctx.ans[ri]).upper()}!", 110, 1.0 + 0.18 * math.exp(-lt * 7))
         d = ImageDraw.Draw(im)
         d.text((W / 2, cy), 'DID YOU SEE IT?', font=font('anton', 84), fill=pal['fg'], anchor='mm', stroke_width=6, stroke_fill=auto_stroke(pal['fg']))
+    if is_letter(ctx.ans[ri]): letter_tiles(ctx, d, ri, s['kind'] == 'reveal', t, lt)
     return im

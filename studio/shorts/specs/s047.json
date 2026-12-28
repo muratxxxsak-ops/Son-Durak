@@ -1,0 +1,80 @@
+{
+  "id": "s047",
+  "format": "dotmotion",
+  "voice": "bm_daniel",
+  "palette": "ocean",
+  "music": "chill",
+  "seed": 4701,
+  "bg_style": "rays",
+  "brain_day": 15,
+  "prev_bonus": "PARTY",
+  "lang": "en",
+  "rate": "+10%",
+  "category_id": "24",
+  "levels_mode": true,
+  "squad_invite": true,
+  "sub_text": "New brain test every day",
+  "sub_y": 1785,
+  "strip_y": 1785,
+  "title": "Just Dots… Until They Move 👀 What Do You See? · Brain Test Day 15",
+  "hook_big": "WHAT ARE THESE DOTS?",
+  "hook_say": "Just dots, until they move.",
+  "strip_first": [
+    "What do you see?",
+    "Comment your score /5!"
+  ],
+  "bonus_text": "BONUS: How many dots were in Level 1?",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nEvery picture here is only a handful of white dots. Pause it and there is nothing to see. Let it move and your brain builds the rest. Comment your score /5!\nSubscribe so you never miss a brain test 🔔\n\nScientists call this biological motion: a few moving points are enough for us to recognize a living thing.\n\nBONUS: how many dots were in Level 1? The answer comes in the next Brain Test.\n\n#opticalillusion #braintest #eyetest #perception",
+  "tags": [
+    "moving dots",
+    "biological motion",
+    "optical illusion",
+    "what do you see",
+    "perception test",
+    "brain test",
+    "eye test",
+    "shorts"
+  ],
+  "rounds": [
+    {
+      "label": "LEVEL 1",
+      "task": "EASY",
+      "say": "",
+      "fig": "walker",
+      "noise": 0,
+      "time": 3.0
+    },
+    {
+      "label": "LEVEL 2",
+      "task": "TRICKY",
+      "say": "Level two.",
+      "fig": "bird",
+      "noise": 0,
+      "time": 2.6
+    },
+    {
+      "label": "LEVEL 3",
+      "task": "HARD",
+      "say": "Level three.",
+      "fig": "cyclist",
+      "noise": 0,
+      "time": 2.8
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "EVIL",
+      "say": "Level four.",
+      "fig": "dog",
+      "noise": 5,
+      "time": 3.2
+    },
+    {
+      "label": "LEVEL 5",
+      "task": "IMPOSSIBLE",
+      "say": "Level five. Good luck!",
+      "fig": "rope",
+      "noise": 14,
+      "time": 3.8
+    }
+  ]
+}

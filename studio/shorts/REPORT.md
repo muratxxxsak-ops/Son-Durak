@@ -1,5 +1,19 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2026-12-28 (pazartesi sabah üretimi)
+- **Dün paylaşılan (27 Aralık, kendi API'miz, herkese açık; ölçüm 06:15 TR):** 18:59 s041 ghost "Pause and the Animal Disappears" (Day 9): ~11 saatte **1.529 izlenme, 19 beğeni** · 22:58 s039 oddone "Spot the Odd Animal" (Day 10): ~7 saatte 1.068 izlenme, 5 beğeni. İkisi de 25–26 Aralık videolarının aynı saat ölçümlerinden (539–936) yüksek.
+- **Kuyruk dışı videolar (bu görevler yüklemedi):** 27 Aralık denizanası 897 / 9 beğeni · Ay uzaklaşıyor 956 / 16 · zıplama 846 / 8. Kanalda ayrıca gizli duran videolar var. Kanal dün 5 video aldı, bu yüzden kendi sıklığımız günde 2'de kaldı.
+- **Abone:** 28 / 1.000 (dün 20). Artışın hangi videodan geldiği henüz bilinmiyor (analytics 25 Aralık'a kadar). Son 7 tam gün (19–25 Aralık) +14 / −7. Kanal toplam izlenme 38.281.
+- **Abone/1.000 izlenme (72 saatten eski):** plinko 1,89 (az izlenme) · shellgame 1,50 · territory 1,47 · ghost 1,20 (analytics 3 aboneyi 2'ye düzeltti) · oddone 1,00 · spotdiff 0,85 · illusion 0,72 · growball, escape, marblerace, lastball, sumo, shadow, tangle 0. Örnekler küçük (format başına 0–8 abone).
+- **En iyi:** s036 oddone 2.228 (son hafta), s006 oddone 3.079 (ömür boyu). **Zayıf:** s027 yarış ~31 saatte 669, s040 where ~35 saatte 951.
+- **Haftalık kontrol (pazartesi):** ghost'un iki videosu da 19 beğeni aldı ve ilk saatleri güçlü; oddone izlenmede lider. s026 ve s027 yarışları zayıf, yarışlara ara sürüyor. ABD artık en büyük ülke (12–25 Aralık: ABD 11.513, Almanya 4.020, Japonya 1.121). Trend taraması yeni bulmaca türü göstermedi (PLAN.md).
+- **Yeni 2 video:**
+  - s046 **ghost, gizli kelime varyantı** "5 Hidden Letters Make a Secret Word 🤫" · Day 14 · 5 harf (T R Y A P), bulunan harfler altta birikir, kelime videoda söylenmez · 23,0 sn · af_bella · bonus cevabı PARTY. Render edilmiş videoda hareket analizi 5 harfi de %99 doğrulukla çıkarıyor. Gerekçe: ghost iyi gidiyor; tek kelimelik cevap yorum için kolay.
+  - s047 **dotmotion (YENİ FORMAT)** "Just Dots… Until They Move 👀" · Day 15 · 5 seviye (yürüyen insan, kuş, bisikletli, köpek, ip atlayan) · 24,8 sn · bm_daniel · bonus cevabı 11 dots (koddan sayıldı). Gerekçe: ghost gibi "sadece hareketle görünür", dil gerektirmiyor.
+- **Kuyruk (8):** s042 2027 (28 Ara 19:00) → s030 yarış #12 (23:00) → s043 Day 11 (29 Ara 19:00) → s044 Day 12 (23:00) → s045 Day 13 (30 Ara 19:00) → s032 yarış #13 (23:00) → s046 Day 14 (31 Ara 19:00) → s047 Day 15 (23:00). Hepsi check_unique OK. s032, Brain Test videoları daha önce çıksın diye geri alındı; Day sırası değişmedi.
+- **Snack Squad:** listede ad yok, karşılama şeridi konmadı.
+- **Yarına not:** Day 16 için prev_bonus "11 dots". s042, s043 ve s046 yılbaşı için; 1 Ocak'ın sonrasına kaydırma. s046 ile s047 aynı aileden ve art arda; aralarına Day numarası bozulmadan yalnızca numarasız video girebilir.
+
 ## 2026-12-27 (pazar sabah üretimi)
 - **Dün paylaşılan (26 Aralık, kendi API'miz, herkese açık; ölçüm 06:10 TR):** 18:59 s040 where "Where Does a Butterfly Taste?" (Day 8): ~11 saatte 905 izlenme, 3 beğeni · 22:59 s027 splitball yarış #11: ~7 saatte 539 izlenme, 1 beğeni (aynı saat ölçümlerinin en düşüğü; öncekiler 851–1.425).
 - **Kuyruk dışı videolar (bu görevler yüklemedi):** 26 Aralık 09:00 parmak kırışması 1.094 / 3 beğeni · 11:00 donan kurbağa 569 / 1 · 21:00 Jüpiter 619 / 7. İki tanesi gizli. Kanal dün 5 video aldı. Son iki günde video başına izlenme düşük; Noel dönemi, format ve sıklık etkisi ayrılamıyor. Kendi sıklığımız günde 2'de kaldı.

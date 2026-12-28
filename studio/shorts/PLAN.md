@@ -64,6 +64,8 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 | `vanish` | Göz/dikkat ailesi, yeni format: "One of These Will Vanish" hafıza oyunu — çizilmiş nesneler gösterilir, hediye paketi kapısı kapanıp açılır, biri kaybolur; ilk seviyelerde yerinde "?" kalır, `shuffle: true` seviyelerde hepsi yer değiştirir; kaybolan nesne spec'te (`gone`), dizilim tohumdan; bonus: karışmadan önce sol üstte ne vardı (24 Aralık) | 25–28 sn | EN |
 | `where` | Göz/dikkat ailesi, yeni format: "Where Does a Butterfly Taste?" — seviye başına çizilmiş bir hayvan, 3 işaretli vücut bölgesi (A/B/C), şaşırtıcı ama doğru cevap; bilgiler `formats/where.py → ANIMALS` içinde, yeni hayvan eklemeden önce kaynakla doğrulanır (25 Aralık) | 20–24 sn | EN |
 | `pausepick` | "Durdur ve kartını çek" oyunu: "Pause to Reveal Your 2027" — her turda kartlar saniyede ~7 kez değişir, izleyici durdurup sonucunu yorumlar; desteler tohumla karıştırılır, sabit kart zemini (tam ekran yanıp sönme yok) (26 Aralık) | 18–22 sn | EN |
+| `slowchange` | Göz/dikkat: "One Thing Is Slowly Changing" — çizilmiş sahnede tek şey yavaşça değişir, cevapta BEFORE/NOW (27 Aralık) | 24–28 sn | EN |
+| `dotmotion` | Göz/dikkat: "Just Dots… Until They Move" — yalnızca eklem noktaları çizilen figürler (yürüyen insan, kuş, bisikletli, köpek, ip atlayan); durunca nokta yığını, hareket edince tanınır; zor seviyelerde yem noktalar; cevapta gövde çizilir. Hareket tamamen `FIGS` içindeki kendi formüllerimiz (28 Aralık) | 22–26 sn | EN |
 
 **Sıradaki formatlar (her gün en az 1 yeni format ya da büyük varyant eklenecek):**
 - `wyr`: "hangisini seçerdin" oylaması
@@ -74,6 +76,7 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 - `story60`: 60 saniyelik ters köşeli anlatı (illüstrasyonlu)
 - `satisfying2`: farklı fizik simülasyonları (yükselen toplar, domino, sarkaçlar)
 - `timer`: "10.00'da durdur" refleks oyunu
+- (28 Aralık haftalık tarama: 2027 trend yazıları yeni bir bulmaca türü göstermiyor; öne çıkan ortak nokta seriler ve tekrar eden karakterler) Adaylar: `dotmotion` ikinci seti (at, yılan, dans, basketbol), `ghost` gizli kelime 2, `timer`, `count` üçgen
 - (21 Aralık haftalık tarama: genel Shorts trend listeleri yeni bir bulmaca türü öne çıkarmadı; "eyes only / no fingers" tarzı takip bulmacaları ve skor yazdıran meydan okumalar sürüyor) Adaylar: `timer` (10.00'da durdur), `count` üçgen varyantı, `gates`; `tangle` yapıldı
 - (14 Aralık haftalık tarama: misket/düşen top videoları 2026'da da "izlemeden duramama" türü olarak öne çıkıyor) Color Race adayları: `gates` (dönen kapılardan geçen eleme hunisi); `splitball` ve `maze` yapıldı
 

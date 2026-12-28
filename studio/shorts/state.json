@@ -7,7 +7,7 @@
     "19:00",
     "23:00"
   ],
-  "next_id": 46,
+  "next_id": 48,
   "formats": [
     "quiz",
     "escape",
@@ -37,10 +37,11 @@
     "vanish",
     "where",
     "pausepick",
-    "slowchange"
+    "slowchange",
+    "dotmotion"
   ],
   "format_scores": {
-    "_note": "2026-12-27 sabah. Sadece 72 saatten eski videolar (GROWTH §E). Kaynak: yt_api.py. subs_per_1000 = ana metrik.",
+    "_note": "2026-12-28 sabah. Sadece 72 saatten eski videolar (GROWTH §E). Kaynak: yt_api.py. subs_per_1000 = ana metrik.",
     "chat": {
       "videos": 1,
       "avg_views": 12,
@@ -185,15 +186,15 @@
       "note": "s024 1363"
     },
     "shellgame": {
-      "videos": 1,
-      "avg_views": 1319,
-      "likes": 8,
-      "comments": 4,
-      "engaged_ratio": 0.47,
-      "avg_view_pct": 81.6,
-      "subs_gained": 3,
-      "subs_per_1000": 2.27,
-      "note": "s031 1319"
+      "videos": 2,
+      "avg_views": 1332,
+      "likes": 15,
+      "comments": 18,
+      "engaged_ratio": 0.52,
+      "avg_view_pct": 76.6,
+      "subs_gained": 4,
+      "subs_per_1000": 1.5,
+      "note": "s031 1326 · s037 1337"
     },
     "shadow": {
       "videos": 1,
@@ -219,17 +220,28 @@
     },
     "ghost": {
       "videos": 1,
-      "avg_views": 1673,
+      "avg_views": 1664,
       "likes": 19,
       "comments": 2,
       "engaged_ratio": 0.51,
       "avg_view_pct": 92.4,
-      "subs_gained": 3,
-      "subs_per_1000": 1.79,
-      "note": "s035 1673"
+      "subs_gained": 2,
+      "subs_per_1000": 1.2,
+      "note": "s035 1664 (analytics kazanılan aboneyi 3 -> 2 düzeltti)"
+    },
+    "growball": {
+      "videos": 1,
+      "avg_views": 999,
+      "likes": 4,
+      "comments": 2,
+      "engaged_ratio": 0.49,
+      "avg_view_pct": 85.4,
+      "subs_gained": 0,
+      "subs_per_1000": 0.0,
+      "note": "s026 999"
     }
   },
-  "last_new_format_date": "2026-12-27",
+  "last_new_format_date": "2026-12-28",
   "used": {
     "quiz_questions": [
       "Vücudun en büyük organı (deri)",
@@ -347,7 +359,8 @@
       "s034 yeniden: 4 seviye C,B,A,B; bonus 22 kesişim"
     ],
     "ghost": [
-      "numbers 4, 46, 37, 593, 548 (seed 3501, sum 1228), hook \"Pause = it vanishes\""
+      "numbers 4, 46, 37, 593, 548 (seed 3501, sum 1228), hook \"Pause = it vanishes\"",
+      "s046: letters T R Y A P (seed 4601), secret word PARTY"
     ],
     "vanish": [
       "s038: xmas objects, seed 3801, 4/6/8/12 items, gone bell/mitten/mug/flake; bonus the mitten"
@@ -365,6 +378,9 @@
     ],
     "slowchange": [
       "s045: street car red->blue, beach sailboat fades, snack shelf donut pink->yellow, night city tower grows; bonus 26 lit windows"
+    ],
+    "dotmotion": [
+      "s047: walker 11 dots, bird, cyclist, dog +5 decoys, jumping rope +14 decoys (seed 4701); bonus 11 dots"
     ]
   },
   "uploads": [
@@ -1055,10 +1071,10 @@
       "published_at": "2026-12-23T18:59+03:00",
       "upload_via": "api",
       "stats": {
-        "views": 2222,
+        "views": 2228,
         "likes": 13,
         "comments": 2,
-        "measured_at": "2026-12-26T06:15+03:00"
+        "measured_at": "2026-12-28T06:15+03:00"
       }
     },
     {
@@ -1088,10 +1104,10 @@
       "published_at": "2026-12-23T22:59+03:00",
       "upload_via": "api",
       "stats": {
-        "views": 1661,
+        "views": 1664,
         "likes": 19,
         "comments": 2,
-        "measured_at": "2026-12-26T06:15+03:00"
+        "measured_at": "2026-12-28T06:15+03:00"
       }
     },
     {
@@ -1119,10 +1135,10 @@
       "published_at": "2026-12-24T18:59+03:00",
       "upload_via": "api",
       "stats": {
-        "views": 1117,
-        "likes": 5,
+        "views": 1337,
+        "likes": 6,
         "comments": 14,
-        "measured_at": "2026-12-26T06:15+03:00"
+        "measured_at": "2026-12-28T06:15+03:00"
       }
     },
     {
@@ -1145,10 +1161,10 @@
       "published_at": "2026-12-24T22:59+03:00",
       "upload_via": "api",
       "stats": {
-        "views": 963,
-        "likes": 3,
+        "views": 999,
+        "likes": 4,
         "comments": 2,
-        "measured_at": "2026-12-26T06:15+03:00"
+        "measured_at": "2026-12-28T06:15+03:00"
       }
     },
     {
@@ -1176,10 +1192,10 @@
       "published_at": "2026-12-25T18:59+03:00",
       "upload_via": "api",
       "stats": {
-        "views": 903,
-        "likes": 4,
+        "views": 1056,
+        "likes": 5,
         "comments": 0,
-        "measured_at": "2026-12-26T06:15+03:00"
+        "measured_at": "2026-12-28T06:15+03:00"
       }
     },
     {
@@ -1201,10 +1217,10 @@
       "published_at": "2026-12-25T22:59+03:00",
       "upload_via": "api",
       "stats": {
-        "views": 936,
-        "likes": 3,
+        "views": 953,
+        "likes": 4,
         "comments": 0,
-        "measured_at": "2026-12-26T06:15+03:00"
+        "measured_at": "2026-12-28T06:15+03:00"
       }
     },
     {
@@ -1230,7 +1246,13 @@
       ],
       "bonus_answer": "3 hearts",
       "published_at": "2026-12-26T18:59+03:00",
-      "upload_via": "api"
+      "upload_via": "api",
+      "stats": {
+        "views": 951,
+        "likes": 4,
+        "comments": 0,
+        "measured_at": "2026-12-28T06:15+03:00"
+      }
     },
     {
       "id": "s027",
@@ -1250,7 +1272,13 @@
       "md5": "3a6233b448f817bf1121ca0832f1ebfd",
       "rerendered_at": "2026-12-22",
       "published_at": "2026-12-26T22:59+03:00",
-      "upload_via": "api"
+      "upload_via": "api",
+      "stats": {
+        "views": 669,
+        "likes": 2,
+        "comments": 0,
+        "measured_at": "2026-12-28T06:15+03:00"
+      }
     },
     {
       "id": "s041",
@@ -1276,7 +1304,13 @@
       ],
       "bonus_answer": "18 legs",
       "published_at": "2026-12-27T18:59+03:00",
-      "upload_via": "api"
+      "upload_via": "api",
+      "stats": {
+        "views": 1529,
+        "likes": 19,
+        "comments": 2,
+        "measured_at": "2026-12-28T06:15+03:00"
+      }
     },
     {
       "id": "s039",
@@ -1303,7 +1337,13 @@
       "duration_s": 25.8,
       "rerendered_at": "2026-12-25",
       "published_at": "2026-12-27T22:58+03:00",
-      "upload_via": "api"
+      "upload_via": "api",
+      "stats": {
+        "views": 1068,
+        "likes": 5,
+        "comments": 0,
+        "measured_at": "2026-12-28T06:15+03:00"
+      }
     },
     {
       "id": "s042",
@@ -1367,24 +1407,6 @@
       "note": "Yılbaşı: 1 Ocak öncesi yayınlanmalı"
     },
     {
-      "id": "s032",
-      "video_id": null,
-      "status": "pending",
-      "format": "maze",
-      "lang": "en",
-      "title": "Maze Race: Which Color Reaches the Center First? · Color Race #13",
-      "palette": "paper",
-      "music": "none",
-      "voice": "am_echo",
-      "race_no": 13,
-      "seed_used": 1591,
-      "winner": "Yellow",
-      "duration_s": 19.8,
-      "produced_at": "2026-12-19",
-      "md5": "b162951b1d1d6503275554ea21475313",
-      "rerendered_at": "2026-12-22"
-    },
-    {
       "id": "s044",
       "video_id": null,
       "status": "pending",
@@ -1415,6 +1437,73 @@
       "duration_s": 26.4,
       "bonus_answer": "26 windows",
       "md5": "b8314091d97be34f077e22d0a8d896f2"
+    },
+    {
+      "id": "s032",
+      "video_id": null,
+      "status": "pending",
+      "format": "maze",
+      "lang": "en",
+      "title": "Maze Race: Which Color Reaches the Center First? · Color Race #13",
+      "palette": "paper",
+      "music": "none",
+      "voice": "am_echo",
+      "race_no": 13,
+      "seed_used": 1591,
+      "winner": "Yellow",
+      "duration_s": 19.8,
+      "produced_at": "2026-12-19",
+      "md5": "b162951b1d1d6503275554ea21475313",
+      "rerendered_at": "2026-12-22"
+    },
+    {
+      "id": "s046",
+      "video_id": null,
+      "status": "pending",
+      "lang": "en",
+      "produced_at": "2026-12-28",
+      "format": "ghost",
+      "title": "5 Hidden Letters Make a Secret Word 🤫 Pause = Gone · Brain Test Day 14",
+      "palette": "sunset",
+      "music": "pulse",
+      "voice": "af_bella",
+      "seed_used": 4601,
+      "brain_day": 14,
+      "answers": [
+        "T",
+        "R",
+        "Y",
+        "A",
+        "P"
+      ],
+      "bonus_answer": "PARTY",
+      "duration_s": 23.0,
+      "note": "Yılbaşı gecesi (31 Aralık) için",
+      "md5": "cf8453f9cd8f1b6ecb73b05548a6f1f0"
+    },
+    {
+      "id": "s047",
+      "video_id": null,
+      "status": "pending",
+      "lang": "en",
+      "produced_at": "2026-12-28",
+      "format": "dotmotion",
+      "title": "Just Dots… Until They Move 👀 What Do You See? · Brain Test Day 15",
+      "palette": "ocean",
+      "music": "chill",
+      "voice": "bm_daniel",
+      "seed_used": 4701,
+      "brain_day": 15,
+      "answers": [
+        "walking",
+        "bird",
+        "cyclist",
+        "dog",
+        "jumping rope"
+      ],
+      "bonus_answer": "11 dots",
+      "duration_s": 24.8,
+      "md5": "fe4e27b966f4e1c0b144f30e12349d51"
     }
   ],
   "note": "5 Aralık: kanal sadece İngilizce (kullanıcı). Anlık paylaşım; üretim 06:07, paylaşım 13/16/19/22/01/04.",
@@ -1909,6 +1998,13 @@
       "subs": 20,
       "subs_goal": 1000,
       "channel_views_total": 33875,
+      "shorts_goal_90d": 10000000
+    },
+    "progress_2026_12_28": {
+      "subs": 28,
+      "subs_goal": 1000,
+      "channel_views": 38281,
+      "last_7_full_days": "19-25 Aralık: +14 / -7",
       "shorts_goal_90d": 10000000
     }
   },

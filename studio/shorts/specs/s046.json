@@ -1,0 +1,142 @@
+{
+  "id": "s046",
+  "format": "ghost",
+  "voice": "af_bella",
+  "palette": "sunset",
+  "music": "pulse",
+  "seed": 4601,
+  "bg_style": "grid",
+  "brain_day": 14,
+  "prev_bonus": "26 windows",
+  "lang": "en",
+  "rate": "+10%",
+  "category_id": "24",
+  "levels_mode": true,
+  "squad_invite": true,
+  "sub_text": "New brain test every day",
+  "sub_y": 1785,
+  "strip_y": 1785,
+  "title": "5 Hidden Letters Make a Secret Word 🤫 Pause = Gone · Brain Test Day 14",
+  "hook_big": "FIND THE SECRET WORD",
+  "hook_say": "Five letters. One secret word!",
+  "strip_first": [
+    "Pause = the letter disappears!",
+    "Comment the secret word"
+  ],
+  "rounds": [
+    {
+      "label": "LEVEL 1",
+      "task": "EASY",
+      "say": "",
+      "move": [
+        0,
+        1
+      ],
+      "bg": [
+        0,
+        0
+      ],
+      "snow": 0,
+      "time": 3.2,
+      "letter": "T"
+    },
+    {
+      "label": "LEVEL 2",
+      "task": "TRICKY",
+      "say": "Level two.",
+      "move": [
+        0,
+        1
+      ],
+      "bg": [
+        0,
+        0
+      ],
+      "snow": 0.08,
+      "time": 2.8,
+      "letter": "R"
+    },
+    {
+      "label": "LEVEL 3",
+      "task": "HARD",
+      "say": "Level three.",
+      "move": [
+        1,
+        0
+      ],
+      "bg": [
+        0,
+        1
+      ],
+      "snow": 0.1,
+      "time": 3.0,
+      "letter": "Y"
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "EVIL",
+      "say": "Level four.",
+      "move": [
+        0,
+        -1
+      ],
+      "bg": [
+        1,
+        0
+      ],
+      "snow": 0.14,
+      "time": 3.4,
+      "letter": "A"
+    },
+    {
+      "label": "LEVEL 5",
+      "task": "IMPOSSIBLE",
+      "say": "Last letter!",
+      "move": [
+        1,
+        0
+      ],
+      "bg": [
+        0,
+        0
+      ],
+      "snow": 0.26,
+      "time": 4.0,
+      "letter": "P"
+    }
+  ],
+  "grain": {
+    "dark": [
+      70,
+      30,
+      84
+    ],
+    "light": [
+      255,
+      214,
+      180
+    ],
+    "hot_light": [
+      255,
+      250,
+      150
+    ],
+    "hot_dark": [
+      20,
+      120,
+      60
+    ]
+  },
+  "bonus_text": "BONUS: Unscramble the letters. What is the word?",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nFive letters are hidden in pure noise. You only see them while the video is moving: pause it and they are gone. Collect all 5, then unscramble them into one word.\nSubscribe so you never miss a brain test 🔔\n\nWhat is the secret word? Comment it! The answer comes in the next Brain Test.\n\n#opticalillusion #wordpuzzle #braintest #eyetest",
+  "tags": [
+    "hidden letters",
+    "secret word",
+    "optical illusion",
+    "word puzzle",
+    "unscramble",
+    "brain test",
+    "eye test",
+    "shorts"
+  ]
+}
