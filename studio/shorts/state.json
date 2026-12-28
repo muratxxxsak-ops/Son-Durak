@@ -1365,8 +1365,8 @@
     },
     {
       "id": "s030",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "Lr5LHS7JbSA",
+      "status": "published",
       "format": "lavarise",
       "lang": "en",
       "title": "The Lava Is Rising! Last Color Above It Wins · Color Race #12",
@@ -1381,7 +1381,9 @@
       "md5": "4c66c017762037b02a34bb351fe25e56",
       "manual_sent_at": "2026-12-21T19:05+03:00",
       "note": "2 günde kanalda görünmedi, §13 gereği kuyruğa döndü",
-      "rerendered_at": "2026-12-24"
+      "rerendered_at": "2026-12-24",
+      "published_at": "2026-12-28T22:59+03:00",
+      "upload_via": "api"
     },
     {
       "id": "s043",
