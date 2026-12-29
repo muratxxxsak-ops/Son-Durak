@@ -1,0 +1,115 @@
+{
+  "id": "s048",
+  "format": "oddone",
+  "voice": "bf_isabella",
+  "palette": "mint",
+  "music": "happy",
+  "seed": 4801,
+  "bg_style": "blobs",
+  "brain_day": 16,
+  "prev_bonus": "11 dots",
+  "lang": "en",
+  "rate": "+10%",
+  "category_id": "24",
+  "levels_mode": true,
+  "squad_invite": true,
+  "sub_text": "New brain test every day",
+  "sub_y": 1785,
+  "strip_y": 1785,
+  "title": "Find the Odd Donut in 3 Seconds 🍩 Then Try the Cookies · Brain Test Day 16",
+  "hook_big": "FIND THE ODD SNACK",
+  "hook_say": "One snack is different. Go!",
+  "strip_first": [
+    "How many can you find?",
+    "Comment your score /5!"
+  ],
+  "rounds": [
+    {
+      "label": "LEVEL 1",
+      "task": "EASY",
+      "say": "",
+      "sprite": "donut",
+      "cols": 5,
+      "rows": 6,
+      "time": 3.0,
+      "answer": "NO HOLE!",
+      "card": [
+        255,
+        240,
+        214
+      ]
+    },
+    {
+      "label": "LEVEL 2",
+      "task": "TRICKY",
+      "say": "Level two.",
+      "sprite": "pizza",
+      "cols": 6,
+      "rows": 7,
+      "time": 3.2,
+      "answer": "LOST A PEPPERONI!",
+      "card": [
+        222,
+        244,
+        232
+      ]
+    },
+    {
+      "label": "LEVEL 3",
+      "task": "HARD",
+      "say": "Level three.",
+      "sprite": "icecream",
+      "cols": 7,
+      "rows": 8,
+      "time": 4.0,
+      "answer": "NO CHERRY!",
+      "card": [
+        224,
+        240,
+        255
+      ]
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "EVIL",
+      "say": "Level four.",
+      "sprite": "burger",
+      "cols": 7,
+      "rows": 8,
+      "time": 4.2,
+      "answer": "MISSING A SEED!",
+      "card": [
+        255,
+        246,
+        214
+      ]
+    },
+    {
+      "label": "LEVEL 5",
+      "task": "IMPOSSIBLE",
+      "say": "Level five. Good luck!",
+      "sprite": "cookie",
+      "cols": 8,
+      "rows": 9,
+      "time": 5.0,
+      "answer": "MISSING A CHIP!",
+      "card": [
+        236,
+        240,
+        252
+      ]
+    }
+  ],
+  "bonus_text": "BONUS: How many pepperoni in ALL of Level 2?",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nDonuts, pizza, ice cream, burgers and cookies. One snack in every grid is different, and the cookies are the hardest. Comment your score /5!\nSubscribe so you never miss a brain test 🔔\n\nBONUS: how many pepperoni are there in all of Level 2? Careful, one slice is different. The answer comes in the next Brain Test.\n\n#findtheoddoneout #braintest #eyetest #food",
+  "tags": [
+    "find the odd one out",
+    "odd one out",
+    "food puzzle",
+    "donut",
+    "find the difference",
+    "eye test",
+    "brain test",
+    "shorts"
+  ]
+}

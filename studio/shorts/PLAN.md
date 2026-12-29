@@ -66,6 +66,7 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 | `pausepick` | "Durdur ve kartını çek" oyunu: "Pause to Reveal Your 2027" — her turda kartlar saniyede ~7 kez değişir, izleyici durdurup sonucunu yorumlar; desteler tohumla karıştırılır, sabit kart zemini (tam ekran yanıp sönme yok) (26 Aralık) | 18–22 sn | EN |
 | `slowchange` | Göz/dikkat: "One Thing Is Slowly Changing" — çizilmiş sahnede tek şey yavaşça değişir, cevapta BEFORE/NOW (27 Aralık) | 24–28 sn | EN |
 | `dotmotion` | Göz/dikkat: "Just Dots… Until They Move" — yalnızca eklem noktaları çizilen figürler (yürüyen insan, kuş, bisikletli, köpek, ip atlayan); durunca nokta yığını, hareket edince tanınır; zor seviyelerde yem noktalar; cevapta gövde çizilir. Hareket tamamen `FIGS` içindeki kendi formüllerimiz (28 Aralık) | 22–26 sn | EN |
+| `spinodd` | Göz/dikkat: "One Spins the Wrong Way" — ızgarada aynı nesneler döner, biri ters yöne; başlangıç açıları rastgele, durdurulan karede ipucu yok; `dir`, `turn` (sn/tur), `jitter` (hız farkı) ile zorlaşır; nesneler `THINGS` içinde (29 Aralık) | 24–28 sn | EN |
 
 **Sıradaki formatlar (her gün en az 1 yeni format ya da büyük varyant eklenecek):**
 - `wyr`: "hangisini seçerdin" oylaması

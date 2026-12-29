@@ -1,5 +1,20 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2026-12-29 (salı sabah üretimi)
+- **Dün paylaşılan (28 Aralık, kendi API'miz, herkese açık; ölçüm 06:15 TR):** 18:59 s042 pausepick "Pause to Reveal Your 2027": ~11 saatte 929 izlenme, **10 beğeni, 4 yorum** (yanıtlar dahil) · 22:59 s030 yarış #12: ~7 saatte 762 izlenme, 0 beğeni.
+- **27 Aralık videoları:** s041 ghost (Day 9) **1.784 / 19 beğeni** · s039 oddone (Day 10) 1.271 / 6.
+- **Kuyruk dışı videolar (bu görevler yüklemedi):** 28 Aralık'ta 4 tane herkese açık: en çirkin hayvan 1.047 / 11 beğeni · boy uzunluğu 820 / 14 · Ay roketi 267 (~7 saat) · Türkçe "Vecihi'den KAAN'a" 9 izlenme (~10 saat). 8 video gizli duruyor. Kanal dün 6 video aldı, bu yüzden kendi sıklığımız günde 2'de kaldı.
+- **Abone:** 32 / 1.000 (dün 28). Analytics 26 Aralık'a kadar: son 7 tam gün (20–26 Aralık) +16 / −7. Kanal toplam izlenme 45.675.
+- **Abone/1.000 izlenme (72 saatten eski):** plinko 1,89 (az izlenme) · shellgame 1,50 · territory 1,47 · ghost 1,20 · oddone 1,00 · spotdiff 0,85 · illusion 0,72 · vanish ve stroop (ilk kez skorda) 0 · diğerleri 0. Örnekler küçük (format başına 0–8 abone).
+- **Gözlem:** kuyruk dışı iki bilgi videosu (balık, Venüs; 72 saatten eski) 2.545 izlenmede 4 abone getirdi (1,57/1.000). Kendi 22–25 Aralık videolarımız 9.508 izlenmede 5 (0,53/1.000). Örnek küçük; fark sürerse bulmacalara şaşırtıcı bilgi eklemek denenecek.
+- **En iyi:** s036 oddone 2.231 (son hafta), s006 oddone 3.079 (ömür boyu). **Zayıf:** s027 yarış ~55 saatte 738.
+- **Yeni 2 video:**
+  - s048 oddone, **atıştırmalık seti** "Find the Odd Donut in 3 Seconds 🍩" · Day 16 · 5 seviye (donut, pizza, dondurma, burger, kurabiye; yeni çizimler `formats/snacks.py`) · 26,0 sn · bf_isabella · bonus cevabı 125 pepperoni (42 dilim × 3 − 1). Gerekçe: oddone izlenmede lider, konu kanal adına uyuyor.
+  - s049 **spinodd (YENİ FORMAT)** "One Spins the WRONG Way 🍪 Pausing Won't Help" · Day 17 · 5 seviye (kurabiye, saat, uğur böceği, pizza, çiçek; 9 → 42 nesne) · 27,4 sn · bm_fable · bonus cevabı 7 spots. Gerekçe: en iyi iki fikrin birleşimi, oddone tahtası + ghost gibi yalnızca hareketle görünen cevap. Render edilmiş videoda optik akış 5 seviyede de ters döneni tek ve doğru buldu.
+- **Kuyruk (8):** s043 Day 11 (29 Ara 19:00) → s044 Day 12 (23:00) → s045 Day 13 (30 Ara 19:00) → s032 yarış #13 (23:00) → s046 Day 14 (31 Ara 19:00) → s047 Day 15 (23:00) → s048 Day 16 (1 Oca 19:00) → s049 Day 17 (23:00). Yeniler check_unique OK. Yeni yarış üretilmedi; s032 kuyruktaki son yarış.
+- **Snack Squad:** listede ad yok, karşılama şeridi konmadı.
+- **Yarına not:** Day 18 için prev_bonus "7 spots". s043 ve s046'yı 1 Ocak'ın sonrasına kaydırma. pausepick'in beğeni oranı yüksek; 72 saat sonra iyi kalırsa ikinci konu üret.
+
 ## 2026-12-28 (pazartesi sabah üretimi)
 - **Dün paylaşılan (27 Aralık, kendi API'miz, herkese açık; ölçüm 06:15 TR):** 18:59 s041 ghost "Pause and the Animal Disappears" (Day 9): ~11 saatte **1.529 izlenme, 19 beğeni** · 22:58 s039 oddone "Spot the Odd Animal" (Day 10): ~7 saatte 1.068 izlenme, 5 beğeni. İkisi de 25–26 Aralık videolarının aynı saat ölçümlerinden (539–936) yüksek.
 - **Kuyruk dışı videolar (bu görevler yüklemedi):** 27 Aralık denizanası 897 / 9 beğeni · Ay uzaklaşıyor 956 / 16 · zıplama 846 / 8. Kanalda ayrıca gizli duran videolar var. Kanal dün 5 video aldı, bu yüzden kendi sıklığımız günde 2'de kaldı.
