@@ -1510,8 +1510,8 @@
     },
     {
       "id": "s043",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "YV93zfcDpZw",
+      "status": "published",
       "format": "oddone",
       "lang": "en",
       "title": "Find the Clock That Is NOT Midnight 🕛 New Year Brain Test Day 11",
@@ -1531,7 +1531,9 @@
         "clock 11:55 c2r4"
       ],
       "bonus_answer": "Friday",
-      "note": "Yılbaşı: 1 Ocak öncesi yayınlanmalı"
+      "note": "Yılbaşı: 1 Ocak öncesi yayınlanmalı",
+      "published_at": "2026-12-29T18:59+03:00",
+      "upload_via": "api"
     },
     {
       "id": "s044",
@@ -2200,8 +2202,8 @@
       "shorts_goal_90d": 10000000
     }
   },
-  "brain_day": 11,
-  "bonus_pending": "256 animals",
+  "brain_day": 12,
+  "bonus_pending": "Friday",
   "note_2026_12_21_plan": "Kullanıcı onayı: tek merkez (bu proje), abone odaklı kurallar GROWTH.md §A–§F, uzun video durduruldu, yorumlara sadece yorum görevi cevap verir.",
   "squad": [],
   "note_2026_12_22_rerender": true
