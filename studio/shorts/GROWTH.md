@@ -11,7 +11,7 @@
 
 ## §A. İçerik karışımı (yeni)
 - **%60 · Göz/dikkat (abone getiren aile):** oddone, gizli harf/sayı, spotdiff, illusion, shellgame, shadow, stroop, tangle ve bu aileden yeni varyantlar. 13 abonenin çoğu bu aileden geldi (s006 oddone 3.068 izlenme +5 abone).
-- **30 Aralık: yarışlar PARK EDİLDİ** (son üçü 0 abone, 738–1.000 izlenme; REPORT 2026-12-30). Karışım şimdilik ~%90 göz/dikkat, %10 deneme. Eski oran:
+- **30 Aralık: yarışlar PARK EDİLDİ** (son üçü 738–1.000 izlenme, s026 ve s027 0 abone, s030 analytics henüz yok; REPORT 2026-12-30). Karışım şimdilik ~%90 göz/dikkat, %10 deneme. Eski oran:
 - **%30 · Renk Yarışları:** sadece tutan mekanikler (territory, escape, lastball, marblerace, sumo ve yeni mekanikler). **Plinko park edildi** (≤568 izlenme).
 - **%10 · Deneme:** haftada en fazla 1 yeni tür.
 - Kuyruk sırası: göz/dikkat → göz/dikkat → yarış → … (aynı format art arda gelmez).
