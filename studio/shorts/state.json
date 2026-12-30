@@ -7,7 +7,7 @@
     "19:00",
     "23:00"
   ],
-  "next_id": 50,
+  "next_id": 52,
   "formats": [
     "quiz",
     "escape",
@@ -39,10 +39,11 @@
     "pausepick",
     "slowchange",
     "dotmotion",
-    "spinodd"
+    "spinodd",
+    "twins"
   ],
   "format_scores": {
-    "_note": "2026-12-29 sabah. Sadece 72 saatten eski videolar (GROWTH §E). Kaynak: yt_api.py. subs_per_1000 = ana metrik.",
+    "_note": "2026-12-30 sabah. Sadece 72 saatten eski videolar (GROWTH §E). Kaynak: yt_api.py. subs_per_1000 = ana metrik.",
     "chat": {
       "videos": 1,
       "avg_views": 12,
@@ -67,14 +68,14 @@
     },
     "escape": {
       "videos": 2,
-      "avg_views": 1293,
+      "avg_views": 1295,
       "likes": 17,
       "comments": 2,
-      "engaged_ratio": 0.37,
+      "engaged_ratio": 0.36,
       "avg_view_pct": 64.9,
       "subs_gained": 0,
       "subs_per_1000": 0.0,
-      "note": "s002 1317 · s019 1269"
+      "note": "s002 1317 · s019 1273"
     },
     "quiz": {
       "videos": 1,
@@ -100,171 +101,193 @@
     },
     "lastball": {
       "videos": 2,
-      "avg_views": 1226,
+      "avg_views": 1227,
       "likes": 13,
       "comments": 2,
       "engaged_ratio": 0.4,
-      "avg_view_pct": 65.6,
+      "avg_view_pct": 65.5,
       "subs_gained": 0,
       "subs_per_1000": 0.0,
-      "note": "s016 1229 · s020 1224"
+      "note": "s016 1229 · s020 1225"
     },
     "illusion": {
       "videos": 2,
-      "avg_views": 1388,
+      "avg_views": 1390,
       "likes": 22,
       "comments": 11,
       "engaged_ratio": 0.47,
-      "avg_view_pct": 70.2,
+      "avg_view_pct": 70.5,
       "subs_gained": 2,
       "subs_per_1000": 0.72,
-      "note": "s008 1446 · s022 1330"
+      "note": "s008 1447 · s022 1334"
     },
     "plinko": {
       "videos": 2,
-      "avg_views": 528,
+      "avg_views": 529,
       "likes": 7,
       "comments": 2,
       "engaged_ratio": 0.25,
-      "avg_view_pct": 66.2,
+      "avg_view_pct": 66.3,
       "subs_gained": 2,
       "subs_per_1000": 1.89,
-      "note": "s017 484 · s021 573"
+      "note": "s017 484 · s021 574"
     },
     "marblerace": {
       "videos": 1,
-      "avg_views": 1276,
+      "avg_views": 1277,
       "likes": 4,
       "comments": 2,
       "engaged_ratio": 0.33,
       "avg_view_pct": 87.5,
       "subs_gained": 0,
       "subs_per_1000": 0.0,
-      "note": "s018 1276"
+      "note": "s018 1277"
     },
     "oddone": {
       "videos": 4,
-      "avg_views": 1992,
+      "avg_views": 1994,
       "likes": 60,
       "comments": 22,
       "engaged_ratio": 0.46,
-      "avg_view_pct": 93.4,
+      "avg_view_pct": 97.4,
       "subs_gained": 8,
       "subs_per_1000": 1.0,
-      "note": "s006 3077 · s025 1305 · s028 1360 · s036 2224"
+      "note": "s006 3079 · s025 1306 · s028 1361 · s036 2231"
     },
     "sumo": {
       "videos": 1,
-      "avg_views": 1202,
+      "avg_views": 1203,
       "likes": 6,
       "comments": 3,
       "engaged_ratio": 0.37,
-      "avg_view_pct": 62.5,
+      "avg_view_pct": 62.4,
       "subs_gained": 0,
       "subs_per_1000": 0.0,
-      "note": "s023 1202"
+      "note": "s023 1203"
     },
     "spotdiff": {
       "videos": 1,
-      "avg_views": 1174,
+      "avg_views": 1175,
       "likes": 5,
       "comments": 2,
       "engaged_ratio": 0.28,
       "avg_view_pct": 70.3,
       "subs_gained": 1,
       "subs_per_1000": 0.85,
-      "note": "s029 1174"
+      "note": "s029 1175"
     },
     "territory": {
       "videos": 1,
-      "avg_views": 1363,
+      "avg_views": 1364,
       "likes": 6,
       "comments": 4,
       "engaged_ratio": 0.54,
       "avg_view_pct": 63.1,
       "subs_gained": 2,
       "subs_per_1000": 1.47,
-      "note": "s024 1363"
+      "note": "s024 1364"
     },
     "shellgame": {
       "videos": 2,
-      "avg_views": 1331,
+      "avg_views": 1333,
       "likes": 15,
       "comments": 18,
       "engaged_ratio": 0.52,
-      "avg_view_pct": 76.4,
+      "avg_view_pct": 76.5,
       "subs_gained": 4,
       "subs_per_1000": 1.5,
-      "note": "s031 1325 · s037 1337"
+      "note": "s031 1328 · s037 1338"
     },
     "shadow": {
       "videos": 1,
-      "avg_views": 1246,
+      "avg_views": 1248,
       "likes": 9,
       "comments": 2,
       "engaged_ratio": 0.48,
       "avg_view_pct": 86.5,
       "subs_gained": 0,
       "subs_per_1000": 0.0,
-      "note": "s033 1246"
+      "note": "s033 1248"
     },
     "tangle": {
       "videos": 1,
-      "avg_views": 1024,
+      "avg_views": 1030,
       "likes": 4,
       "comments": 2,
       "engaged_ratio": 0.46,
-      "avg_view_pct": 97.5,
+      "avg_view_pct": 97.4,
       "subs_gained": 0,
       "subs_per_1000": 0.0,
-      "note": "s034 1024"
+      "note": "s034 1030"
     },
     "ghost": {
       "videos": 1,
-      "avg_views": 1662,
+      "avg_views": 1668,
       "likes": 19,
       "comments": 2,
       "engaged_ratio": 0.51,
-      "avg_view_pct": 92.5,
+      "avg_view_pct": 92.4,
       "subs_gained": 2,
       "subs_per_1000": 1.2,
-      "note": "s035 1662"
+      "note": "s035 1668"
     },
     "growball": {
       "videos": 1,
-      "avg_views": 996,
+      "avg_views": 1000,
       "likes": 4,
       "comments": 2,
       "engaged_ratio": 0.49,
       "avg_view_pct": 85.4,
       "subs_gained": 0,
       "subs_per_1000": 0.0,
-      "note": "s026 996"
+      "note": "s026 1000"
     },
     "vanish": {
       "videos": 1,
-      "avg_views": 1062,
+      "avg_views": 1064,
       "likes": 5,
       "comments": 0,
       "engaged_ratio": 0.54,
-      "avg_view_pct": 95.6,
+      "avg_view_pct": 95.3,
       "subs_gained": 0,
       "subs_per_1000": 0.0,
-      "note": "s038 1062"
+      "note": "s038 1064"
     },
     "stroop": {
       "videos": 1,
-      "avg_views": 953,
+      "avg_views": 956,
       "likes": 4,
       "comments": 0,
       "engaged_ratio": 0.64,
-      "avg_view_pct": 62.7,
+      "avg_view_pct": 62.8,
       "subs_gained": 0,
       "subs_per_1000": 0.0,
-      "note": "s014 953"
+      "note": "s014 956"
+    },
+    "where": {
+      "videos": 1,
+      "avg_views": 1007,
+      "likes": 4,
+      "comments": 0,
+      "engaged_ratio": 0.46,
+      "avg_view_pct": 79.2,
+      "subs_gained": 0,
+      "subs_per_1000": 0.0,
+      "note": "s040 1007"
+    },
+    "splitball": {
+      "videos": 1,
+      "avg_views": 738,
+      "likes": 2,
+      "comments": 0,
+      "engaged_ratio": 0.36,
+      "avg_view_pct": 72.6,
+      "subs_gained": 0,
+      "subs_per_1000": 0.0,
+      "note": "s027 738"
     }
   },
-  "last_new_format_date": "2026-12-29",
+  "last_new_format_date": "2026-12-30",
   "used": {
     "quiz_questions": [
       "Vücudun en büyük organı (deri)",
@@ -384,7 +407,8 @@
     ],
     "ghost": [
       "numbers 4, 46, 37, 593, 548 (seed 3501, sum 1228), hook \"Pause = it vanishes\"",
-      "s046: letters T R Y A P (seed 4601), secret word PARTY"
+      "s046: letters T R Y A P (seed 4601), secret word PARTY",
+      "s051: count little ghosts 2,4,3,6,7 (seed 5101); bonus 22"
     ],
     "vanish": [
       "s038: xmas objects, seed 3801, 4/6/8/12 items, gone bell/mitten/mug/flake; bonus the mitten"
@@ -408,6 +432,9 @@
     ],
     "spinodd": [
       "s049: cookie, clock, ladybug, pizza, flower, one turns the wrong way (seed 4901); bonus 7 spots"
+    ],
+    "twins": [
+      "s050: procedural monsters, 6/9/12/20/24 monsters (seed 5001); bonus 10 one-eyed"
     ]
   },
   "uploads": [
@@ -463,13 +490,12 @@
         "views": 12,
         "likes": 1,
         "comments": 0,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "engaged_views": 2,
-        "analytics_views": 11,
-        "avg_view_pct": 344.6,
-        "subs_gained": 0,
+        "measured_at": "2026-12-30T06:15+03:00",
         "an_views": 12,
-        "engaged_ratio": 0.17
+        "engaged_views": 2,
+        "engaged_ratio": 0.17,
+        "avg_view_pct": 344.6,
+        "subs_gained": 0
       }
     },
     {
@@ -488,13 +514,12 @@
         "views": 19,
         "likes": 2,
         "comments": 2,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "engaged_views": 9,
-        "analytics_views": 18,
-        "avg_view_pct": 61.5,
-        "subs_gained": 0,
+        "measured_at": "2026-12-30T06:15+03:00",
         "an_views": 19,
-        "engaged_ratio": 0.47
+        "engaged_views": 9,
+        "engaged_ratio": 0.47,
+        "avg_view_pct": 61.5,
+        "subs_gained": 0
       }
     },
     {
@@ -513,13 +538,12 @@
         "views": 1317,
         "likes": 11,
         "comments": 0,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "engaged_views": 518,
-        "analytics_views": 1316,
-        "avg_view_pct": 67.4,
-        "subs_gained": 0,
+        "measured_at": "2026-12-30T06:15+03:00",
         "an_views": 1317,
-        "engaged_ratio": 0.39
+        "engaged_views": 518,
+        "engaged_ratio": 0.39,
+        "avg_view_pct": 67.4,
+        "subs_gained": 0
       }
     },
     {
@@ -538,13 +562,12 @@
         "views": 88,
         "likes": 3,
         "comments": 0,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "engaged_views": 27,
-        "analytics_views": 87,
-        "avg_view_pct": 65.3,
-        "subs_gained": 0,
+        "measured_at": "2026-12-30T06:15+03:00",
         "an_views": 88,
-        "engaged_ratio": 0.31
+        "engaged_views": 27,
+        "engaged_ratio": 0.31,
+        "avg_view_pct": 65.3,
+        "subs_gained": 0
       }
     },
     {
@@ -563,13 +586,12 @@
         "views": 14,
         "likes": 2,
         "comments": 0,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "engaged_views": 7,
-        "analytics_views": 13,
-        "avg_view_pct": 43.8,
-        "subs_gained": 0,
+        "measured_at": "2026-12-30T06:15+03:00",
         "an_views": 14,
-        "engaged_ratio": 0.5
+        "engaged_views": 7,
+        "engaged_ratio": 0.5,
+        "avg_view_pct": 43.8,
+        "subs_gained": 0
       }
     },
     {
@@ -588,13 +610,12 @@
         "views": 1229,
         "likes": 7,
         "comments": 0,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "engaged_views": 493,
-        "analytics_views": 1228,
-        "avg_view_pct": 63.5,
-        "subs_gained": 0,
+        "measured_at": "2026-12-30T06:15+03:00",
         "an_views": 1229,
-        "engaged_ratio": 0.4
+        "engaged_views": 493,
+        "engaged_ratio": 0.4,
+        "avg_view_pct": 63.5,
+        "subs_gained": 0
       }
     },
     {
@@ -610,16 +631,15 @@
       "md5": "caee27d0806010f8f0464071aba7d3d4",
       "published_at": "2026-12-10T18:59+03:00",
       "stats": {
-        "views": 1446,
+        "views": 1447,
         "likes": 15,
         "comments": 9,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "engaged_views": 752,
-        "analytics_views": 1440,
-        "avg_view_pct": 76.0,
-        "subs_gained": 1,
+        "measured_at": "2026-12-30T06:15+03:00",
         "an_views": 1446,
-        "engaged_ratio": 0.52
+        "engaged_views": 752,
+        "engaged_ratio": 0.52,
+        "avg_view_pct": 76.0,
+        "subs_gained": 1
       }
     },
     {
@@ -696,13 +716,12 @@
         "views": 484,
         "likes": 4,
         "comments": 0,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "engaged_views": 112,
-        "analytics_views": 483,
-        "avg_view_pct": 63.2,
-        "subs_gained": 0,
+        "measured_at": "2026-12-30T06:15+03:00",
         "an_views": 484,
-        "engaged_ratio": 0.23
+        "engaged_views": 112,
+        "engaged_ratio": 0.23,
+        "avg_view_pct": 63.2,
+        "subs_gained": 0
       }
     },
     {
@@ -722,13 +741,12 @@
         "views": 1277,
         "likes": 4,
         "comments": 2,
-        "measured_at": "2026-12-29T06:15+03:00",
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 1277,
         "engaged_views": 423,
-        "analytics_views": 1274,
+        "engaged_ratio": 0.33,
         "avg_view_pct": 87.5,
-        "subs_gained": 0,
-        "an_views": 1276,
-        "engaged_ratio": 0.33
+        "subs_gained": 0
       }
     },
     {
@@ -749,13 +767,12 @@
         "views": 3079,
         "likes": 30,
         "comments": 12,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "engaged_views": 1397,
-        "analytics_views": 3074,
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 3079,
+        "engaged_views": 1398,
+        "engaged_ratio": 0.45,
         "avg_view_pct": 73.2,
-        "subs_gained": 5,
-        "an_views": 3077,
-        "engaged_ratio": 0.45
+        "subs_gained": 5
       }
     },
     {
@@ -776,13 +793,12 @@
         "views": 1273,
         "likes": 6,
         "comments": 2,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "engaged_views": 426,
-        "analytics_views": 1267,
-        "avg_view_pct": 62.5,
-        "subs_gained": 0,
-        "an_views": 1269,
-        "engaged_ratio": 0.34
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 1273,
+        "engaged_views": 427,
+        "engaged_ratio": 0.34,
+        "avg_view_pct": 62.3,
+        "subs_gained": 0
       }
     },
     {
@@ -804,13 +820,12 @@
         "views": 1334,
         "likes": 7,
         "comments": 2,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "engaged_views": 543,
-        "analytics_views": 1327,
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 1334,
+        "engaged_views": 545,
+        "engaged_ratio": 0.41,
         "avg_view_pct": 64.4,
-        "subs_gained": 1,
-        "an_views": 1330,
-        "engaged_ratio": 0.41
+        "subs_gained": 1
       }
     },
     {
@@ -833,13 +848,12 @@
         "views": 1225,
         "likes": 6,
         "comments": 2,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "engaged_views": 487,
-        "analytics_views": 1220,
-        "avg_view_pct": 67.6,
-        "subs_gained": 0,
-        "an_views": 1224,
-        "engaged_ratio": 0.4
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 1225,
+        "engaged_views": 488,
+        "engaged_ratio": 0.4,
+        "avg_view_pct": 67.5,
+        "subs_gained": 0
       }
     },
     {
@@ -860,13 +874,12 @@
         "views": 1306,
         "likes": 6,
         "comments": 2,
-        "measured_at": "2026-12-29T06:15+03:00",
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 1306,
         "engaged_views": 415,
-        "analytics_views": 1301,
+        "engaged_ratio": 0.32,
         "avg_view_pct": 62.9,
-        "subs_gained": 0,
-        "an_views": 1305,
-        "engaged_ratio": 0.32
+        "subs_gained": 0
       }
     },
     {
@@ -887,13 +900,12 @@
         "views": 574,
         "likes": 3,
         "comments": 2,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "engaged_views": 150,
-        "analytics_views": 570,
-        "avg_view_pct": 69.2,
-        "subs_gained": 2,
-        "an_views": 573,
-        "engaged_ratio": 0.26
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 574,
+        "engaged_views": 151,
+        "engaged_ratio": 0.26,
+        "avg_view_pct": 68.9,
+        "subs_gained": 2
       }
     },
     {
@@ -918,13 +930,12 @@
         "views": 1361,
         "likes": 11,
         "comments": 6,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "analytics_views": 1327,
-        "engaged_views": 718,
-        "avg_view_pct": 69.8,
-        "subs_gained": 1,
-        "an_views": 1360,
-        "engaged_ratio": 0.53
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 1361,
+        "engaged_views": 719,
+        "engaged_ratio": 0.53,
+        "avg_view_pct": 69.7,
+        "subs_gained": 1
       }
     },
     {
@@ -945,13 +956,12 @@
         "views": 1203,
         "likes": 6,
         "comments": 3,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "engaged_views": 449,
-        "analytics_views": 1199,
-        "avg_view_pct": 62.5,
-        "subs_gained": 0,
-        "an_views": 1202,
-        "engaged_ratio": 0.37
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 1203,
+        "engaged_views": 450,
+        "engaged_ratio": 0.37,
+        "avg_view_pct": 62.4,
+        "subs_gained": 0
       }
     },
     {
@@ -971,13 +981,12 @@
         "views": 1175,
         "likes": 5,
         "comments": 2,
-        "measured_at": "2026-12-29T06:15+03:00",
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 1175,
         "engaged_views": 329,
-        "analytics_views": 1170,
+        "engaged_ratio": 0.28,
         "avg_view_pct": 70.3,
-        "subs_gained": 1,
-        "an_views": 1174,
-        "engaged_ratio": 0.28
+        "subs_gained": 1
       }
     },
     {
@@ -998,13 +1007,12 @@
         "views": 1364,
         "likes": 6,
         "comments": 4,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "engaged_views": 742,
-        "analytics_views": 1357,
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 1364,
+        "engaged_views": 743,
+        "engaged_ratio": 0.54,
         "avg_view_pct": 63.1,
-        "subs_gained": 2,
-        "an_views": 1363,
-        "engaged_ratio": 0.54
+        "subs_gained": 2
       }
     },
     {
@@ -1031,13 +1039,12 @@
         "views": 1328,
         "likes": 9,
         "comments": 4,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "analytics_views": 1305,
-        "engaged_views": 629,
-        "avg_view_pct": 81.4,
-        "subs_gained": 3,
-        "an_views": 1325,
-        "engaged_ratio": 0.47
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 1326,
+        "engaged_views": 630,
+        "engaged_ratio": 0.48,
+        "avg_view_pct": 81.3,
+        "subs_gained": 3
       }
     },
     {
@@ -1066,16 +1073,15 @@
       "published_at": "2026-12-22T18:59+03:00",
       "upload_via": "api",
       "stats": {
-        "views": 1247,
+        "views": 1248,
         "likes": 9,
         "comments": 2,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "analytics_views": 1116,
-        "engaged_views": 595,
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 1247,
+        "engaged_views": 596,
+        "engaged_ratio": 0.48,
         "avg_view_pct": 86.5,
-        "subs_gained": 0,
-        "an_views": 1246,
-        "engaged_ratio": 0.48
+        "subs_gained": 0
       }
     },
     {
@@ -1104,16 +1110,15 @@
       "published_at": "2026-12-22T22:59+03:00",
       "upload_via": "api",
       "stats": {
-        "views": 1029,
+        "views": 1030,
         "likes": 4,
         "comments": 2,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "analytics_views": 995,
-        "engaged_views": 472,
-        "avg_view_pct": 97.5,
-        "subs_gained": 0,
-        "an_views": 1024,
-        "engaged_ratio": 0.46
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 1026,
+        "engaged_views": 474,
+        "engaged_ratio": 0.46,
+        "avg_view_pct": 97.4,
+        "subs_gained": 0
       }
     },
     {
@@ -1145,9 +1150,9 @@
         "views": 2231,
         "likes": 13,
         "comments": 2,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "an_views": 2224,
-        "engaged_views": 1106,
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 2229,
+        "engaged_views": 1108,
         "engaged_ratio": 0.5,
         "avg_view_pct": 167.8,
         "subs_gained": 2
@@ -1180,14 +1185,14 @@
       "published_at": "2026-12-23T22:59+03:00",
       "upload_via": "api",
       "stats": {
-        "views": 1667,
+        "views": 1668,
         "likes": 19,
         "comments": 2,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "an_views": 1662,
-        "engaged_views": 855,
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 1665,
+        "engaged_views": 857,
         "engaged_ratio": 0.51,
-        "avg_view_pct": 92.5,
+        "avg_view_pct": 92.4,
         "subs_gained": 2
       }
     },
@@ -1219,11 +1224,11 @@
         "views": 1338,
         "likes": 6,
         "comments": 14,
-        "measured_at": "2026-12-29T06:15+03:00",
+        "measured_at": "2026-12-30T06:15+03:00",
         "an_views": 1337,
         "engaged_views": 749,
         "engaged_ratio": 0.56,
-        "avg_view_pct": 71.5,
+        "avg_view_pct": 71.7,
         "subs_gained": 1
       }
     },
@@ -1250,9 +1255,9 @@
         "views": 1000,
         "likes": 4,
         "comments": 2,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "an_views": 996,
-        "engaged_views": 493,
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 999,
+        "engaged_views": 494,
         "engaged_ratio": 0.49,
         "avg_view_pct": 85.4,
         "subs_gained": 0
@@ -1283,14 +1288,14 @@
       "published_at": "2026-12-25T18:59+03:00",
       "upload_via": "api",
       "stats": {
-        "views": 1060,
+        "views": 1064,
         "likes": 5,
         "comments": 0,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "an_views": 1062,
-        "engaged_views": 573,
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 1058,
+        "engaged_views": 572,
         "engaged_ratio": 0.54,
-        "avg_view_pct": 95.6,
+        "avg_view_pct": 95.3,
         "subs_gained": 0
       }
     },
@@ -1316,11 +1321,11 @@
         "views": 956,
         "likes": 4,
         "comments": 0,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "an_views": 953,
-        "engaged_views": 610,
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 955,
+        "engaged_views": 612,
         "engaged_ratio": 0.64,
-        "avg_view_pct": 62.7,
+        "avg_view_pct": 62.8,
         "subs_gained": 0
       }
     },
@@ -1349,14 +1354,14 @@
       "published_at": "2026-12-26T18:59+03:00",
       "upload_via": "api",
       "stats": {
-        "views": 1009,
+        "views": 1007,
         "likes": 4,
         "comments": 0,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "an_views": 926,
-        "engaged_views": 423,
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 997,
+        "engaged_views": 461,
         "engaged_ratio": 0.46,
-        "avg_view_pct": 79.9,
+        "avg_view_pct": 79.2,
         "subs_gained": 0
       }
     },
@@ -1383,11 +1388,11 @@
         "views": 738,
         "likes": 2,
         "comments": 0,
-        "measured_at": "2026-12-29T06:15+03:00",
-        "an_views": 670,
-        "engaged_views": 241,
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 688,
+        "engaged_views": 245,
         "engaged_ratio": 0.36,
-        "avg_view_pct": 72.9,
+        "avg_view_pct": 72.6,
         "subs_gained": 0
       }
     },
@@ -1417,10 +1422,15 @@
       "published_at": "2026-12-27T18:59+03:00",
       "upload_via": "api",
       "stats": {
-        "views": 1782,
+        "views": 1796,
         "likes": 19,
-        "comments": 3,
-        "measured_at": "2026-12-29T06:15+03:00"
+        "comments": 4,
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 1667,
+        "engaged_views": 831,
+        "engaged_ratio": 0.5,
+        "avg_view_pct": 89.6,
+        "subs_gained": 4
       }
     },
     {
@@ -1450,10 +1460,15 @@
       "published_at": "2026-12-27T22:58+03:00",
       "upload_via": "api",
       "stats": {
-        "views": 1267,
+        "views": 1287,
         "likes": 6,
         "comments": 2,
-        "measured_at": "2026-12-29T06:15+03:00"
+        "measured_at": "2026-12-30T06:15+03:00",
+        "an_views": 1132,
+        "engaged_views": 587,
+        "engaged_ratio": 0.52,
+        "avg_view_pct": 86.9,
+        "subs_gained": 1
       }
     },
     {
@@ -1474,10 +1489,10 @@
       "published_at": "2026-12-28T18:59+03:00",
       "upload_via": "api",
       "stats": {
-        "views": 929,
-        "likes": 10,
+        "views": 975,
+        "likes": 12,
         "comments": 4,
-        "measured_at": "2026-12-29T06:15+03:00"
+        "measured_at": "2026-12-30T06:15+03:00"
       }
     },
     {
@@ -1502,10 +1517,10 @@
       "published_at": "2026-12-28T22:59+03:00",
       "upload_via": "api",
       "stats": {
-        "views": 752,
+        "views": 763,
         "likes": 0,
         "comments": 2,
-        "measured_at": "2026-12-29T06:15+03:00"
+        "measured_at": "2026-12-30T06:15+03:00"
       }
     },
     {
@@ -1533,7 +1548,13 @@
       "bonus_answer": "Friday",
       "note": "Yılbaşı: 1 Ocak öncesi yayınlanmalı",
       "published_at": "2026-12-29T18:59+03:00",
-      "upload_via": "api"
+      "upload_via": "api",
+      "stats": {
+        "views": 1143,
+        "likes": 2,
+        "comments": 0,
+        "measured_at": "2026-12-30T06:15+03:00"
+      }
     },
     {
       "id": "s044",
@@ -1551,7 +1572,13 @@
       "bonus_answer": "hats 1 and 5",
       "md5": "3cec50728e7a2ceb72a173638c1d8047",
       "published_at": "2026-12-29T22:58+03:00",
-      "upload_via": "api"
+      "upload_via": "api",
+      "stats": {
+        "views": 892,
+        "likes": 2,
+        "comments": 0,
+        "measured_at": "2026-12-30T06:15+03:00"
+      }
     },
     {
       "id": "s045",
@@ -1572,7 +1599,7 @@
     {
       "id": "s032",
       "video_id": null,
-      "status": "pending",
+      "status": "parked",
       "format": "maze",
       "lang": "en",
       "title": "Maze Race: Which Color Reaches the Center First? · Color Race #13",
@@ -1585,7 +1612,8 @@
       "duration_s": 19.8,
       "produced_at": "2026-12-19",
       "md5": "b162951b1d1d6503275554ea21475313",
-      "rerendered_at": "2026-12-22"
+      "rerendered_at": "2026-12-22",
+      "note": "30 Aralık: yarış ailesi park edildi (REPORT 2026-12-30)"
     },
     {
       "id": "s046",
@@ -1683,6 +1711,54 @@
       "bonus_answer": "7 spots",
       "duration_s": 27.4,
       "md5": "84f50188bc582f5dd3959023af32acf7"
+    },
+    {
+      "id": "s050",
+      "video_id": null,
+      "status": "pending",
+      "lang": "en",
+      "produced_at": "2026-12-30",
+      "format": "twins",
+      "title": "Only TWO Monsters Are Twins 👾 Can You Find Them? · Brain Test Day 18",
+      "palette": "neon",
+      "music": "happy",
+      "voice": "af_alloy",
+      "seed_used": 5001,
+      "brain_day": 18,
+      "answers": [
+        "c2r1+c1r3",
+        "c1r2+c3r3",
+        "c1r1+c3r2",
+        "c3r1+c1r3",
+        "c1r4+c4r5"
+      ],
+      "bonus_answer": "10 monsters",
+      "duration_s": 26.8,
+      "md5": "5b42699622db0c71b5c680c225547f4c"
+    },
+    {
+      "id": "s051",
+      "video_id": null,
+      "status": "pending",
+      "lang": "en",
+      "produced_at": "2026-12-30",
+      "format": "ghost",
+      "title": "How Many Ghosts Are Hiding? 👻 Pause = They Vanish · Brain Test Day 19",
+      "palette": "forest",
+      "music": "mystery",
+      "voice": "am_onyx",
+      "seed_used": 5101,
+      "brain_day": 19,
+      "answers": [
+        2,
+        4,
+        3,
+        6,
+        7
+      ],
+      "bonus_answer": "22 ghosts",
+      "duration_s": 24.2,
+      "md5": "5ab7a57e734f9639b1a4a4ef4181258c"
     }
   ],
   "note": "5 Aralık: kanal sadece İngilizce (kullanıcı). Anlık paylaşım; üretim 06:07, paylaşım 13/16/19/22/01/04.",
@@ -2201,6 +2277,13 @@
       "subs_goal": 1000,
       "channel_views": 45675,
       "last_7_full_days": "20-26 Aralık: +16 / -7",
+      "shorts_goal_90d": 10000000
+    },
+    "progress_2026_12_30": {
+      "subs": 39,
+      "subs_goal": 1000,
+      "channel_views": 49158,
+      "last_7_full_days": "21-27 Aralık: +27 / -9",
       "shorts_goal_90d": 10000000
     }
   },

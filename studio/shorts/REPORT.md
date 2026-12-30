@@ -1,5 +1,21 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2026-12-30 (çarşamba sabah üretimi)
+- **Dün paylaşılan (29 Aralık, kendi API'miz, herkese açık; ölçüm 06:15 TR):** 18:59 s043 oddone "Find the Clock That Is NOT Midnight" (Day 11): ~11 saatte 1.143 izlenme, 2 beğeni · 22:59 s044 shellgame "Follow the Cookie" (Day 12): ~7 saatte 892 izlenme, 2 beğeni.
+- **28 Aralık videoları:** s042 pausepick 975 / 12 beğeni · s030 yarış #12 763 / 0 beğeni.
+- **Kuyruk dışı videolar (bu görevler yüklemedi):** 29 Aralık'ta 3 tane: kör nokta 1.150 / 9 beğeni · köpekbalığı 1.047 / 8 · uzayda boğulma 73 / 5. Kanal dün 5 video aldı, bu yüzden kendi sıklığımız günde 2'de kaldı.
+- **Abone:** 39 / 1.000 (dün 32). Analytics 27 Aralık'a kadar: son 7 tam gün (21–27 Aralık) +27 / −9; 27 Aralık tek başına +12 / −2. Kanal toplam izlenme 49.158.
+- **Abone/1.000 izlenme (72 saatten eski):** plinko 1,89 (az izlenme) · shellgame 1,50 · territory 1,47 · ghost 1,20 · oddone 1,00 · spotdiff 0,85 · illusion 0,72 · where ve splitball (ilk kez skorda) 0 · diğerleri 0. Örnekler küçük (format başına 0–8 abone).
+- **En iyi:** s041 ghost (Day 9) 1.796 izlenme, 19 beğeni ve **4 abone** (72 saati bu akşam doluyor, skora henüz girmedi). Son hafta izlenmede s036 oddone 2.231, ömür boyu s006 oddone 3.079. **Zayıf:** s027 yarış 738, 0 abone.
+- **Karar: yarışlar park edildi.** s032 (yarış #13) kuyruktan çıkarıldı (`parked`). Neden: 72 saatlik verisi olan 10 yarıştan yalnızca territory ve plinko abone getirdi (toplam 4); son üç yarış (s026, s027, s030) 738–1.000 izlenmede kaldı ve 0 abone getirdi. Kuyruk artık tamamen göz/dikkat. Geri dönüş: territory benzeri yeni bir mekanik denenebilir.
+- **Yeni 2 video:**
+  - s050 **twins (YENİ FORMAT)** "Only TWO Monsters Are Twins 👾" · Day 18 · 5 seviye (6 → 24 canavar; son seviyelerde tek özelliği farklı "neredeyse ikizler") · 26,8 sn · af_alloy · bonus cevabı 10 monsters. Her tahtada tam bir eş çift olduğu kodla denetleniyor. Gerekçe: izlenme lideri oddone'un tersi, dil gerektirmiyor.
+  - s051 **ghost, sayma varyantı** "How Many Ghosts Are Hiding? 👻" · Day 19 · 5 seviye (2, 4, 3, 6, 7 hayalet; 3. seviyeden sonra süzülürler) · 24,2 sn · am_onyx · bonus cevabı 22 ghosts. Render edilmiş videoda hareket analizi 5 seviyede de doğru sayıyı buldu; tek karede görünmüyorlar. Gerekçe: ghost'un iki videosu da 19 beğeni aldı, toplam 6 abone getirdi.
+- **Kuyruk (7):** s045 Day 13 (30 Ara 19:00) → s046 Day 14 (23:00) → s047 Day 15 (31 Ara 19:00) → s048 Day 16 (23:00) → s049 Day 17 (1 Oca 19:00) → s050 Day 18 (23:00) → s051 Day 19 (2 Oca 19:00). s032 çıkınca hepsi bir slot öne geldi; Day sırası ve bonus şeritleri değişmedi. Yeniler check_unique OK.
+- **Gözlem:** 72 saatten eski kuyruk dışı 5 bilgi videosu 5.537 izlenmede 6 abone getirdi (1,08/1.000); aynı dönemdeki (22–26 Aralık) kendi 10 videomuz 12.280 izlenmede 5 (0,41/1.000). Örnek küçük, s041 dahil değil.
+- **Snack Squad:** listede ad yok, karşılama şeridi konmadı.
+- **Yarına not:** Day 20 için prev_bonus "22 ghosts". ghost'a art arda gün gelmesin; sıradaki adaylar shellgame ya da oddone yeni teması. s042 pausepick 72 saati 31 Aralık akşamı doluyor.
+
 ## 2026-12-29 (salı sabah üretimi)
 - **Dün paylaşılan (28 Aralık, kendi API'miz, herkese açık; ölçüm 06:15 TR):** 18:59 s042 pausepick "Pause to Reveal Your 2027": ~11 saatte 929 izlenme, **10 beğeni, 4 yorum** (yanıtlar dahil) · 22:59 s030 yarış #12: ~7 saatte 762 izlenme, 0 beğeni.
 - **27 Aralık videoları:** s041 ghost (Day 9) **1.784 / 19 beğeni** · s039 oddone (Day 10) 1.271 / 6.

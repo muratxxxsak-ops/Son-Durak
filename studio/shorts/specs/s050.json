@@ -1,0 +1,115 @@
+{
+  "id": "s050",
+  "format": "twins",
+  "voice": "af_alloy",
+  "palette": "neon",
+  "music": "happy",
+  "seed": 5001,
+  "bg_style": "blobs",
+  "brain_day": 18,
+  "prev_bonus": "7 spots",
+  "lang": "en",
+  "rate": "+10%",
+  "category_id": "24",
+  "levels_mode": true,
+  "squad_invite": true,
+  "sub_text": "New brain test every day",
+  "sub_y": 1785,
+  "strip_y": 1785,
+  "title": "Only TWO Monsters Are Twins 👾 Can You Find Them? · Brain Test Day 18",
+  "hook_big": "FIND THE TWINS",
+  "hook_say": "Only two of these are twins!",
+  "strip_first": [
+    "Did you beat all 5 levels?",
+    "Comment your score /5"
+  ],
+  "rounds": [
+    {
+      "label": "LEVEL 1",
+      "task": "EASY",
+      "say": "",
+      "cols": 2,
+      "rows": 3,
+      "time": 3.0,
+      "colors": 6,
+      "near": 0,
+      "card": [
+        255,
+        244,
+        220
+      ]
+    },
+    {
+      "label": "LEVEL 2",
+      "task": "TRICKY",
+      "say": "Level two.",
+      "cols": 3,
+      "rows": 3,
+      "time": 3.2,
+      "colors": 5,
+      "near": 1,
+      "card": [
+        226,
+        240,
+        255
+      ]
+    },
+    {
+      "label": "LEVEL 3",
+      "task": "HARD",
+      "say": "Level three.",
+      "cols": 3,
+      "rows": 4,
+      "time": 3.8,
+      "colors": 4,
+      "near": 2,
+      "card": [
+        240,
+        250,
+        226
+      ]
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "EVIL",
+      "say": "Level four.",
+      "cols": 4,
+      "rows": 5,
+      "time": 4.4,
+      "colors": 3,
+      "near": 4,
+      "card": [
+        255,
+        236,
+        244
+      ]
+    },
+    {
+      "label": "LEVEL 5",
+      "task": "IMPOSSIBLE",
+      "say": "Last level!",
+      "cols": 4,
+      "rows": 6,
+      "time": 5.0,
+      "colors": 2,
+      "near": 6,
+      "card": [
+        238,
+        240,
+        252
+      ]
+    }
+  ],
+  "bonus_text": "BONUS: How many one-eyed monsters are here?",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nEvery monster looks different, except two. Find the identical twins in each grid before the timer runs out. In Level 5 some of them are ALMOST twins. Comment your score /5!\nSubscribe so you never miss a brain test 🔔\n\nBONUS: how many one-eyed monsters are in Level 5? The answer comes in the next Brain Test.\n\n#findthepair #braintest #eyetest #puzzle",
+  "tags": [
+    "find the twins",
+    "find the pair",
+    "monster puzzle",
+    "spot the match",
+    "eye test",
+    "brain test",
+    "observation test",
+    "shorts"
+  ]
+}

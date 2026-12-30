@@ -1,0 +1,185 @@
+{
+  "id": "s051",
+  "format": "ghost",
+  "voice": "am_onyx",
+  "palette": "forest",
+  "music": "mystery",
+  "seed": 5101,
+  "bg_style": "dots",
+  "brain_day": 19,
+  "prev_bonus": "10 monsters",
+  "lang": "en",
+  "rate": "+10%",
+  "category_id": "24",
+  "levels_mode": true,
+  "squad_invite": true,
+  "sub_text": "New brain test every day",
+  "sub_y": 1785,
+  "strip_y": 1785,
+  "title": "How Many Ghosts Are Hiding? 👻 Pause = They Vanish · Brain Test Day 19",
+  "hook_big": "HOW MANY GHOSTS?",
+  "hook_say": "How many ghosts are hiding?",
+  "strip_first": [
+    "Pause = the ghosts vanish!",
+    "Comment your 5 numbers"
+  ],
+  "rounds": [
+    {
+      "label": "LEVEL 1",
+      "task": "EASY",
+      "say": "",
+      "count": 2,
+      "time": 3.0,
+      "moves": [
+        [
+          0,
+          1
+        ]
+      ],
+      "bg": [
+        0,
+        0
+      ],
+      "snow": 0,
+      "float": 0
+    },
+    {
+      "label": "LEVEL 2",
+      "task": "TRICKY",
+      "say": "Level two.",
+      "count": 4,
+      "time": 3.0,
+      "moves": [
+        [
+          0,
+          1
+        ]
+      ],
+      "bg": [
+        0,
+        0
+      ],
+      "snow": 0.05,
+      "float": 0
+    },
+    {
+      "label": "LEVEL 3",
+      "task": "HARD",
+      "say": "Level three. They float!",
+      "count": 3,
+      "time": 3.2,
+      "moves": [
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "bg": [
+        0,
+        0
+      ],
+      "snow": 0.1,
+      "float": 2
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "EVIL",
+      "say": "Level four.",
+      "count": 6,
+      "time": 3.8,
+      "moves": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "bg": [
+        0,
+        0
+      ],
+      "snow": 0.1,
+      "float": 1
+    },
+    {
+      "label": "LEVEL 5",
+      "task": "IMPOSSIBLE",
+      "say": "Last level. Count fast!",
+      "count": 7,
+      "time": 4.6,
+      "moves": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "bg": [
+        0,
+        0
+      ],
+      "snow": 0.16,
+      "float": 2
+    }
+  ],
+  "grain": {
+    "dark": [
+      22,
+      52,
+      48
+    ],
+    "light": [
+      206,
+      236,
+      214
+    ],
+    "hot_dark": [
+      120,
+      60,
+      220
+    ],
+    "hot_light": [
+      255,
+      214,
+      250
+    ]
+  },
+  "bonus_text": "BONUS: How many ghosts in all 5 levels?",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nLittle ghosts are hiding in pure noise. You can only see them while the video is moving: pause it and they are gone. Count them in all 5 levels and comment your numbers!\nSubscribe so you never miss a brain test 🔔\n\nBONUS: how many ghosts were there in all 5 levels together? The answer comes in the next Brain Test.\n\n#opticalillusion #ghost #braintest #eyetest",
+  "tags": [
+    "hidden ghosts",
+    "optical illusion",
+    "count the ghosts",
+    "pause the video",
+    "motion illusion",
+    "brain test",
+    "eye test",
+    "shorts"
+  ]
+}

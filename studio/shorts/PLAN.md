@@ -67,6 +67,8 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 | `slowchange` | Göz/dikkat: "One Thing Is Slowly Changing" — çizilmiş sahnede tek şey yavaşça değişir, cevapta BEFORE/NOW (27 Aralık) | 24–28 sn | EN |
 | `dotmotion` | Göz/dikkat: "Just Dots… Until They Move" — yalnızca eklem noktaları çizilen figürler (yürüyen insan, kuş, bisikletli, köpek, ip atlayan); durunca nokta yığını, hareket edince tanınır; zor seviyelerde yem noktalar; cevapta gövde çizilir. Hareket tamamen `FIGS` içindeki kendi formüllerimiz (28 Aralık) | 22–26 sn | EN |
 | `spinodd` | Göz/dikkat: "One Spins the Wrong Way" — ızgarada aynı nesneler döner, biri ters yöne; başlangıç açıları rastgele, durdurulan karede ipucu yok; `dir`, `turn` (sn/tur), `jitter` (hız farkı) ile zorlaşır; nesneler `THINGS` içinde (29 Aralık) | 24–28 sn | EN |
+| `twins` | Göz/dikkat: "Only TWO Are Twins" — her canavar farklı, yalnızca ikisi aynı; 6 özellik tohumdan, tek eş çift kodla denetlenir; `colors` azaldıkça ve `near` (tek özelliği farklı benzerler) arttıkça zorlaşır (30 Aralık) | 24–28 sn | EN |
+| `ghost` rounds `count` | Göz/dikkat: "How Many Ghosts Are Hiding?" — kumlanmada küçük hayaletleri say; `moves`, `snow`, `float` ile zorlaşır (30 Aralık) | 22–26 sn | EN |
 
 **Sıradaki formatlar (her gün en az 1 yeni format ya da büyük varyant eklenecek):**
 - `wyr`: "hangisini seçerdin" oylaması
