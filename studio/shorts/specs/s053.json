@@ -1,0 +1,97 @@
+{
+  "id": "s053",
+  "format": "pausestop",
+  "voice": "af_jessica",
+  "palette": "candy",
+  "music": "happy",
+  "seed": 5301,
+  "bg_style": "rays",
+  "lang": "en",
+  "rate": "+10%",
+  "category_id": "24",
+  "levels_mode": true,
+  "loop_fade": 0,
+  "squad_invite": true,
+  "sub_y": 1785,
+  "strip_y": 1785,
+  "sub_text": "New game every day",
+  "title": "Pause to Fix the Panda 🐼 Can You Score 400?",
+  "hook_big": "PAUSE TO FIX THE PANDA",
+  "hook_say": "Pause to fix the panda!",
+  "strip_first": [
+    "Pause 4 times, add up your score",
+    "Comment your total /400!"
+  ],
+  "end_line": "Comment your total out of 400!",
+  "rounds": [
+    {
+      "label": "1 OF 4",
+      "task": "EASY",
+      "goal": "PAUSE TO FIX THE PANDA",
+      "mode": "halves",
+      "say": "",
+      "time": 4.8,
+      "card": [
+        222,
+        242,
+        255
+      ],
+      "emoji": "panda",
+      "period": 72
+    },
+    {
+      "label": "2 OF 4",
+      "task": "TRICKY",
+      "goal": "PAUSE ON THE STAR",
+      "mode": "dial",
+      "say": "Now hit the star!",
+      "time": 4.6,
+      "card": [
+        255,
+        240,
+        214
+      ],
+      "period": 36
+    },
+    {
+      "label": "3 OF 4",
+      "task": "EVIL",
+      "goal": "PAUSE TO FIX THE LION",
+      "mode": "slices",
+      "say": "Fix the lion!",
+      "time": 4.8,
+      "card": [
+        226,
+        246,
+        222
+      ],
+      "emoji": "lion",
+      "period": 96
+    },
+    {
+      "label": "4 OF 4",
+      "task": "ONE CHANCE",
+      "goal": "PAUSE AT EXACTLY 10.00",
+      "mode": "watch",
+      "say": "One chance. Stop at ten!",
+      "time": 5.0,
+      "card": [
+        236,
+        226,
+        255
+      ],
+      "start": 6.0
+    }
+  ],
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nTap to pause 4 times: fix the panda, hit the star, fix the lion and stop the clock at exactly 10.00. The number on your paused screen is your score. Comment your total out of 400!\nSubscribe so you never miss a new game 🔔\n\n#pausechallenge #pausegame #reactiontest #brainteaser",
+  "tags": [
+    "pause challenge",
+    "pause game",
+    "pause the video",
+    "reaction test",
+    "stop at 10 seconds",
+    "timing game",
+    "brain game",
+    "shorts"
+  ]
+}

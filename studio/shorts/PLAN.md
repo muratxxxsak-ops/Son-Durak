@@ -69,6 +69,8 @@ Bu yüzden kural şu: **her video farklı formatta, farklı renk ve müzikle, fa
 | `spinodd` | Göz/dikkat: "One Spins the Wrong Way" — ızgarada aynı nesneler döner, biri ters yöne; başlangıç açıları rastgele, durdurulan karede ipucu yok; `dir`, `turn` (sn/tur), `jitter` (hız farkı) ile zorlaşır; nesneler `THINGS` içinde (29 Aralık) | 24–28 sn | EN |
 | `twins` | Göz/dikkat: "Only TWO Are Twins" — her canavar farklı, yalnızca ikisi aynı; 6 özellik tohumdan, tek eş çift kodla denetlenir; `colors` azaldıkça ve `near` (tek özelliği farklı benzerler) arttıkça zorlaşır (30 Aralık) | 24–28 sn | EN |
 | `ghost` rounds `count` | Göz/dikkat: "How Many Ghosts Are Hiding?" — kumlanmada küçük hayaletleri say; `moves`, `snow`, `float` ile zorlaşır (30 Aralık) | 22–26 sn | EN |
+| `pausestop` | "Doğru anda durdur" oyunu: "Pause to Fix the Panda" — her karede canlı puan (0–100), durdurulan kare sonuçtur, 4 tur toplam 400; modlar `halves`, `slices`, `dial`, `watch` (10.00'da durdur); hareket kare numarasıyla hesaplanır, tam 100 karesi `setup`ta denetlenir (31 Aralık) | 18–22 sn | EN |
+| `oddone` + `fact` | Her cevapta tek satırlık doğru bilgi (`fact`, `found_say`, `reveal`, `fact_label`); uzay çizimleri `formats/space.py` (31 Aralık) | 26–30 sn | EN |
 
 **Sıradaki formatlar (her gün en az 1 yeni format ya da büyük varyant eklenecek):**
 - `wyr`: "hangisini seçerdin" oylaması

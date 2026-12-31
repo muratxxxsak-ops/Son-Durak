@@ -1,0 +1,131 @@
+{
+  "id": "s052",
+  "format": "oddone",
+  "voice": "am_echo",
+  "palette": "frost",
+  "music": "chill",
+  "seed": 5201,
+  "bg_style": "snow",
+  "brain_day": 20,
+  "prev_bonus": "22 ghosts",
+  "lang": "en",
+  "rate": "+12%",
+  "category_id": "24",
+  "levels_mode": true,
+  "squad_invite": true,
+  "sub_text": "New brain test every day",
+  "sub_y": 1785,
+  "strip_y": 1785,
+  "fact_label": "SPACE FACT",
+  "title": "Find the Odd Planet 🪐 Every Level Unlocks a Space Fact · Brain Test Day 20",
+  "hook_big": "FIND THE ODD PLANET",
+  "hook_say": "One planet is different. Go!",
+  "strip_first": [
+    "5 levels, 5 space facts",
+    "Comment your score /5!"
+  ],
+  "rounds": [
+    {
+      "label": "LEVEL 1",
+      "task": "EASY",
+      "say": "",
+      "sprite": "saturn",
+      "cols": 5,
+      "rows": 6,
+      "time": 2.6,
+      "answer": "NO RING!",
+      "fact": "Saturn is less dense than water",
+      "found_say": "It's less dense than water!",
+      "reveal": 1.9,
+      "card": [
+        24,
+        28,
+        66
+      ]
+    },
+    {
+      "label": "LEVEL 2",
+      "task": "TRICKY",
+      "say": "Level two.",
+      "sprite": "jupiter",
+      "cols": 6,
+      "rows": 7,
+      "time": 3.0,
+      "answer": "LOST ITS RED SPOT!",
+      "fact": "That red storm is wider than Earth",
+      "found_say": "That storm is wider than Earth!",
+      "reveal": 1.9,
+      "card": [
+        24,
+        28,
+        66
+      ]
+    },
+    {
+      "label": "LEVEL 3",
+      "task": "HARD",
+      "say": "Level three.",
+      "sprite": "mars",
+      "cols": 7,
+      "rows": 8,
+      "time": 3.4,
+      "answer": "NO ICE CAP!",
+      "fact": "Mars has the tallest volcano we know",
+      "found_say": "Mars has the tallest volcano we know!",
+      "reveal": 1.9,
+      "card": [
+        24,
+        28,
+        66
+      ]
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "EVIL",
+      "say": "Level four.",
+      "sprite": "moon",
+      "cols": 7,
+      "rows": 8,
+      "time": 3.8,
+      "answer": "MISSING A CRATER!",
+      "fact": "Moon footprints can last millions of years",
+      "found_say": "Footprints here can last millions of years!",
+      "reveal": 1.9,
+      "card": [
+        24,
+        28,
+        66
+      ]
+    },
+    {
+      "label": "LEVEL 5",
+      "task": "IMPOSSIBLE",
+      "say": "Level five. Good luck!",
+      "sprite": "earth",
+      "cols": 8,
+      "rows": 9,
+      "time": 4.6,
+      "answer": "MISSING A CLOUD!",
+      "fact": "Over a million Earths fit inside the Sun",
+      "found_say": "Over a million Earths fit inside the Sun!",
+      "reveal": 1.9,
+      "card": [
+        24,
+        28,
+        66
+      ]
+    }
+  ],
+  "bonus_text": "BONUS: How many Saturns have a ring?",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nSaturn, Jupiter, Mars, the Moon and Earth. One in every grid is different, and every answer unlocks a true space fact. Comment your score /5!\nSubscribe so you never miss a brain test 🔔\n\nBONUS: how many Saturns in Level 1 have a ring? Careful, one is different. The answer comes in the next Brain Test.\n\n#findtheoddoneout #space #braintest #planets",
+  "tags": [
+    "find the odd one out",
+    "odd one out",
+    "space facts",
+    "planets",
+    "saturn",
+    "eye test",
+    "brain test",
+    "shorts"
+  ]
+}

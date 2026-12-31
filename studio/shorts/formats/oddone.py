@@ -5,17 +5,17 @@ import math, random
 from PIL import Image, ImageDraw
 from engine import auto_stroke, W, H, font, mix, clamp01, ease_out, ease_back, text_block, text_sprite, scaled_paste, caption
 from formats.common import bg, ring_timer, progress, card, shake, level_headline, level_pop
-from formats import xmas, critters, newyear, snacks
+from formats import xmas, critters, newyear, snacks, space
 
 def sprite(rd, odd, size):
-    """rounds[].sprite is a kind of formats/snacks.py, newyear.py, critters.py or xmas.py"""
-    return next((m for m in (snacks, newyear, critters) if hasattr(m, rd['sprite'])), xmas).sprite(rd['sprite'], odd, size)
+    """rounds[].sprite is a kind of formats/space.py, snacks.py, newyear.py, critters.py or xmas.py"""
+    return next((m for m in (space, snacks, newyear, critters) if hasattr(m, rd['sprite'])), xmas).sprite(rd['sprite'], odd, size)
 
 def build_levels(spec):
     segs = []; n = len(spec['rounds'])
     for i, rd in enumerate(spec['rounds']):
         segs.append(dict(kind='timer', ri=i, say=spec['hook_say'] if i == 0 else rd['say'], min=float(rd.get('time', 3.5)), pad=0))
-        segs.append(dict(kind='reveal', ri=i, say=rd.get('found_say'), delay=0.1, min=2.2 if i == n - 1 else 1.1, pad=0.15))
+        segs.append(dict(kind='reveal', ri=i, say=rd.get('found_say'), delay=0.1, min=2.2 if i == n - 1 else float(rd.get('reveal', 1.1)), pad=0.15))
     return segs
 
 def build(spec):
@@ -154,7 +154,13 @@ def draw_levels(ctx, t):
         ring_timer(d, cx, cy, 68, rem / T, pal['acc'] if rem > 1.2 else (255, 60, 60), mix(pal['bg1'], (0, 0, 0), 0.1), 15, int(math.ceil(rem)), fill=(255, 255, 255))
     else:
         headline(rd.get('answer', 'HERE!'), 100, 1.0 + 0.18 * math.exp(-lt * 7)); d = ImageDraw.Draw(im)
-        d.text((W / 2, 1640), 'DID YOU FIND IT?', font=font('anton', 76), fill=pal['fg'], anchor='mm', stroke_width=6, stroke_fill=auto_stroke(pal['fg']))
+        if rd.get('fact'):        # 31 Dec: a true fact as the reward of every level (label + one line)
+            d.rounded_rectangle((60, 1578, W - 60, 1706), radius=36, fill=(255, 255, 255), outline=pal['acc'], width=6)
+            d.text((W / 2, 1610), spec.get('fact_label', 'TRUE FACT'), font=font('archivo', 30), fill=(200, 30, 60), anchor='mm')
+            size = 62; f = font('anton', size)
+            while d.textlength(rd['fact'], font=f) > W - 180: size -= 2; f = font('anton', size)
+            d.text((W / 2, 1662), rd['fact'], font=f, fill=(20, 20, 40), anchor='mm')
+        else: d.text((W / 2, 1640), 'DID YOU FIND IT?', font=font('anton', 76), fill=pal['fg'], anchor='mm', stroke_width=6, stroke_fill=auto_stroke(pal['fg']))
     return im
 
 def draw(ctx, t):

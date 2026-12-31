@@ -1,5 +1,21 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2026-12-31 (perşembe üretimi, 17:10 TR)
+- **Dün paylaşılan (30 Aralık): kendi kuyruğumuzdan hiçbir video.** 19:00 ve 23:00 görevleri kullanım sınırına takılıp yarıda kaldı; bu üretim de aynı nedenle sabah yerine öğleden sonra tamamlandı. s045 ve sonrası bir gün kaydı, video kaybı yok.
+- **29 Aralık videoları (ölçüm 17:07 TR):** s043 oddone (Day 11) 1.186 / 3 beğeni · s044 shellgame (Day 12) 1.042 / 2 beğeni.
+- **Kuyruk dışı videolar (bu görevler yüklemedi):** tüylerin ürpermesi (30 Ara) 1.335 / 14 beğeni · köpekbalığı 1.123 / 9 · kör nokta 1.095 / 10 · uzayda boğulma 123 / 7.
+- **Abone:** 39 / 1.000 (dün de 39). Analytics 28 Aralık'a kadar: son 7 tam gün (22–28 Aralık) +31 / −12. Kanal toplam izlenme 55.082.
+- **Abone/1.000 izlenme (72 saatten eski):** plinko 1,89 (az izlenme) · **ghost 1,73** (s041 girdi: 2 videoda 6 abone) · shellgame 1,50 · territory 1,47 · oddone 0,97 · spotdiff 0,85 · illusion 0,72 · diğerleri 0. Örnekler küçük (format başına 0–9 abone).
+- **En iyi (son hafta):** s041 ghost 1.800 izlenme, 20 beğeni, 4 abone; izlenmede s036 oddone 2.231. **Zayıf:** s027 yarış 740, s030 yarış 769.
+- **s042 pausepick (2027)** 72 saatini bu akşam dolduruyor: şimdilik 1.023 izlenme, 13 beğeni, 6 yorum, analytics'te 953 izlenmede 2 abone.
+- **Gözlem, bilgi videoları farkı sürüyor:** 22–27 Aralık'ın 12 kendi videomuz 15.377 izlenmede 10 abone (0,65/1.000); 24–28 Aralık'ın 10 bilgi videosu 10.535 izlenmede 15 (1,42/1.000). Örnek küçük ve günler tam örtüşmüyor, ama iki kez üst üste aynı yönde. Bu yüzden bulmacaya bilgi eklemeyi denemeye başladık (s052).
+- **Yeni 2 video:**
+  - s052 oddone, **uzay seti + bilgi ödülü** "Find the Odd Planet 🪐 Every Level Unlocks a Space Fact" · Day 20 · 5 seviye (Satürn, Jüpiter, Mars, Ay, Dünya; kendi çizimimiz `formats/space.py`) · 29,5 sn · am_echo · bonus cevabı 29 Saturns (30 − 1). Her cevapta seslendirilen tek satırlık gerçek uzay bilgisi (`fact`). Bilgiler: Satürn sudan az yoğun, Kırmızı Leke Dünya'dan geniş (NASA), Olympus Mons, Ay'daki ayak izleri, Güneş'e 1,3 milyon Dünya sığar.
+  - s053 **pausestop (YENİ FORMAT)** "Pause to Fix the Panda 🐼 Can You Score 400?" · numarasız · 4 tur (panda, yıldız, aslan, 10.00 kronometre) · 19,2 sn · af_jessica. Durdurulan kare izleyicinin puanını gösterir. Render edilmiş videoda dört turda da tam 100 veren kare var (toplam 12). Gerekçe: durdurma oyunu s042 iyi beğeni ve yorum aldı.
+- **Kuyruk (9):** s045 Day 13 (31 Ara 19:00) → s046 Day 14 (23:00, yılbaşı gecesi, gizli kelime PARTY) → s047 Day 15 (1 Oca 19:00) → s048 Day 16 (23:00) → s049 Day 17 (2 Oca 19:00) → s050 Day 18 (23:00) → s051 Day 19 (3 Oca 19:00) → s052 Day 20 (23:00) → s053 (4 Oca 19:00). Yeniler check_unique OK.
+- **Snack Squad:** listede ad yok, karşılama şeridi konmadı.
+- **Yarına not:** Day 21 için prev_bonus "29 Saturns". s052'nin abone oranı oddone ortalamasını (0,97) geçerse bilgi satırını diğer formatlara da ekle.
+
 ## 2026-12-30 (çarşamba sabah üretimi)
 - **Dün paylaşılan (29 Aralık, kendi API'miz, herkese açık; ölçüm 06:15 TR):** 18:59 s043 oddone "Find the Clock That Is NOT Midnight" (Day 11): ~11 saatte 1.143 izlenme, 2 beğeni · 22:59 s044 shellgame "Follow the Cookie" (Day 12): ~7 saatte 892 izlenme, 2 beğeni.
 - **28 Aralık videoları:** s042 pausepick 975 / 12 beğeni · s030 yarış #12 763 / 0 beğeni.
