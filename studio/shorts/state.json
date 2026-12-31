@@ -1597,8 +1597,8 @@
     },
     {
       "id": "s045",
-      "video_id": null,
-      "status": "pending",
+      "video_id": "KULJDZi5PJQ",
+      "status": "published",
       "lang": "en",
       "produced_at": "2026-12-27",
       "format": "slowchange",
@@ -1609,7 +1609,9 @@
       "brain_day": 13,
       "duration_s": 26.4,
       "bonus_answer": "26 windows",
-      "md5": "b8314091d97be34f077e22d0a8d896f2"
+      "md5": "b8314091d97be34f077e22d0a8d896f2",
+      "published_at": "2026-12-31T19:00+03:00",
+      "upload_via": "api"
     },
     {
       "id": "s032",
@@ -2355,8 +2357,8 @@
       "shorts_goal_90d": 10000000
     }
   },
-  "brain_day": 13,
-  "bonus_pending": "hats 1 and 5",
+  "brain_day": 14,
+  "bonus_pending": "26 windows",
   "note_2026_12_21_plan": "Kullanıcı onayı: tek merkez (bu proje), abone odaklı kurallar GROWTH.md §A–§F, uzun video durduruldu, yorumlara sadece yorum görevi cevap verir.",
   "squad": [],
   "note_2026_12_22_rerender": true
