@@ -1,0 +1,158 @@
+{
+  "id": "s055",
+  "format": "ghost",
+  "voice": "af_heart",
+  "palette": "ocean",
+  "music": "mystery",
+  "seed": 5501,
+  "bg_style": "blobs",
+  "brain_day": 22,
+  "prev_bonus": "14 circles",
+  "lang": "en",
+  "rate": "+10%",
+  "category_id": "24",
+  "levels_mode": true,
+  "squad_invite": true,
+  "sub_text": "New brain test every day",
+  "sub_y": 1785,
+  "strip_y": 1785,
+  "title": "Pause and the Sea Goes Empty 🌊 5 Animals Are Hiding · Brain Test Day 22",
+  "hook_big": "WHAT'S HIDING HERE?",
+  "hook_say": "Something is hiding. Don't pause!",
+  "strip_first": [
+    "Which sea animals do you see?",
+    "Comment all 5!"
+  ],
+  "fact_label": "OCEAN FACT",
+  "rounds": [
+    {
+      "label": "LEVEL 1",
+      "task": "EASY",
+      "say": "",
+      "digits": 1,
+      "shape": "whale",
+      "fact": "A blue whale's tongue can weigh like an elephant",
+      "fact_say": "Its tongue can weigh as much as an elephant!",
+      "move": [
+        0,
+        1
+      ],
+      "bg": [
+        0,
+        0
+      ],
+      "snow": 0,
+      "time": 3.2
+    },
+    {
+      "label": "LEVEL 2",
+      "task": "TRICKY",
+      "say": "Level two.",
+      "digits": 1,
+      "shape": "starfish",
+      "fact": "Starfish have no brain",
+      "fact_say": "It has no brain!",
+      "move": [
+        1,
+        0
+      ],
+      "bg": [
+        0,
+        0
+      ],
+      "snow": 0.08,
+      "time": 2.6
+    },
+    {
+      "label": "LEVEL 3",
+      "task": "HARD",
+      "say": "Level three.",
+      "digits": 1,
+      "shape": "jellyfish",
+      "fact": "Jellyfish are older than dinosaurs",
+      "fact_say": "Older than dinosaurs!",
+      "move": [
+        0,
+        -1
+      ],
+      "bg": [
+        1,
+        0
+      ],
+      "snow": 0.1,
+      "time": 2.8
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "EVIL",
+      "say": "Level four.",
+      "digits": 1,
+      "shape": "seahorse",
+      "fact": "Seahorse dads give birth",
+      "fact_say": "The dads give birth!",
+      "move": [
+        1,
+        0
+      ],
+      "bg": [
+        0,
+        1
+      ],
+      "snow": 0.14,
+      "time": 3.2
+    },
+    {
+      "label": "LEVEL 5",
+      "task": "IMPOSSIBLE",
+      "say": "Level five. Good luck!",
+      "digits": 1,
+      "shape": "sea turtle",
+      "fact": "It can't hide inside its shell",
+      "fact_say": "It can't hide in its shell!",
+      "move": [
+        0,
+        1
+      ],
+      "bg": [
+        0,
+        0
+      ],
+      "snow": 0.27,
+      "time": 3.8
+    }
+  ],
+  "grain": {
+    "dark": [
+      6,
+      48,
+      92
+    ],
+    "light": [
+      176,
+      226,
+      240
+    ],
+    "hot_dark": [
+      255,
+      110,
+      60
+    ],
+    "hot_light": [
+      255,
+      226,
+      90
+    ]
+  },
+  "bonus_text": "BONUS: How many of these 5 have a BACKBONE?",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nFive sea animals are hiding in pure noise. They only exist while the video moves: pause it and the sea is empty. Every answer unlocks a true ocean fact. Comment your score /5!\nSubscribe so you never miss a brain test 🔔\n\nBONUS: how many of these five animals have a backbone? The answer comes in the next Brain Test.\n\n#opticalillusion #ocean #braintest #hiddenanimal",
+  "tags": [
+    "hidden animal",
+    "optical illusion",
+    "ocean animals",
+    "pause the video",
+    "sea animals",
+    "eye test",
+    "brain test",
+    "shorts"
+  ]
+}

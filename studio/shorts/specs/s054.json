@@ -1,0 +1,131 @@
+{
+  "id": "s054",
+  "format": "eyelie",
+  "voice": "am_michael",
+  "palette": "sunset",
+  "music": "chill",
+  "seed": 5401,
+  "bg_style": "rays",
+  "brain_day": 21,
+  "prev_bonus": "29 Saturns",
+  "lang": "en",
+  "rate": "+10%",
+  "category_id": "24",
+  "levels_mode": true,
+  "squad_invite": true,
+  "sub_text": "New brain test every day",
+  "sub_y": 1785,
+  "strip_y": 1785,
+  "title": "Which Line Is Longer? 👀 Level 5 Is a Trap · Brain Test Day 21",
+  "hook_big": "WHICH LINE IS LONGER?",
+  "hook_say": "Which line is longer?",
+  "strip_first": [
+    "Can your eyes get all 5?",
+    "Comment your score /5!"
+  ],
+  "fact_label": "WHY?",
+  "rounds": [
+    {
+      "label": "LEVEL 1",
+      "task": "EASY",
+      "say": "",
+      "kind": "arrows",
+      "find": "WHICH LINE IS LONGER?",
+      "options": "A, B OR SAME?",
+      "answer": "SAME LENGTH!",
+      "found_say": "They are the same!",
+      "fact": "The arrow tips fool your brain",
+      "time": 3.0,
+      "card": [
+        255,
+        248,
+        232
+      ]
+    },
+    {
+      "label": "LEVEL 2",
+      "task": "TRICKY",
+      "say": "Which orange circle is bigger?",
+      "kind": "circles",
+      "find": "WHICH ORANGE IS BIGGER?",
+      "options": "A, B OR SAME?",
+      "answer": "SAME SIZE!",
+      "found_say": "Same size!",
+      "fact": "Big neighbors make it look small",
+      "time": 3.0,
+      "card": [
+        238,
+        244,
+        255
+      ]
+    },
+    {
+      "label": "LEVEL 3",
+      "task": "HARD",
+      "say": "Which square is darker?",
+      "kind": "grays",
+      "find": "WHICH SQUARE IS DARKER?",
+      "options": "A, B OR SAME?",
+      "answer": "SAME GRAY!",
+      "found_say": "The exact same gray!",
+      "fact": "You judge color by what is around it",
+      "time": 3.0,
+      "card": [
+        128,
+        128,
+        128
+      ],
+      "opt_ink": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "EVIL",
+      "say": "Are these lines tilted?",
+      "kind": "wall",
+      "find": "ARE THE LINES TILTED?",
+      "options": "YES OR NO?",
+      "answer": "ALL STRAIGHT!",
+      "found_say": "All perfectly straight!",
+      "fact": "Shifted tiles bend straight lines",
+      "time": 3.2,
+      "card": [
+        250,
+        250,
+        252
+      ]
+    },
+    {
+      "label": "LEVEL 5",
+      "task": "TRAP",
+      "say": "Last one. Which bar is longer?",
+      "kind": "rails",
+      "find": "WHICH BAR IS LONGER?",
+      "options": "A, B OR SAME?",
+      "answer": "GOTCHA! IT IS B",
+      "found_say": "Gotcha! This time, B really is longer!",
+      "fact": "The tracks make A look longer than it is",
+      "time": 3.6,
+      "card": [
+        236,
+        248,
+        228
+      ]
+    }
+  ],
+  "bonus_text": "BONUS: How many GRAY circles are in Level 2?",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nFive classic optical illusions, and every answer comes with proof on screen. Four times your eyes may fool you. The fifth one is a trap. Comment your score /5!\nSubscribe so you never miss a brain test 🔔\n\nBONUS: how many gray circles are there in Level 2? The answer comes in the next Brain Test.\n\n#opticalillusion #braintest #eyetest #illusion",
+  "tags": [
+    "optical illusion",
+    "which line is longer",
+    "illusion test",
+    "eye test",
+    "brain test",
+    "visual illusion",
+    "ebbinghaus",
+    "shorts"
+  ]
+}

@@ -32,7 +32,7 @@ def build(spec):
     A = answers(spec); segs = []; n = len(A)
     for i, rd in enumerate(spec['rounds']):
         segs.append(dict(kind='timer', ri=i, say=spec['hook_say'] if i == 0 else rd['say'], min=float(rd.get('time', 3.0)), pad=0))
-        segs.append(dict(kind='reveal', ri=i, say=f"{A[i]} ghosts!" if rd.get('count') else f'{said(A[i])}!', delay=0.05, min=2.0 if i == n - 1 else 1.15, pad=0.15))
+        segs.append(dict(kind='reveal', ri=i, say=f"{A[i]} ghosts!" if rd.get('count') else ' '.join([f'{said(A[i])}!', rd.get('fact_say', '')]).strip(), delay=0.05, min=2.0 if i == n - 1 else 1.15, pad=0.15))
     return segs
 
 def is_letter(v):
@@ -71,6 +71,33 @@ def shape_mask(kind):
     elif kind == 'elephant':
         el(570, 440, 290, 210); el(270, 380, 165, 165); d.rectangle((390, 520, 500, 830), fill=255); d.rectangle((690, 520, 800, 830), fill=255)
         d.line((170, 420, 130, 600, 150, 760, 230, 800), fill=255, width=88, joint='curve'); el(230, 800, 44, 44); d.line((840, 420, 905, 600), fill=255, width=34); el(230, 330, 28, 28, 0)
+    elif kind == 'whale':                # 1 Jan 2027: sea animals
+        el(400, 560, 330, 215); d.pieslice((70, 250, 730, 870), 20, 160, fill=255); pg((600, 480), (830, 330), (850, 400), (700, 690))
+        pg((800, 400), (700, 210), (850, 270), (930, 170), (930, 330), (860, 420)); el(230, 540, 32, 32, 0); d.line((90, 640, 250, 680, 400, 660), fill=0, width=22)
+        d.line((350, 360, 350, 250), fill=255, width=34); d.arc((210, 150, 350, 330), 180, 360, fill=255, width=34); d.arc((350, 150, 490, 330), 180, 360, fill=255, width=34)
+    elif kind == 'starfish':
+        pg(*[(480 + r * math.sin(math.pi * k / 5), 500 - r * math.cos(math.pi * k / 5)) for k in range(10) for r in ((400, 185)[k % 2],)])
+        for k in range(5): a = 2 * math.pi * k / 5; el(480 + 385 * math.sin(a), 500 - 385 * math.cos(a), 46, 46)
+        el(430, 470, 26, 34, 0); el(530, 470, 26, 34, 0); d.arc((420, 490, 540, 590), 20, 160, fill=0, width=22)
+    elif kind == 'jellyfish':
+        d.pieslice((170, 90, 790, 790), 180, 360, fill=255)
+        for k in range(5): el(232 + 124 * k, 445, 62, 52)
+        for k in range(5):
+            x = 250 + 115 * k; d.line([(x + 34 * math.sin(j * .9 + k), 440 + j * 42) for j in range(11 if k % 2 == 0 else 9)], fill=255, width=42, joint='curve')
+        el(390, 320, 34, 44, 0); el(570, 320, 34, 44, 0)
+    elif kind == 'seahorse':
+        d.line([(400, 250), (470, 200), (560, 240), (590, 340), (550, 430)], fill=255, width=120, joint='curve'); el(490, 220, 100, 92); pg((420, 190), (210, 260), (210, 320), (440, 290)); el(222, 290, 34, 44)
+        pg((470, 150), (500, 50), (540, 120), (600, 80), (600, 180), (660, 190), (620, 260)); el(520, 510, 130, 170); pg((610, 420), (770, 400), (740, 500), (770, 590), (610, 590))
+        pts = [(540, 620), (555, 710), (520, 790), (430, 830), (350, 790), (340, 715), (400, 680), (440, 720)]
+        for k in range(len(pts) - 1):
+            (xa, ya), (xb, yb) = pts[k], pts[k + 1]
+            for j in range(9): r = 62 - 5.2 * (k + j / 8); el(xa + (xb - xa) * j / 8, ya + (yb - ya) * j / 8, r, r)
+        el(470, 210, 27, 27, 0)
+    elif kind == 'sea turtle':
+        pg((330, 380), (110, 190), (60, 330), (270, 520)); pg((630, 380), (850, 190), (900, 330), (690, 520)); pg((340, 690), (200, 860), (310, 880), (440, 780)); pg((620, 690), (760, 860), (650, 880), (520, 780))
+        el(480, 200, 92, 112); pg((450, 800), (510, 800), (480, 900)); el(480, 540, 245, 300)
+        d.line([(480 + 120 * math.sin(math.pi * k / 3), 540 - 135 * math.cos(math.pi * k / 3)) for k in range(7)], fill=0, width=24, joint='curve')
+        for k in range(6): a = math.pi * k / 3; d.line((480 + 120 * math.sin(a), 540 - 135 * math.cos(a), 480 + 225 * math.sin(a), 540 - 275 * math.cos(a)), fill=0, width=24)
     else: raise ValueError(kind)
     return np.asarray(im.resize((N, N), Image.BOX)) > 127
 
@@ -177,6 +204,11 @@ def draw(ctx, t):
     else:
         headline(f"{ctx.ans[ri]} GHOSTS!" if ri in ctx.spots else f"IT'S '{ctx.ans[ri]}'!" if is_letter(ctx.ans[ri]) else f"IT'S {said(ctx.ans[ri]).upper()}!", 110, 1.0 + 0.18 * math.exp(-lt * 7))
         d = ImageDraw.Draw(im)
-        d.text((W / 2, cy), 'DID YOU SEE THEM ALL?' if ri in ctx.spots else 'DID YOU SEE IT?', font=font('anton', 84), fill=pal['fg'], anchor='mm', stroke_width=6, stroke_fill=auto_stroke(pal['fg']))
+        if rd.get('fact'):        # 1 Jan 2027: fact reward, as in oddone
+            d.rounded_rectangle((60, cy - 70, W - 60, cy + 70), radius=36, fill=(255, 255, 255), outline=pal['acc'], width=6); d.text((W / 2, cy - 36), spec.get('fact_label', 'TRUE FACT'), font=font('archivo', 30), fill=(200, 30, 60), anchor='mm')
+            size = 62
+            while d.textlength(rd['fact'], font=font('anton', size)) > W - 180: size -= 2
+            d.text((W / 2, cy + 20), rd['fact'], font=font('anton', size), fill=(20, 20, 40), anchor='mm')
+        else: d.text((W / 2, cy), 'DID YOU SEE THEM ALL?' if ri in ctx.spots else 'DID YOU SEE IT?', font=font('anton', 84), fill=pal['fg'], anchor='mm', stroke_width=6, stroke_fill=auto_stroke(pal['fg']))
     if is_letter(ctx.ans[ri]): letter_tiles(ctx, d, ri, s['kind'] == 'reveal', t, lt)
     return im

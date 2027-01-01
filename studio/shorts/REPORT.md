@@ -1,5 +1,21 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2027-01-01 (cuma sabah üretimi)
+- **Dün paylaşılan (31 Aralık, kendi API'miz, herkese açık; ölçüm 06:10 TR):** 19:00 s045 slowchange "One Thing Is Slowly Changing" (Day 13, KULJDZi5PJQ): ~11 saatte 968 izlenme, 3 beğeni · 22:59 s046 ghost "5 Hidden Letters Make a Secret Word" (Day 14, znZbUYUmWBc): ~7 saatte **1.438 izlenme**, 5 beğeni.
+- **29 Aralık videoları:** s043 oddone 1.212 / 3 beğeni · s044 shellgame 1.051 / 2 beğeni.
+- **Kuyruk dışı videolar (bu görevler yüklemedi):** 31 Aralık 21:00 uzayda yılbaşı 443 / 3 beğeni (~9 saat) · tüylerin ürpermesi (30 Ara) 1.362 / 14.
+- **Abone:** 40 / 1.000 (dün 39). Analytics 29 Aralık'a kadar: son 7 tam gün (23–29 Aralık) +37 / −13. Kanal toplam izlenme 55.294.
+- **Abone/1.000 izlenme (72 saatten eski):** pausepick 1,95 (ilk kez skorda, tek video, 2 abone) · plinko 1,89 (az izlenme) · **ghost 1,73** · shellgame 1,50 · territory 1,47 · oddone 0,97 · spotdiff 0,85 · illusion 0,72 · lavarise (ilk kez skorda) ve diğerleri 0. Örnekler küçük (format başına 0–9 abone).
+- **En iyi:** s041 ghost 1.800 izlenme ve 4 abone; son 24 saatte s046 ghost. **Zayıf:** s030 yarış 772, 0 abone; yarışların park kararı sürüyor.
+- **Bilgi videosu farkı sürüyor:** 22–28 Aralık'ta kendi 14 videomuz 17.162 izlenmede 12 abone (0,70/1.000), kuyruk dışı 11 bilgi videosu 10.987 izlenmede 17 (1,55/1.000). Örnek küçük, ama yön üçüncü kez aynı.
+- **Tarz kararı:** bilgi ödülü artık en iyi abone getiren bulmaca formatına da (ghost) kondu ve yeni formatta her cevap "neden"iyle geliyor. s052 verisi beklenmeden denendi; s052, s054 ve s055 72 saatini doldurunca birlikte ölçülecek.
+- **Yeni 2 video:**
+  - s054 **eyelie (YENİ FORMAT)** "Which Line Is Longer? 👀 Level 5 Is a Trap" · Day 21 · 5 klasik göz yanılması (oklar, turuncu daireler, gri kareler, kafe duvarı, ray tuzağı) · 26,6 sn · am_michael · bonus cevabı 14 circles. Cevap ekranda kanıtlanıyor: dikkat dağıtan parçalar siliniyor, şekiller kılavuz çizgilerin arasında yan yana geliyor. İlk dördünde cevap "aynı/düz", 5. seviyede B gerçekten uzun (368'e 336 piksel).
+  - s055 **ghost, deniz hayvanları + bilgi ödülü** "Pause and the Sea Goes Empty 🌊" · Day 22 · balina, denizyıldızı, denizanası, denizatı, deniz kaplumbağası · 26,9 sn · af_heart · bonus cevabı 3 (omurgalı: balina, denizatı, kaplumbağa). Render edilmiş videoda hareket analizi 5 şekli %98–99 doğrulukla çıkarıyor; tek karede şekil görünmüyor.
+- **Kuyruk (9):** s047 Day 15 (1 Oca 19:00) → s048 Day 16 (23:00) → s049 Day 17 (2 Oca 19:00) → s050 Day 18 (23:00) → s051 Day 19 (3 Oca 19:00) → s052 Day 20 (23:00) → s053 (4 Oca 19:00) → s054 Day 21 (23:00) → s055 Day 22 (5 Oca 19:00). Yeniler check_unique OK.
+- **Snack Squad:** listede ad yok, karşılama şeridi konmadı.
+- **Yarına not:** Day 23 için prev_bonus "3 have a backbone". 5 Ocak'ta günde 2'ye geçişten önceki ve sonraki video başına izlenme karşılaştırılacak. Teknik: ghost'ta `fact` + `fact_say`, yeni şekiller (whale, starfish, jellyfish, seahorse, sea turtle); `eyelie` sadece levels_mode.
+
 ## 2026-12-31 (perşembe üretimi, 17:10 TR)
 - **Dün paylaşılan (30 Aralık): kendi kuyruğumuzdan hiçbir video.** 19:00 ve 23:00 görevleri kullanım sınırına takılıp yarıda kaldı; bu üretim de aynı nedenle sabah yerine öğleden sonra tamamlandı. s045 ve sonrası bir gün kaydı, video kaybı yok.
 - **29 Aralık videoları (ölçüm 17:07 TR):** s043 oddone (Day 11) 1.186 / 3 beğeni · s044 shellgame (Day 12) 1.042 / 2 beğeni.
