@@ -1,5 +1,21 @@
 # Tales & Notes · Viral Shorts raporu
 
+## 2027-01-02 (cumartesi sabah üretimi)
+- **Dün paylaşılan (1 Ocak, kendi API'miz, herkese açık; ölçüm 06:10 TR):** 18:59 s047 dotmotion "Just Dots… Until They Move" (Day 15, Tsf4SfTNono): ~11 saatte 1.199 izlenme, 3 beğeni · 22:59 s048 oddone "Find the Odd Donut" (Day 16, e7qSGDcVv4U): ~7 saatte 1.197 izlenme, 6 beğeni.
+- **31 Aralık videoları:** s046 ghost **1.629** / 5 beğeni · s045 slowchange 970 / 4 beğeni.
+- **Kuyruk dışı videolar (bu görevler yüklemedi):** 1 Ocak'ta 3 tane: burnun 1.208 / 5 beğeni · Güneş kaybolsa 789 / 8 · ahtapot 259 / 2. Kanal dün 5 video aldı, kendi sıklığımız günde 2'de kaldı.
+- **Abone:** 47 / 1.000 (dün 40). Analytics 30 Aralık'a kadar: son 7 tam gün (24–30 Aralık) +35 / −11. Kanal toplam izlenme 58.605.
+- **Abone/1.000 izlenme (72 saatten eski):** pausepick 1,94 (tek video) · plinko 1,89 (az izlenme) · **ghost 1,73** · territory 1,47 · shellgame 1,34 (s044 girdi) · oddone 0,95 (s043 girdi) · spotdiff 0,85 · illusion 0,72 · diğerleri 0. Örnekler küçük (format başına 0–10 abone).
+- **En iyi:** s046 ghost (son 48 saatte 1.629); ömür boyu s006 oddone 3.079. **Zayıf:** s045 slowchange 970.
+- **Bilgi videosu farkı sürüyor:** 22–29 Aralık'ın 72 saatini dolduran kendi 16 videomuz 19.411 izlenmede 14 abone (0,72/1.000), kuyruk dışı 14 bilgi videosu 13.362 izlenmede 20 (1,50/1.000; Türkçe Vecihi videosu hariç). Örnek küçük.
+- **Tarz kararı:** bugünkü iki video da bilgi ağırlıklı. truesize bulmacanın kendisini şaşırtıcı bir bilgi yapıyor; oddone'da her seviye bir bilgi açıyor. s052, s054, s055, s056, s057 72 saati doldurunca bilgisiz bulmacalarla karşılaştırılacak.
+- **Yeni 2 video:**
+  - s056 **truesize (YENİ FORMAT)** "Your Map Is Lying to You 🗺️ Which One Is Bigger?" · Day 23 · 5 seviye (Grönland/Afrika, Alaska/Meksika, tuzak Kanada/Brezilya, Rusya/Güney Amerika, Ay/Avustralya genişliği) · 26,9 sn · bm_lewis · bonus cevabı about 14 Greenlands. Şekiller Mercator'dan eşit alanlı izdüşüme, iki yer için tek ortak ölçekle dönüşüyor. Çizimden hesaplanan alanlar beş karşılaştırmayı da doğruluyor; ekrandaki km² değerleri resmî toplam alanlar (Alaska'nın çizilen kara alanı 1,5, yazan toplam 1,7 milyon).
+  - s057 **oddone, dinozor seti + bilgi** "Find the Odd Dinosaur 🦖 Level 5 Is Not Even a Dinosaur" · Day 24 · 5 seviye (T. rex, Triceratops, uzun boyun, Stegosaurus, Pteranodon; kendi çizimimiz `formats/dinos.py`) · 29,5 sn · bf_alice · bonus cevabı 223 back plates (56 × 4 − 1).
+- **Kuyruk (9):** s049 Day 17 (2 Oca 19:00) → s050 Day 18 (23:00) → s051 Day 19 (3 Oca 19:00) → s052 Day 20 (23:00) → s053 (4 Oca 19:00) → s054 Day 21 (23:00) → s055 Day 22 (5 Oca 19:00) → s056 Day 23 (23:00) → s057 Day 24 (6 Oca 19:00). Yeniler check_unique OK.
+- **Snack Squad:** listede ad yok, karşılama şeridi konmadı.
+- **Yarına not:** Day 25 için prev_bonus "223 back plates". 5 Ocak'ta günde 2'ye geçişten önceki ve sonraki video başına izlenme karşılaştırılacak. Teknik: `brand/geo.json` Natural Earth (kamu malı) sınırları; truesize'a yeni ülke eklemek için oraya dış halka eklenir, sadece levels_mode.
+
 ## 2027-01-01 (cuma sabah üretimi)
 - **Dün paylaşılan (31 Aralık, kendi API'miz, herkese açık; ölçüm 06:10 TR):** 19:00 s045 slowchange "One Thing Is Slowly Changing" (Day 13, KULJDZi5PJQ): ~11 saatte 968 izlenme, 3 beğeni · 22:59 s046 ghost "5 Hidden Letters Make a Secret Word" (Day 14, znZbUYUmWBc): ~7 saatte **1.438 izlenme**, 5 beğeni.
 - **29 Aralık videoları:** s043 oddone 1.212 / 3 beğeni · s044 shellgame 1.051 / 2 beğeni.

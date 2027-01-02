@@ -5,11 +5,11 @@ import math, random
 from PIL import Image, ImageDraw
 from engine import auto_stroke, W, H, font, mix, clamp01, ease_out, ease_back, text_block, text_sprite, scaled_paste, caption
 from formats.common import bg, ring_timer, progress, card, shake, level_headline, level_pop
-from formats import xmas, critters, newyear, snacks, space
+from formats import xmas, critters, newyear, snacks, space, dinos
 
 def sprite(rd, odd, size):
-    """rounds[].sprite is a kind of formats/space.py, snacks.py, newyear.py, critters.py or xmas.py"""
-    return next((m for m in (space, snacks, newyear, critters) if hasattr(m, rd['sprite'])), xmas).sprite(rd['sprite'], odd, size)
+    """rounds[].sprite is a kind of formats/dinos.py, space.py, snacks.py, newyear.py, critters.py or xmas.py"""
+    return next((m for m in (dinos, space, snacks, newyear, critters) if hasattr(m, rd['sprite'])), xmas).sprite(rd['sprite'], odd, size)
 
 def build_levels(spec):
     segs = []; n = len(spec['rounds'])

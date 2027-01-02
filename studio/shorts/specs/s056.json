@@ -1,0 +1,149 @@
+{
+  "id": "s056",
+  "format": "truesize",
+  "voice": "bm_lewis",
+  "palette": "frost",
+  "music": "pulse",
+  "seed": 5601,
+  "bg_style": "grid",
+  "brain_day": 23,
+  "prev_bonus": "3 have a backbone",
+  "lang": "en",
+  "rate": "+10%",
+  "category_id": "24",
+  "levels_mode": true,
+  "squad_invite": true,
+  "sub_text": "New brain test every day",
+  "sub_y": 1785,
+  "strip_y": 1785,
+  "title": "Your Map Is Lying to You 🗺️ Which One Is Bigger? · Brain Test Day 23",
+  "hook_big": "WHICH IS BIGGER?",
+  "hook_say": "Your map is lying! Which is bigger?",
+  "strip_first": [
+    "Your map is lying to you",
+    "Comment your score /5!"
+  ],
+  "fact_label": "WHY?",
+  "rounds": [
+    {
+      "label": "LEVEL 1",
+      "task": "EASY",
+      "say": "",
+      "a": "greenland",
+      "b": "africa",
+      "side": true,
+      "names": [
+        "GREENLAND",
+        "AFRICA"
+      ],
+      "km": [
+        "2.2M km²",
+        "30.4M km²"
+      ],
+      "answer": "AFRICA! NOT EVEN CLOSE",
+      "found_say": "Africa! It's not even close!",
+      "fact": "Flat maps stretch land near the poles",
+      "time": 3.0
+    },
+    {
+      "label": "LEVEL 2",
+      "task": "TRICKY",
+      "say": "Alaska or Mexico?",
+      "a": "alaska",
+      "b": "mexico",
+      "names": [
+        "ALASKA",
+        "MEXICO"
+      ],
+      "km": [
+        "1.7M km²",
+        "2.0M km²"
+      ],
+      "answer": "MEXICO IS BIGGER!",
+      "found_say": "Mexico is bigger!",
+      "fact": "The farther north, the bigger the stretch",
+      "time": 2.8
+    },
+    {
+      "label": "LEVEL 3",
+      "task": "TRAP",
+      "say": "Canada or Brazil?",
+      "a": "canada",
+      "b": "brazil",
+      "side": true,
+      "ab": [
+        [
+          -80,
+          150
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "names": [
+        "CANADA",
+        "BRAZIL"
+      ],
+      "km": [
+        "10.0M km²",
+        "8.5M km²"
+      ],
+      "answer": "GOTCHA! CANADA",
+      "found_say": "Gotcha! Canada really is bigger!",
+      "fact": "But nowhere near as much as the map shows",
+      "time": 2.8
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "EVIL",
+      "say": "Russia or South America?",
+      "a": "russia",
+      "b": "south america",
+      "names": [
+        "RUSSIA",
+        "SOUTH AMERICA"
+      ],
+      "km": [
+        "17.1M km²",
+        "17.8M km²"
+      ],
+      "answer": "SOUTH AMERICA!",
+      "found_say": "South America, by a little!",
+      "fact": "The largest country loses to this continent",
+      "time": 3.0
+    },
+    {
+      "label": "LEVEL 5",
+      "task": "IMPOSSIBLE",
+      "say": "Which is wider? The Moon, or Australia?",
+      "a": "australia",
+      "moon": true,
+      "names": [
+        "THE MOON",
+        "AUSTRALIA"
+      ],
+      "km": [
+        "3,475 km",
+        "about 4,000 km"
+      ],
+      "find": "WHICH IS WIDER?",
+      "answer": "AUSTRALIA IS WIDER!",
+      "found_say": "Australia is wider than the Moon!",
+      "fact": "Coast to coast, it beats the whole Moon",
+      "time": 3.6
+    }
+  ],
+  "bonus_text": "BONUS: How many Greenlands fit into Africa?",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nFlat maps stretch everything near the poles. Five levels: guess which place is bigger, then watch both shrink to their real size at the same scale. Level 5 leaves the planet. Comment your score /5!\nSubscribe so you never miss a brain test 🔔\n\nBONUS: by area, about how many Greenlands fit into Africa? The numbers are in Level 1. The answer comes in the next Brain Test.\n\nMap outlines: Natural Earth (public domain).\n\n#geography #maps #braintest #truesize",
+  "tags": [
+    "true size of countries",
+    "map is lying",
+    "which is bigger",
+    "geography quiz",
+    "mercator map",
+    "world map",
+    "brain test",
+    "shorts"
+  ]
+}

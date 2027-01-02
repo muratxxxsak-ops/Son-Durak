@@ -1,0 +1,131 @@
+{
+  "id": "s057",
+  "format": "oddone",
+  "voice": "bf_alice",
+  "palette": "forest",
+  "music": "happy",
+  "seed": 5701,
+  "bg_style": "rays",
+  "brain_day": 24,
+  "prev_bonus": "about 14 Greenlands",
+  "lang": "en",
+  "rate": "+10%",
+  "category_id": "24",
+  "levels_mode": true,
+  "squad_invite": true,
+  "sub_text": "New brain test every day",
+  "sub_y": 1785,
+  "strip_y": 1785,
+  "title": "Find the Odd Dinosaur 🦖 Level 5 Is Not Even a Dinosaur · Brain Test Day 24",
+  "hook_big": "FIND THE ODD DINOSAUR",
+  "hook_say": "Can you find the odd dinosaur?",
+  "strip_first": [
+    "5 levels, 5 dino facts",
+    "Comment your score /5!"
+  ],
+  "fact_label": "DINO FACT",
+  "rounds": [
+    {
+      "label": "LEVEL 1",
+      "task": "EASY",
+      "say": "",
+      "sprite": "trex",
+      "cols": 5,
+      "rows": 6,
+      "time": 2.6,
+      "answer": "NO ARMS!",
+      "fact": "T. rex lived closer to you than to Stegosaurus",
+      "found_say": "It lived closer to you than to Stegosaurus!",
+      "reveal": 1.9,
+      "card": [
+        255,
+        246,
+        222
+      ]
+    },
+    {
+      "label": "LEVEL 2",
+      "task": "TRICKY",
+      "say": "Level two.",
+      "sprite": "triceratops",
+      "cols": 6,
+      "rows": 7,
+      "time": 3.0,
+      "answer": "MISSING A HORN!",
+      "fact": "Its skull could be longer than a tall human",
+      "found_say": "Its skull could be longer than you are tall!",
+      "reveal": 1.9,
+      "card": [
+        226,
+        246,
+        222
+      ]
+    },
+    {
+      "label": "LEVEL 3",
+      "task": "HARD",
+      "say": "Level three.",
+      "sprite": "longneck",
+      "cols": 6,
+      "rows": 8,
+      "time": 3.4,
+      "answer": "CLOSED ITS EYE!",
+      "fact": "Some long necks grew longer than 2 buses",
+      "found_say": "Some grew longer than two buses!",
+      "reveal": 1.9,
+      "card": [
+        222,
+        240,
+        255
+      ]
+    },
+    {
+      "label": "LEVEL 4",
+      "task": "EVIL",
+      "say": "Level four.",
+      "sprite": "stego",
+      "cols": 7,
+      "rows": 8,
+      "time": 3.8,
+      "answer": "LOST A PLATE!",
+      "fact": "It was extinct long before T. rex showed up",
+      "found_say": "It was gone long before T rex showed up!",
+      "reveal": 1.9,
+      "card": [
+        255,
+        232,
+        226
+      ]
+    },
+    {
+      "label": "LEVEL 5",
+      "task": "IMPOSSIBLE",
+      "say": "Level five. Good luck!",
+      "sprite": "ptero",
+      "cols": 7,
+      "rows": 9,
+      "time": 4.6,
+      "answer": "ONE SPOT LESS!",
+      "fact": "Pteranodon is a flying reptile, not a dinosaur",
+      "found_say": "And this is not even a dinosaur!",
+      "reveal": 1.9,
+      "card": [
+        240,
+        232,
+        255
+      ]
+    }
+  ],
+  "bonus_text": "BONUS: How many back plates are in Level 4?",
+  "description": "👋 Comment 👋 to join the Snack Squad, your name appears in tomorrow's video!\nT. rex, Triceratops, a long neck, Stegosaurus and Pteranodon. One in every grid is different, and every answer unlocks a true fact. Comment your score /5!\nSubscribe so you never miss a brain test 🔔\n\nBONUS: how many back plates are there in the whole Level 4 grid? Careful, one dinosaur lost a plate. The answer comes in the next Brain Test.\n\n#findtheoddoneout #dinosaurs #braintest #trex",
+  "tags": [
+    "find the odd one out",
+    "odd one out",
+    "dinosaurs",
+    "t rex",
+    "dinosaur facts",
+    "eye test",
+    "brain test",
+    "shorts"
+  ]
+}
